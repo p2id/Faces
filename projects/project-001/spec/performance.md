@@ -1,21 +1,15 @@
-performance_budgets:
-- initial_js: <=170KB gzip
-- initial_css: <=45KB gzip
-- critical_font: <=100KB total
-- largest_contentful_paint: <=2.5s on mid-tier mobile
-- interaction_to_next_paint: <=200ms
-- cumulative_layout_shift: <=0.1
-- first_input_delay: <=100ms where measured
-- above_fold_image: <=150KB per asset
-- initial_requests: <=40
-- collection_rendering: virtualize collections over 100 rows
-
-implementation_rules:
-- Reserve media dimensions before loading.
-- Lazy-load below-fold media.
-- Split secondary surfaces from the initial view.
-- Prefer system fonts and immutable asset caching.
-- Minimize nonessential scripts.
-- Use tokenized CSS variables.
-- Test compact and expanded layouts under throttled mobile conditions.
-- Preserve skeleton geometry to avoid layout shift.
+Budgets:
+- Critical compressed CSS: ≤100 KB.
+- Critical compressed JavaScript: ≤250 KB.
+- First Contentful Paint: ≤1.8s on a mid-range mobile profile.
+- Largest Contentful Paint: ≤2.5s.
+- Interaction to Next Paint: ≤200ms for common actions.
+- Cumulative Layout Shift: ≤0.1.
+- Interactive readiness: ≤3.5s.
+- Initial requests: ≤30, excluding required platform requests.
+- Above-the-fold images: ≤100 KB each, using responsive formats.
+- Fonts: maximum two families and four loaded weights; use font-display swap.
+- Routine animation duration: ≤200ms using transform or opacity.
+- Defer non-critical regions; virtualize lists over 100 rows.
+- Reserve dimensions for asynchronous content.
+- Remove nonessential motion when reduced motion is requested.
