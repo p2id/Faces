@@ -1,4 +1,4 @@
-SELECTED: Direction A.
-RATIONALE: Provides the strongest balance of clarity, accessibility, responsive resilience, and neutral reuse for the selected Planning workspace domain.
-SECONDARY_OPTIONS: Direction B for sequence-led content; Direction C for precision-led configuration.
-DECISION_RULE: Retain Direction A unless compact validation fails or evidence shows that ordered content or configuration controls dominate the experience.
+Selected: Direction A — Quiet Utility.
+Rationale: Best fit for the locked asset-catalog domain; maximizes neutrality, reuse, dense-content clarity, accessibility, and responsive reliability.
+Secondary influence: Use Direction B status semantics and Direction C grouping only when they preserve the locked hierarchy.
+Decision status: Approved for 2026-11-28 under project-001; domain, palette family, and layout-system changes require a new cycle.
