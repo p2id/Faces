@@ -1,42 +1,24 @@
-project_id: project-001
-date: 2026-11-27
-scope: generic neutral product experience
+Project: project-001
+Date: 2026-11-28
+Purpose: Generic, neutral product experience for navigation, review, data entry, and feedback.
 
-surfaces:
-- application shell
-- overview surface
-- collection surface
-- detail surface
-- feedback surface
-- overlay surface
+Surfaces:
+- Application shell: header, navigation, content region.
+- Collection: title, search, filters, list, pagination.
+- Detail: summary, fields, status, actions.
+- Overlay: dialog, drawer, menu, toast.
+- Feedback: empty, loading, success, warning, error.
 
-sections:
-- header: title, navigation, utility action
-- overview: summary, metrics, filters
-- collection: search, filter, table or list, pagination
-- detail: title, metadata, grouped content, actions
-- feedback: loading, empty, success, error
-- overlay: dialog, toast, popover
+Sections:
+- Header: “Product overview”, “Search”, “Settings”.
+- Overview: “Recent items”, “Needs attention”, “View all”.
+- Form: “Name”, “Description”, “Status”, “Save changes”.
+- Review: “Changes to review”, “Cancel”, “Confirm”.
+- Feedback: “Changes saved”, “Unable to load items. Try again.”
 
-real_content_examples:
-- title: "Overview"
-- summary: "Review current activity and recent changes."
-- metric: "Active items — 24"
-- search_label: "Search items"
-- filter_label: "Status"
-- filter_value: "All statuses"
-- primary_action: "Create item"
-- secondary_action: "Export list"
-- empty_title: "No items found"
-- empty_body: "Adjust the search or filters and try again."
-- error_message: "Content could not be loaded. Try again."
-- success_message: "Changes saved."
-- cancel_action: "Cancel"
-- confirm_action: "Confirm"
-
-content_rules:
-- Use sentence case and concise labels.
-- Use explicit action verbs.
-- Do not imply urgency without evidence.
-- Preserve meaning at narrow widths and increased text size.
-- Keep labels stable across surfaces.
+Content rules:
+- Use concise sentence-case labels and explicit verbs.
+- Use examples such as “Sample item”, “28 Nov 2026”, and “No items found”.
+- Keep labels persistent; never rely on placeholder text.
+- Use text with icons or shapes for status; never color alone.
+- Use 24-hour time when time is required.
