@@ -1,6 +1,6 @@
-POSITIONING: Precise and modular; support comparison, adjustment, and controlled configuration.
-PALETTE_RATIONALE: Cool gray foundation, near-black text, white work surfaces, and restrained violet active state rely on borders and spacing for hierarchy.
-TYPE_RATIONALE: Geometric-neutral sans serif with aligned numerals, compact labels, and distinct helper text.
-LAYOUT_RULES: Explicit modular grid; split view on wide screens; sequential panels on compact screens; controls align to shared columns; summaries stay in flow.
-MOTION_INTENT: Subtle resize and confirmation transitions clarify changes; no bounce, parallax, or looping movement.
-AVOIDED_TRAPS: Control-panel density, unexplained abbreviations, color-only states, obstructive pinned content, and ambiguous irreversible actions.
+Positioning: Editorial Index — spacious discovery and comparison within a structured catalog.
+Palette rationale: Soft stone base, ink text, muted teal accent, and pale tonal panels create distinction without noise.
+Type rationale: Neutral sans serif for controls with a restrained display face for section titles; preserve predictable wrapping and fallback behavior.
+Layout rules: Aligned asymmetric card grid, larger preview region, grouped filters above content, generous section spacing, single-column mobile flow.
+Motion intent: Gentle shared-position transitions between index and detail; no parallax or continuous animation.
+Avoided traps: Ambiguous composition, oversized titles, ornamental imagery, inconsistent card heights, and weak focus states.
