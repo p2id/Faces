@@ -1,16 +1,17 @@
-targets:
-- Meet WCAG 2.2 AA.
-- Use semantic HTML and logical reading and focus order.
-- Contrast: 4.5:1 normal text; 3:1 large text and graphical boundaries.
-- Focus: visible 2px ring with 3:1 contrast against adjacent colors.
-- Interactive targets: minimum 44x44px.
-- Zoom and reflow: usable at 200% zoom and 400% equivalent narrow width.
-- Motion: honor prefers-reduced-motion; never require animation to understand status.
-- Forms: persistent labels, clear instructions, associated errors, recovery guidance.
-- Status: announce loading, success, and error states without unnecessary focus changes.
-- Controls: every control has an accessible name and keyboard operation.
-- Icons: pair icon-only controls with accessible names; do not use color alone.
-- Tables: provide caption or title, header associations, and row or column context.
-- Dialogs: labelled title, focus containment, safe Escape behavior, and focus restoration.
-- Navigation: provide landmarks, current-location indication, and a skip-to-main link.
-- Content: preserve meaning when text size, contrast, or input method changes.
+Targets:
+- WCAG 2.2 AA baseline.
+- Complete keyboard operation for every interactive function.
+- Visible focus with at least 3:1 contrast against adjacent colors.
+- Text contrast at least 4.5:1; large text at least 3:1.
+- Non-text contrast at least 3:1 for controls, boundaries, and focus.
+- Interactive target size at least 44×44 CSS px.
+- Every control has a correct semantic role and accessible name.
+- Programmatically expose labels, descriptions, values, errors, and relationships.
+- Never communicate status through color alone.
+- Respect reduced-motion preferences.
+- Announce async status, validation, and important messages through suitable live regions.
+- Dialogs trap focus, support predictable dismissal, and return focus to the invoking control.
+- Tables expose captions, headers, relationships, and sort state.
+- Form errors appear beside fields and in a submission summary where needed.
+- Support 200% zoom and reflow at 320 CSS px.
+- Permit two-dimensional scrolling only inside bounded data-table regions.
