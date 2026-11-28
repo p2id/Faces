@@ -1,19 +1,18 @@
-flowchart TD
-  A[Entry] --> B[View overview]
-  B --> C{Choose action}
-  C --> D[Edit or configure]
-  C --> E[Review details]
-  D --> F{Valid state?}
-  F -->|No| G[Show local correction]
-  G --> D
-  F -->|Yes| H[Confirm change]
-  H --> I[Show completed state]
-  E --> J[Return to overview]
-  I --> J
-  J --> B
-
-Rationale: The path covers orientation, action, validation, confirmation, completion, and return.
-Quality gates: each action has a destination; invalid states have local guidance; completion differs from progress; return is available.
-Repository intent: /projects/project-001/sections/h/flows.mmd is the canonical interaction narrative.
-Writing rule: use short neutral verbs and one outcome per node.
-Publishing rule: publish only when node names match the state matrix and responsive behavior is documented.
+flowchart LR
+A[Entry] --> B[Orient]
+B --> C{Content available?}
+C -->|Yes| D[Review]
+C -->|No| E[Empty guidance]
+C -->|Unavailable| F[Loading]
+C -->|Failure| G[Recovery message]
+F --> C
+G --> H[Retry or return]
+H --> C
+E --> I[Start action]
+I --> D
+D --> J{Action valid?}
+J -->|Yes| K[Confirmation]
+J -->|No| L[Inline correction]
+L --> D
+K --> M[Updated view]
+Documentation: Covers orientation, availability, validation, completion, and recovery. Rationale: the primary path remains explicit without implementation or service coupling. Quality gates: reachable entry, visible progress, recoverable failure, reversible non-destructive actions, completion confirmation, and no dead ends. Repository path intent: /projects/project-001/design/sections/g/flows.mmd. Writing rule: use concise observable verbs. Publishing rule: maintain one canonical primary flow and synchronize linked states.
