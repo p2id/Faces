@@ -1,21 +1,18 @@
-breakpoints:
-- compact: 0-599px
-- medium: 600-959px
-- expanded: 960-1279px
-- wide: 1280px+
+Breakpoints:
+- Compact: 0–599px.
+- Standard: 600–1023px.
+- Wide: 1024–1439px.
+- Expanded: 1440px and above.
 
-responsive_rules:
-- Use mobile-first styles.
-- Content padding: 16px compact, 24px medium, 32px expanded and wide.
-- Shell: one column compact; two-region layout expanded and wide.
-- Navigation: collapse secondary links compact; retain the current location label.
-- Grid: one column compact, two medium, three expanded, four wide.
-- Card minimum width: 240px.
-- Filters: stacked compact; inline medium and above.
-- Tables: transform to labeled cards below 600px when relationships remain clear.
-- Actions: full-width compact; inline and right-aligned expanded and wide.
-- Dialogs: full-height with 16px inset compact; max-width 560px medium and above.
-- Typography: display 28/34 compact; 36/44 expanded; body 16/24 all sizes.
-- Targets: minimum 44x44px at every breakpoint.
-- Overflow: wrap labels; use horizontal scrolling only for genuinely tabular content.
-- Never rely on hover-only actions or conceal essential content through truncation.
+Responsive rules:
+- Container padding: 16px compact, 24px standard, 32px wide.
+- Limit text columns to 720px; maintain a minimum layout width of 320px.
+- Collapse primary navigation below 768px.
+- Stack multi-column forms below 768px with 16px gaps.
+- Use a bounded horizontal-scroll region for tables below 768px.
+- Move secondary actions to overflow below 600px.
+- Use full-width dialogs below 600px with 16px inset; cap at 560px above 600px.
+- Keep interactive targets at least 44×44px.
+- Preserve reading order when columns stack.
+- Avoid page-level horizontal scrolling.
+- Reduce heading scale one step below 600px; keep body text at least 16px.
