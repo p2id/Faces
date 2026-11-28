@@ -1,47 +1,40 @@
-app_shell:
-- anatomy: skip link, header, navigation, main region, optional footer
-- variants: compact, expanded
-- states: default, loading, error, empty, success
-- usage: establish predictable landmarks and preserve layout during loading
-- anti-patterns: duplicate landmarks, unreachable skip target, layout shift
-- accessibility: labelled landmarks, skip-to-main link, logical tab order
+Shared anatomy:
+- Region: semantic container with an accessible name when needed.
+- Heading: concise and ordered within the document hierarchy.
+- Content: label, value, hint, or status.
+- Action: explicit verb, visible label, stable target.
+- Status: text plus icon or shape; never color alone.
+- Spacing: token-based grouping with predictable hierarchy.
+- Focus: visible ring that is not clipped.
+- Motion: transform or opacity only; remove nonessential motion when requested.
 
-navigation_item:
-- anatomy: optional icon, text label, active indicator
-- variants: top-level, nested, compact
-- states: default, hover, focus-visible, active, disabled
-- usage: match active state to the current section
-- anti-patterns: unnamed icon-only navigation, color-only active indication
-- accessibility: links for navigation, current-location state exposed programmatically
+Component anatomy, variants, states:
+- Button: label, optional icon, optional progress; primary, secondary, quiet, danger; default, hover, focus-visible, pressed, disabled, loading, success, error.
+- Input: label, control, hint/error, optional affordance; text, search, numeric; empty, filled, focus-visible, read-only, disabled, loading, error, success.
+- Select: label, trigger, option list, hint/error; single, multi; closed, expanded, selected, disabled, loading, error.
+- Checkbox/radio: control, label, hint/error; standard, grouped; unchecked, checked, indeterminate where applicable, focus-visible, disabled, error.
+- Tabs: tab list, triggers, panels; line, pill; default, hover, selected, focus-visible, disabled.
+- Dialog: backdrop, title, body, actions, close; alert, form, confirmation; closed, opening, open, closing, error.
+- Toast/banner: status icon, message, action, dismissal; info, success, warning, error; entering, visible, dismissing, dismissed.
+- Card/table: heading or caption, structured content, action/status; static, interactive, selectable, compact, bordered; default, hover, selected, loading, empty, error.
 
-card:
-- anatomy: heading, supporting content, optional media, optional action
-- variants: metric, content, selectable
-- states: default, hover, focus-visible, selected, disabled, loading, error
-- usage: group related information; make the whole card interactive only for one clear action
-- anti-patterns: nested links or buttons, excessive elevation, truncated essential content
-- accessibility: heading hierarchy, visible selection, one clear accessible name
+Usage:
+- Choose the smallest component that communicates the task.
+- Keep labels stable across state changes.
+- Place recovery actions beside the affected status.
+- Use confirmation for irreversible or high-impact actions.
+- Preserve context when switching views.
 
-table:
-- anatomy: caption, header row, body rows, optional footer
-- variants: compact, standard, responsive
-- states: default, loading, empty, error
-- usage: use only for tabular relationships; expose sorting and filtering context
-- anti-patterns: tables for layout, unnamed row actions, continuous motion
-- accessibility: semantic table, header scope, row context, responsive alternative
+Anti-patterns:
+- Do not combine unrelated actions in one control.
+- Do not hide essential information behind hover.
+- Do not use disabled controls where explanation is required.
+- Do not truncate essential labels or errors.
+- Do not replace semantic controls with clickable containers.
+- Do not use color, motion, or iconography as the only status signal.
 
-toast:
-- anatomy: status indicator, message, optional action, dismiss control
-- variants: info, success, warning, error
-- states: info, success, warning, error, dismissed
-- usage: communicate non-blocking outcomes; allow adequate reading time
-- anti-patterns: critical errors only in a toast, premature dismissal, excessive stacking
-- accessibility: status or alert semantics as appropriate; keyboard-dismissible
-
-modal:
-- anatomy: backdrop, dialog surface, title, body, actions
-- variants: small, medium, confirmation
-- states: closed, open, loading, error, success
-- usage: interrupt only for focused decisions and provide explicit cancellation
-- anti-patterns: modal for simple context, irreversible default action, background interaction
-- accessibility: labelled dialog, focus containment, safe Escape behavior, restored focus
+Accessibility:
+- Preserve logical document order and visible focus.
+- Expose names, roles, values, descriptions, and state changes programmatically.
+- Announce validation, loading completion, and important status changes.
+- Maintain contrast, target size, zoom, reflow, keyboard access, and reduced-motion behavior.
