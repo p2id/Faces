@@ -1,11 +1,20 @@
 # Audit trail
+Project: project-001
+Reference date: 2026-11-28
+Scope: Sections E–H for a generic product experience.
 
-- Project: project-001
-- Date: 2026-11-26
-- Scope: sections E–H covering structure, states, tokens, responsiveness, flows, and specimens.
-- Representation rationale: SVG records geometry; MMD records relationships and paths; HTML records semantic behavior; Markdown records decisions and governance.
-- Quality gate coverage: syntax, naming, state completeness, accessibility cues, responsive behavior, traceability, and publication readiness.
-- Repository path intent: `/projects/project-001/sections/{e,f,g,h}/` contains authoritative sources; previews are non-authoritative.
-- Change rule: record date, artifact, reason, and gate result for each revision.
-- Publication rule: publish only validated files with stable names and resolved references.
-- Exclusions: backend engineering, identity or entity references, workflow leakage, harmful or deceptive content, and human or anthropomorphic elements.
+Coverage:
+- E: hierarchy, wireframes, and baseline states.
+- F: semantic tokens and responsive transformations.
+- G: primary flow and semantic specimens.
+- H: evidence, gaps, path intent, and publication controls.
+
+Quality gates: accessibility, contrast, hierarchy, state completeness, responsive behavior, focus order, content clarity, motion fallback, traceability, and publication readiness.
+
+Representation rationale: SVG expresses inspectable geometry; MMD expresses relationships; HTML expresses semantic examples; MD records decisions and controls.
+
+Dedicated repository path intent: /projects/project-001/design/sections/{e,f,g,h}; shared rules: /projects/project-001/design/shared.
+
+Writing rules: use neutral sentence case, observable behavior, concise labels, and explicit assumptions. Avoid implementation detail, personal data, names, brands, and anthropomorphic language.
+
+Publishing rules: preserve stable paths, date, project id, cross-links, and superseded records. Do not publish with unresolved critical gates.
