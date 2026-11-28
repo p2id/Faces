@@ -1,17 +1,20 @@
 # Gap analysis
-
 Project: project-001
-Date: 2026-11-26
+Reference date: 2026-11-28
 
-| Area | Covered | Gap | Closure condition |
-|---|---|---|---|
-| Structure | Regions and hierarchy | Detailed content inventory | Add when scope is defined |
-| States | Core reusable states | Domain-specific edge states | Extend without renaming base states |
-| Tokens | Foundation-to-component map | Final values | Bind approved semantic values |
-| Responsive | Compact, medium, wide behavior | Content-specific thresholds | Validate against real content |
-| Flows | Main path and correction loop | Optional branches | Add only when required |
-| Specimens | Semantic reference | Full component set | Add prioritized specimens |
-| Publishing | Paths and gates | Recorded validation result | Record before release |
+Covered: primary workspace, baseline states, semantic tokens, three responsive views, primary flow, and semantic specimens.
 
-Rule: keep unresolved gaps visible; do not infer unspecified behavior.
-Priority: resolve accessibility, state, and overflow gaps before visual refinement.
+Open gaps:
+- Confirm compact-layout content limits.
+- Measure component focus indicators.
+- Validate final token contrast.
+- Define localization expansion limits.
+- Add a confirmation pattern if destructive actions are introduced.
+
+Priority: resolve accessibility and state gaps before visual refinement.
+
+Acceptance: each gap records observable evidence, status, decision, affected path, and publication impact. Status values: open, accepted, closed.
+
+Repository path intent: /projects/project-001/design/sections/h/gap-analysis.md.
+
+Writing rule: separate confirmed scope, assumptions, and deferred scope. Publishing rule: retain unresolved items and never remove them without a recorded decision.
