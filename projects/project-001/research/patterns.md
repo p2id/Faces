@@ -1,35 +1,45 @@
-PROJECT_ID: project-001
-DATE: 2026-11-27
-CYCLE_LOCK: 01
+Project: project-001 | Date: 2026-11-28
 
-DOMINANT: clear hierarchy; neutral surfaces; compact cards; persistent primary action; progressive disclosure; consistent spacing; responsive stacking.
-EMERGING: contextual action bars; inline validation; density controls; adaptive navigation; semantic status labels; reduced-motion modes.
-DEPRECATED: decorative gradients; hover-only information; modal-heavy flows; low-contrast text; color-only status; unexplained icon controls.
-OUTLIER: timeline-first navigation; split-pane inspection; monochrome status systems; oversized section numerals; asymmetrical editorial modules.
+DOMINANT
+- Modular cards, compact tables, persistent filters, clear status labels, restrained borders, progressive disclosure, responsive stacking.
 
-VISUAL_DNA: neutral foundation; one restrained accent; high-contrast text; 8px spacing base; 12px radius; 1px borders; low-elevation surfaces.
-INTERACTIONAL_DNA: one primary action per view; predictable focus order; reversible changes; inline feedback; progressive disclosure; keyboard-complete controls.
-ACCESSIBILITY_DNA: WCAG AA contrast target; visible focus; semantic landmarks; descriptive labels; 44px minimum targets; reduced-motion support; no color-only meaning.
-RESPONSIVE_DNA: 12-column wide layout; 4-column compact layout; fluid type; content-driven breakpoints; stacked cards below medium width; primary action remains reachable.
+EMERGING
+- Design tokens, density controls, inline previews, contextual empty states, command-style navigation, motion as state confirmation.
 
-CANDIDATE_DOMAINS
-Planning workspace: organizes objectives, phases, dependencies, and progress.
-Knowledge library: supports searchable, categorized content and reading states.
-Monitoring console: presents status, trends, thresholds, and exceptions.
-Configuration studio: guides setup, preferences, rules, and previews.
-Service catalog: supports browsing, comparison, detail, and selection.
-Analysis dashboard: presents metrics, comparisons, annotations, and summaries.
+DEPRECATED
+- Excessive gradients, decorative dashboards, low-contrast tertiary text, hover-only actions, icon-only navigation, modal-first flows.
 
-WEIGHTED_MATRIX
-Weights: clarity 25; accessibility 20; responsive fit 20; reuse 20; distinctiveness 15.
-Planning workspace: 23+19+19+19+12=92
-Knowledge library: 22+19+18+19+11=89
-Monitoring console: 21+17+19+17+12=86
-Configuration studio: 22+18+18+18+12=88
-Service catalog: 21+18+18+17+13=87
-Analysis dashboard: 21+17+18+18+13=87
+OUTLIER
+- Asymmetric editorial grids, oversized numeric anchors, edge-to-edge data views, monochrome status systems, vertical timeline summaries.
 
-SELECTED_DOMAIN: Planning workspace.
-RATIONALE: Highest composite score with strong hierarchy, broad component reuse, responsive resilience, and neutral applicability.
-CYCLE_LOCK: Preserve the selected domain, extracted DNA, accessibility baseline, and responsive rules for this cycle.
-FALLBACK_RULE: If hierarchy, contrast, focus behavior, or compact layout fails validation, use Knowledge library while retaining the same DNA and accessibility baseline.
+EXTRACTED DNA
+- Visual: neutral canvas, one controlled accent, 8px spacing rhythm, 10–12px radii, thin separators, compact icons, clear hierarchy.
+- Interactional: visible primary action, reversible changes, inline validation, persistent filters, keyboard-complete navigation, progressive disclosure.
+- Accessibility: WCAG AA contrast target, visible focus, non-color status cues, minimum 44px targets, semantic structure, reduced-motion support.
+- Responsive: three-column desktop, two-column tablet, one-column mobile; tables become prioritized cards; secondary controls move to a filter sheet.
+
+CANDIDATE DOMAINS
+- Asset catalog: Browse, filter, compare, and inspect structured items and their states.
+- Status monitor: Review conditions, alerts, dependencies, and recent state changes.
+- Media library: Organize, preview, tag, and retrieve varied content.
+- Learning catalog: Discover, compare, and sequence reusable learning units.
+- Travel planner: Assemble destinations, dates, constraints, and reservations.
+- Resource calendar: View capacity, availability, conflicts, and allocations.
+
+WEIGHTED SCORING MATRIX
+Weights: clarity 30%, repeat-use fit 25%, visual range 20%, accessibility 15%, responsive fit 10%.
+- Asset catalog: 5/5/5/5/5 = 5.00
+- Status monitor: 5/5/4/5/4 = 4.75
+- Media library: 4/4/5/4/5 = 4.30
+- Learning catalog: 4/4/4/5/4 = 4.10
+- Travel planner: 4/3/5/4/4 = 3.95
+- Resource calendar: 5/4/4/4/4 = 4.35
+
+SELECTED DOMAIN RATIONALE
+- Asset catalog scores highest and supports strong hierarchy, repeatable components, meaningful states, varied density, and reliable responsive transformation.
+
+CYCLE LOCK
+- Lock domain, scoring weights, core tokens, hierarchy, accessibility baseline, and responsive rules for the 2026-11-28 cycle under project-001.
+
+FALLBACK RULE
+- If the selected domain cannot support the required content model, use resource calendar while preserving tokens, interaction rules, accessibility targets, and responsive behavior.
