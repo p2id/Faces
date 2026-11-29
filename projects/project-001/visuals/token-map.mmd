@@ -1,25 +1,17 @@
-graph TD
-A[Foundation] --> B[Color]
-A --> C[Type]
-A --> D[Space]
-A --> E[Shape]
-A --> F[Motion]
-B --> B1[Canvas]
-B --> B2[Surface]
-B --> B3[Text]
-B --> B4[Accent]
-B --> B5[Critical]
-C --> C1[Heading]
-C --> C2[Body]
-C --> C3[Label]
-D --> D1[4px scale]
-E --> E1[6px radius]
-E --> E2[1px border]
-F --> F1[150ms feedback]
-F --> F2[250ms transition]
-B1 --> G[Component use]
-C2 --> G
-D1 --> G
-E1 --> G
-F1 --> G
-Documentation: Semantic tokens separate visual intent from component structure. Rationale: aliases support consistent reuse and controlled visual change. Quality gates: contrast, scale consistency, fallback values, naming clarity, reduced-motion behavior, and specimen synchronization. Repository path intent: /projects/project-001/design/sections/f/token-map.mmd. Writing rule: use semantic purpose names rather than raw values. Publishing rule: record impact notes and update dependent artifacts.
+flowchart LR
+A[Source tokens]-->B[Semantic roles]-->C[Component properties]-->D[Responsive output]
+A-->A1[Color]
+A-->A2[Type]
+A-->A3[Space]
+A-->A4[Shape]
+A-->A5[Motion]
+B-->B1[Surface]
+B-->B2[Content]
+B-->B3[Action]
+B-->B4[Status]
+C-->C1[Navigation]
+C-->C2[Field]
+C-->C3[Card]
+C-->C4[Feedback]
+Rationale: semantic roles separate visual decisions from component usage and support consistent replacement.
+Quality gates: stable names, consistent units, role-based contrast, reduced-motion support, and no unassigned visual literals.
