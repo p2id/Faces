@@ -1,14 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 540" role="img" aria-label="Generic responsive layout model">
-<title>Generic responsive layout model</title>
-<rect width="1200" height="540" fill="#F7F8FA"/>
-<g fill="#FFFFFF" stroke="#BFC7D2"><rect x="30" y="45" width="350" height="440" rx="8"/><rect x="425" y="45" width="350" height="440" rx="8"/><rect x="820" y="45" width="350" height="440" rx="8"/></g>
-<g fill="#202733" font-family="sans-serif" font-size="20"><text x="58" y="88">Compact</text><text x="453" y="88">Medium</text><text x="848" y="88">Wide</text></g>
-<g fill="#E8ECF2">
-<rect x="58" y="115" width="294" height="40" rx="5"/><rect x="453" y="115" width="294" height="40" rx="5"/><rect x="848" y="115" width="294" height="40" rx="5"/>
-<rect x="58" y="180" width="294" height="66" rx="5"/><rect x="453" y="180" width="118" height="260" rx="5"/><rect x="590" y="180" width="157" height="260" rx="5"/>
-<rect x="848" y="180" width="215" height="260" rx="5"/><rect x="1080" y="180" width="62" height="260" rx="5"/>
-<rect x="58" y="270" width="294" height="66" rx="5"/><rect x="58" y="360" width="294" height="66" rx="5"/>
-</g>
-<g fill="#5E6877" font-family="sans-serif" font-size="15"><text x="58" y="462">Stacked content; collapsed navigation.</text><text x="453" y="462">Two regions; primary controls persist.</text><text x="848" y="462">Expanded navigation; content grid.</text></g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" role="img" aria-label="Responsive layout bands">
+<rect width="1000" height="420" fill="#f7f8fa"/>
+<g font-family="sans-serif" fill="#17202a"><text x="30" y="36" font-size="20" font-weight="700">Responsive layout bands</text><text x="50" y="94">Compact</text><text x="330" y="94">Standard</text><text x="650" y="94">Wide</text></g>
+<rect x="30" y="116" width="220" height="250" rx="10" fill="#fff" stroke="#aeb7c4"/>
+<rect x="52" y="140" width="176" height="34" rx="5" fill="#dfe4eb"/><rect x="52" y="194" width="176" height="100" rx="5" fill="#eef1f5"/><rect x="52" y="314" width="84" height="28" rx="5" fill="#1f5eff"/>
+<rect x="290" y="116" width="300" height="250" rx="10" fill="#fff" stroke="#aeb7c4"/>
+<rect x="312" y="140" width="256" height="34" rx="5" fill="#dfe4eb"/><rect x="312" y="194" width="116" height="100" rx="5" fill="#eef1f5"/><rect x="444" y="194" width="124" height="100" rx="5" fill="#eef1f5"/><rect x="312" y="314" width="96" height="28" rx="5" fill="#1f5eff"/>
+<rect x="630" y="116" width="340" height="250" rx="10" fill="#fff" stroke="#aeb7c4"/>
+<rect x="652" y="140" width="296" height="34" rx="5" fill="#dfe4eb"/><rect x="652" y="194" width="90" height="120" rx="5" fill="#eef1f5"/><rect x="756" y="194" width="90" height="120" rx="5" fill="#eef1f5"/><rect x="860" y="194" width="88" height="120" rx="5" fill="#eef1f5"/>
 </svg>
-Documentation: Defines behavior-based transformations across compact, medium, and wide layouts. Rationale: content priority remains stable while secondary regions collapse or reorder. Quality gates: no overflow, readable wrapping, minimum target size, preserved focus order, and reduced-motion support. Repository path intent: /projects/project-001/design/sections/f/responsive.svg. Publishing rule: test all three views and document breakpoint rationale by behavior.
+Rules: compact stacks content; standard uses two columns; wide may use three. Navigation collapses before content becomes constrained. Text wraps and controls do not depend on hover.
+Quality gates: no horizontal overflow, stable reading order, reversible breakpoints, usable touch targets, and retained status/recovery actions.
