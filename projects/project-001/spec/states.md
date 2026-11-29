@@ -1,31 +1,28 @@
-State taxonomy: default, hover, focus-visible, pressed, selected, expanded, checked, unchecked, indeterminate, disabled, loading, success, error, empty, read-only.
-
 Component inventory:
-- Button: default, hover, focus-visible, pressed, disabled, loading, success, error.
-- Icon button: default, hover, focus-visible, pressed, disabled, loading, selected.
-- Text input: default, hover, focus-visible, filled, read-only, disabled, loading, error, success.
-- Text area: default, hover, focus-visible, filled, read-only, disabled, loading, error, success.
-- Select: default, hover, focus-visible, expanded, selected, disabled, loading, error.
-- Checkbox: unchecked, hover, focus-visible, pressed, checked, indeterminate, disabled, error.
-- Radio: unchecked, hover, focus-visible, pressed, checked, disabled, error.
-- Switch: off, hover, focus-visible, pressed, on, disabled, loading.
-- Tabs: default, hover, focus-visible, selected, disabled.
-- Accordion: collapsed, hover, focus-visible, expanded, disabled.
-- Dialog: closed, opening, open, closing, error.
-- Drawer: closed, opening, open, closing.
-- Menu: closed, opening, open, highlighted, disabled.
-- Toast: entering, visible, success, warning, error, dismissing, dismissed.
-- Card: default, hover, focus-visible, selected, disabled, loading, empty, error.
-- Data table: loading, populated, sorted, filtered, selected, empty, error, disabled-row.
-- Pagination: default, hover, focus-visible, current, disabled, loading.
-- Tooltip: hidden, delayed, visible, dismissing.
-- Skeleton: loading, resolved, error.
-- Banner: info, success, warning, error, dismissible, dismissed.
+- Page shell: default, loading, empty, error, compact.
+- Header: default, sticky, scrolled, compact, action-disabled.
+- Navigation: expanded, collapsed, current, focus-visible, disabled.
+- Button: default, hover, pressed, focus-visible, disabled, loading, destructive.
+- Icon button: default, hover, pressed, focus-visible, selected, disabled.
+- Input: empty, filled, hover, focus-visible, invalid, disabled, read-only.
+- Search field: empty, typing, populated, no-results, focus-visible, invalid, disabled.
+- Select/filter: closed, open, selected, focus-visible, invalid, disabled.
+- Tabs: default, current, hover, focus-visible, disabled.
+- Badge/status: neutral, ready, review, archived, invalid.
+- Card/row: default, hover, selected, focus-visible, disabled, loading.
+- Table: loading, populated, empty, error, overflow.
+- Pagination: default, current, boundary, disabled.
+- Dialog: closed, opening, open, validation-error, submitting, success, closing.
+- Notice/toast: info, success, warning, error, visible, dismissed.
+- Skeleton: loading, complete, hidden.
+- Tooltip: hidden, visible, focus-visible, unavailable.
 
 State rules:
-- Focus-visible uses a high-contrast two-pixel ring.
-- Disabled controls remain readable and non-interactive.
-- Loading preserves layout and exposes progress semantics.
-- Errors identify the affected region and provide recovery.
+- Loading preserves dimensions and communicates progress.
+- Disabled controls remain legible and non-interactive.
+- Invalid states identify the affected control, issue, and recovery.
 - Empty states explain the condition and provide one relevant action.
-- Success confirms completion without blocking continuation.
+- Error states provide impact and retry or recovery.
+- Focus-visible styling is always retained.
+- Destructive actions require explicit confirmation when consequences persist.
+- Motion has an equivalent reduced-motion presentation.
