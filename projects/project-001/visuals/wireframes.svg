@@ -1,19 +1,26 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-label="Generic product workspace wireframe">
-<title>Generic product workspace</title>
-<rect width="1200" height="760" fill="#F7F8FA"/>
-<rect width="1200" height="64" fill="#FFFFFF" stroke="#D9DEE7"/>
-<rect x="28" y="20" width="180" height="24" rx="5" fill="#E8ECF2"/>
-<rect x="240" y="16" width="360" height="32" rx="5" fill="#F1F3F6"/>
-<rect x="1010" y="16" width="160" height="32" rx="5" fill="#E8ECF2"/>
-<rect x="28" y="92" width="220" height="632" rx="8" fill="#FFFFFF" stroke="#D9DEE7"/>
-<rect x="276" y="92" width="896" height="96" rx="8" fill="#FFFFFF" stroke="#D9DEE7"/>
-<rect x="276" y="212" width="896" height="512" rx="8" fill="#FFFFFF" stroke="#D9DEE7"/>
-<rect x="308" y="120" width="300" height="22" rx="4" fill="#202733"/>
-<rect x="308" y="154" width="470" height="12" rx="4" fill="#AAB3C0"/>
-<rect x="308" y="244" width="190" height="38" rx="5" fill="#E8ECF2"/>
-<rect x="516" y="244" width="170" height="38" rx="5" fill="#E8ECF2"/>
-<rect x="704" y="244" width="170" height="38" rx="5" fill="#E8ECF2"/>
-<rect x="892" y="244" width="248" height="38" rx="5" fill="#F1F3F6"/>
-<path d="M308 320H1140M308 390H1140M308 460H1140M308 530H1140M308 600H1140" stroke="#E5E9EF"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-label="Generic product experience layout">
+<title>Generic product experience layout</title>
+<rect width="960" height="560" fill="#f7f8fa"/>
+<rect x="24" y="24" width="912" height="64" rx="8" fill="#fff" stroke="#c8ced8"/>
+<rect x="48" y="46" width="180" height="18" rx="4" fill="#d9dee7"/>
+<rect x="720" y="44" width="80" height="22" rx="4" fill="#e8ebf0"/>
+<rect x="816" y="44" width="88" height="22" rx="4" fill="#1f5eff"/>
+<rect x="24" y="112" width="224" height="420" rx="8" fill="#fff" stroke="#c8ced8"/>
+<rect x="48" y="144" width="160" height="12" rx="3" fill="#d9dee7"/>
+<rect x="48" y="184" width="160" height="36" rx="6" fill="#e8ebf0"/>
+<rect x="48" y="236" width="160" height="12" rx="3" fill="#d9dee7"/>
+<rect x="48" y="268" width="160" height="12" rx="3" fill="#d9dee7"/>
+<rect x="272" y="112" width="664" height="120" rx="8" fill="#fff" stroke="#c8ced8"/>
+<rect x="296" y="140" width="260" height="18" rx="4" fill="#b9c1ce"/>
+<rect x="296" y="176" width="480" height="12" rx="3" fill="#e0e4ea"/>
+<rect x="272" y="256" width="320" height="276" rx="8" fill="#fff" stroke="#c8ced8"/>
+<rect x="616" y="256" width="320" height="276" rx="8" fill="#fff" stroke="#c8ced8"/>
+<rect x="296" y="284" width="180" height="14" rx="3" fill="#b9c1ce"/>
+<rect x="640" y="284" width="180" height="14" rx="3" fill="#b9c1ce"/>
+<rect x="296" y="328" width="248" height="56" rx="6" fill="#eef1f5"/>
+<rect x="640" y="328" width="248" height="56" rx="6" fill="#eef1f5"/>
+<rect x="296" y="408" width="120" height="32" rx="5" fill="#1f5eff"/>
+<rect x="640" y="408" width="120" height="32" rx="5" fill="#1f5eff"/>
 </svg>
-Documentation: Defines navigation, heading hierarchy, primary controls, content region, and density. Rationale: stable regions support orientation while the content area remains reusable. Quality gates: hierarchy, contrast, focus order, target sizing, empty space, responsive viability, and state coverage. Repository path intent: /projects/project-001/design/sections/e/wireframes.svg. Publishing rule: preserve the viewBox, title, labels, project id, and reference date in accompanying documentation.
+Rationale: a persistent frame, navigation region, summary region, and two content modules show hierarchy without product-specific content.
+Quality gates: landmark order, scalable structure, visible focus path, minimum target size, content-length tolerance, and loading/empty/error coverage.
