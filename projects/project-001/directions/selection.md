@@ -1,4 +1,4 @@
-Selected: Direction A — Quiet Utility.
-Rationale: Best fit for the locked asset-catalog domain; maximizes neutrality, reuse, dense-content clarity, accessibility, and responsive reliability.
-Secondary influence: Use Direction B status semantics and Direction C grouping only when they preserve the locked hierarchy.
-Decision status: Approved for 2026-11-28 under project-001; domain, palette family, and layout-system changes require a new cycle.
+selected_direction: Direction A
+selection_rationale: Best balance of comprehension, reuse, responsive clarity, accessibility, and visual durability.
+adoption_rule: Use Direction A as the baseline; borrow patterns from Directions B and C only when hierarchy, restraint, and accessibility remain intact.
+success_signals: Fast content location, understandable status without color dependence, unambiguous primary actions, and preserved context across viewport sizes.
