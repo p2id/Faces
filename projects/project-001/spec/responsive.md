@@ -1,18 +1,20 @@
 Breakpoints:
-- Compact: 0–599px.
-- Standard: 600–1023px.
-- Wide: 1024–1439px.
-- Expanded: 1440px and above.
+- Compact: 0–479px.
+- Small: 480–767px.
+- Medium: 768–1199px.
+- Large: 1200–1599px.
+- Wide: 1600px and above.
 
 Responsive rules:
-- Container padding: 16px compact, 24px standard, 32px wide.
-- Limit text columns to 720px; maintain a minimum layout width of 320px.
-- Collapse primary navigation below 768px.
-- Stack multi-column forms below 768px with 16px gaps.
-- Use a bounded horizontal-scroll region for tables below 768px.
-- Move secondary actions to overflow below 600px.
-- Use full-width dialogs below 600px with 16px inset; cap at 560px above 600px.
-- Keep interactive targets at least 44×44px.
-- Preserve reading order when columns stack.
-- Avoid page-level horizontal scrolling.
-- Reduce heading scale one step below 600px; keep body text at least 16px.
+- Use 4px spacing increments.
+- Outer padding: 16px compact, 24px small, 32px medium, 40px large.
+- Stack title and actions below 768px.
+- Use full-width controls below 480px and inline controls from 768px.
+- Collapse secondary navigation below 768px.
+- Convert tables to labeled cards below 768px.
+- Place detail below collection below 768px; use a drawer or dialog below 480px.
+- Maintain 44×44px minimum targets at every breakpoint.
+- Preserve reading order and allow essential labels to wrap.
+- Avoid truncating statuses, errors, and action labels.
+- Use horizontal scrolling only for non-essential wide data.
+- Cap content width at 72rem and preserve stable media dimensions.
