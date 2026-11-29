@@ -1,17 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 560" role="img" aria-label="Generic interface state matrix">
-<title>Generic interface state matrix</title>
-<rect width="1100" height="560" fill="#FFFFFF"/>
-<g fill="none" stroke="#C9D0DA">
-<path d="M30 50H1070M30 135H1070M30 220H1070M30 305H1070M30 390H1070M30 475H1070M30 540H1070"/>
-<path d="M30 50V540M220 50V540M440 50V540M650 50V540M850 50V540M1070 50V540"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 400" role="img" aria-label="Interface state matrix">
+<rect width="900" height="400" fill="#fff"/>
+<g font-family="sans-serif" font-size="16" fill="#17202a">
+<text x="25" y="32" font-weight="700">Surface</text><text x="230" y="32" font-weight="700">Ready</text><text x="390" y="32" font-weight="700">Loading</text><text x="550" y="32" font-weight="700">Empty</text><text x="720" y="32" font-weight="700">Error</text>
+<text x="25" y="88">Overview</text><text x="230" y="88">Content</text><text x="390" y="88">Placeholder</text><text x="550" y="88">Prompt</text><text x="720" y="88">Recovery</text>
+<text x="25" y="148">Collection</text><text x="230" y="148">Items</text><text x="390" y="148">Rows</text><text x="550" y="148">Guidance</text><text x="720" y="148">Retry</text>
+<text x="25" y="208">Detail</text><text x="230" y="208">Attributes</text><text x="390" y="208">Skeleton</text><text x="550" y="208">Unavailable</text><text x="720" y="208">Alternative</text>
+<text x="25" y="268">Form</text><text x="230" y="268">Editable</text><text x="390" y="268">Disabled</text><text x="550" y="268">Optional</text><text x="720" y="268">Correction</text>
+<text x="25" y="328">Navigation</text><text x="230" y="328">Selected</text><text x="390" y="328">Transition</text><text x="550" y="328">Reduced</text><text x="720" y="328">Fallback</text>
 </g>
-<g font-family="sans-serif" font-size="17" fill="#202733">
-<text x="55" y="103">State</text><text x="270" y="103">Cue</text><text x="490" y="103">Action</text><text x="700" y="103">Feedback</text><text x="890" y="103">Exit</text>
-<text x="55" y="188">Default</text><text x="270" y="188">Ready content</text><text x="490" y="188">Continue</text><text x="700" y="188">None</text><text x="890" y="188">Action or navigation</text>
-<text x="55" y="273">Loading</text><text x="270" y="273">Reserved skeleton</text><text x="490" y="273">Unavailable</text><text x="700" y="273">Progress cue</text><text x="890" y="273">Content ready</text>
-<text x="55" y="358">Empty</text><text x="270" y="358">Guidance panel</text><text x="490" y="358">Start action</text><text x="700" y="358">Context hint</text><text x="890" y="358">Content added</text>
-<text x="55" y="443">Error</text><text x="270" y="443">Clear alert</text><text x="490" y="443">Retry or return</text><text x="700" y="443">Cause and remedy</text><text x="890" y="443">Recovery succeeds</text>
-<text x="55" y="518">Disabled</text><text x="270" y="518">Reduced emphasis</text><text x="490" y="518">Unavailable</text><text x="700" y="518">Reason when useful</text><text x="890" y="518">Prerequisite met</text>
-</g>
+<g stroke="#c8ced8"><path d="M15 48H880M15 108H880M15 168H880M15 228H880M15 288H880M15 348H880"/><path d="M200 15V360M360 15V360M520 15V360M690 15V360"/></g>
 </svg>
-Documentation: Maps baseline conditions to visible cues, actions, feedback, and exit conditions. Rationale: explicit states reduce ambiguity and support recovery. Quality gates: no silent failure, no color-only meaning, stable layout, readable status, visible focus, and complete transitions. Repository path intent: /projects/project-001/design/sections/e/state-matrix.svg. Publishing rule: retain all baseline states and update the matrix with every state-bearing component change.
+Rationale: each primary surface includes normal, transitional, absent, and recovery conditions.
+Quality gates: every state has a clear status and next action; errors are recoverable; empty states are distinct from failures; status is not conveyed by color alone.
