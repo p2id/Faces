@@ -1,15 +1,16 @@
-Budgets:
-- Critical compressed CSS: ≤100 KB.
-- Critical compressed JavaScript: ≤250 KB.
-- First Contentful Paint: ≤1.8s on a mid-range mobile profile.
-- Largest Contentful Paint: ≤2.5s.
-- Interaction to Next Paint: ≤200ms for common actions.
+Performance budgets:
+- Critical CSS: ≤50 KB compressed.
+- Initial JavaScript: ≤150 KB compressed.
+- First-view transfer: ≤500 KB compressed.
+- First Contentful Paint: ≤1.8 seconds.
+- Largest Contentful Paint: ≤2.5 seconds.
+- Interaction to Next Paint: ≤200 ms.
 - Cumulative Layout Shift: ≤0.1.
-- Interactive readiness: ≤3.5s.
-- Initial requests: ≤30, excluding required platform requests.
-- Above-the-fold images: ≤100 KB each, using responsive formats.
-- Fonts: maximum two families and four loaded weights; use font-display swap.
-- Routine animation duration: ≤200ms using transform or opacity.
-- Defer non-critical regions; virtualize lists over 100 rows.
-- Reserve dimensions for asynchronous content.
-- Remove nonessential motion when reduced motion is requested.
+- Interactive readiness: ≤3.5 seconds.
+- Maximum font families: 2.
+- Maximum font weights: 3.
+- Responsive images use modern formats and lazy loading below the fold.
+- Reserve dimensions for media and asynchronous content.
+- Virtualize collections exceeding 100 visible-capable entries.
+- Avoid autoplay, unnecessary animation, and unbounded polling.
+- Test keyboard, touch, reduced-motion, slow-network, and no-script presentation.
