@@ -1,19 +1,16 @@
 <!doctype html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Generic product specimens</title>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Generic product experience specimen</title>
+<style>
+:root{--surface:#fff;--page:#f7f8fa;--text:#17202a;--muted:#596575;--line:#c8ced8;--accent:#1f5eff}
+*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--text);font:16px/1.5 system-ui,sans-serif}main{max-width:960px;margin:auto;padding:24px}section{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:24px;margin-block:16px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}label{display:block;font-weight:650;margin:12px 0 4px}input,select{width:100%;padding:10px;border:1px solid var(--line);border-radius:6px;font:inherit}button{padding:10px 16px;border:0;border-radius:6px;background:var(--accent);color:#fff;font:inherit;font-weight:650}.notice{padding:12px;border-left:4px solid var(--accent);background:#eef3ff}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #9bb6ff;outline-offset:2px}@media(max-width:640px){main{padding:12px}.grid{grid-template-columns:1fr}section{padding:16px}}
+</style>
 </head>
-<body>
-<main>
-<h1>Product specimens</h1>
-<section aria-labelledby="ready"><h2 id="ready">Content-ready</h2><button type="button">Continue</button></section>
-<section aria-labelledby="empty"><h2 id="empty">Empty</h2><p>No content is available in this view.</p><button type="button">Start action</button></section>
-<section aria-labelledby="loading"><h2 id="loading">Loading</h2><p role="status" aria-live="polite">Loading content.</p></section>
-<section aria-labelledby="error"><h2 id="error">Error</h2><p role="alert">Content could not be displayed.</p><button type="button">Retry</button></section>
-<section aria-labelledby="disabled"><h2 id="disabled">Disabled</h2><button type="button" disabled>Unavailable</button></section>
-</main>
-</body>
-</html>
-Documentation: Isolates semantic structure, labels, states, and content tone for review. Rationale: compact specimens expose accessibility and layout defects early. Quality gates: semantic structure, keyboard operation, visible focus, status announcement, contrast, wrapping, and disabled-state clarity. Repository path intent: /projects/project-001/design/sections/g/specimens.html. Writing and publishing rules: use sentence case, concise neutral labels, no personal data, and publish only after state and responsive checks pass.
+<body><main>
+<section aria-labelledby="title"><h1 id="title">Overview</h1><p>Review current status and continue to the next available action.</p><div class="notice" role="status">Status is ready for review.</div></section>
+<section aria-labelledby="form-title"><h2 id="form-title">Input specimen</h2><div class="grid"><div><label for="field-a">Primary value</label><input id="field-a" name="field-a"></div><div><label for="field-b">Secondary value</label><select id="field-b" name="field-b"><option>Select an option</option></select></div></div><p><button type="button">Continue</button></p></section>
+</main></body></html>
+Rationale: the specimen demonstrates hierarchy, semantic controls, visible focus, status feedback, responsive stacking, and neutral copy.
+Quality gates: keyboard access, label association, focus visibility, readable contrast, responsive reflow, valid landmarks, and no color- or hover-only action.
