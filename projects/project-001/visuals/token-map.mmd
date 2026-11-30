@@ -1,17 +1,29 @@
 flowchart LR
-A[Source tokens]-->B[Semantic roles]-->C[Component properties]-->D[Responsive output]
-A-->A1[Color]
-A-->A2[Type]
-A-->A3[Space]
-A-->A4[Shape]
-A-->A5[Motion]
-B-->B1[Surface]
-B-->B2[Content]
-B-->B3[Action]
-B-->B4[Status]
-C-->C1[Navigation]
-C-->C2[Field]
-C-->C3[Card]
-C-->C4[Feedback]
-Rationale: semantic roles separate visual decisions from component usage and support consistent replacement.
-Quality gates: stable names, consistent units, role-based contrast, reduced-motion support, and no unassigned visual literals.
+A[Foundation] --> B[Color]
+A --> C[Type]
+A --> D[Space]
+A --> E[Shape]
+A --> F[Motion]
+B --> B1[canvas #F7F8FA]
+B --> B2[surface #FFFFFF]
+B --> B3[text #283142]
+B --> B4[accent #356AE6]
+C --> C1[body 16/24]
+C --> C2[heading 24/32]
+D --> D1[unit 4px]
+D --> D2[scale 4 8 12 16 24 32]
+E --> E1[radius 6px]
+E --> E2[border 1px]
+F --> F1[fast 120ms]
+F --> F2[standard 200ms]
+G[Components] --> G1[button]
+G --> G2[field]
+G --> G3[card]
+G --> G4[notice]
+G1 --> B4
+G2 --> C1
+G3 --> E1
+G4 --> B3
+Representation rationale: foundation tokens flow into component decisions for consistency and controlled change.
+Quality gates: visible values map to tokens; contrast is verified; spacing uses the base unit; reduced-motion behavior is defined.
+Repository path intent: /projects/project-001/sections/f/token-map.mmd
