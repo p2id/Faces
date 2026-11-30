@@ -1,6 +1,12 @@
-positioning: Structured knowledge index optimized for comparison, maintenance, and confident retrieval.
-palette_rationale: Near-monochrome canvas with a high-contrast amber selection accent and limited semantic colors; restraint supports dense comparison.
-type_rationale: Functional sans-serif with tabular numerals and clear hierarchy; compact line height is balanced by row spacing and grouping.
-layout_rules: Table-like wide index with configurable priority columns; stacked records on narrow layouts; pin title and primary status; reveal bulk actions only with selection; define empty, loading, and error states.
-motion_intent: Subtle row emphasis, inline confirmation, and reversible removal feedback; avoid animated layout shifts.
-avoided_traps: Spreadsheet overload, tiny targets, truncated critical labels, unconfirmed destructive actions, and inaccessible overflow.
+Positioning:
+Readable insight surface that presents structured information in a calm narrative sequence.
+Palette rationale:
+Soft neutral background, ink text, teal accent, low-saturation semantic colors, and generous space prioritize comprehension.
+Type rationale:
+Readable sans-serif, moderate line length, generous leading, clear summary scale, and consistent label hierarchy.
+Layout rules:
+Use an asymmetric two-column layout, place key findings before supporting detail, preserve context, and convert to a single reading column on narrow screens.
+Motion intent:
+Use minimal section reveals and stable content rendering; avoid parallax, loops, and attention competition.
+Avoided traps:
+Promotional exaggeration, ornamental gradients, long unbroken passages, ambiguous context, and responsive reordering that changes meaning.
