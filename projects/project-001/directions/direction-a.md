@@ -1,6 +1,12 @@
-positioning: Calm reference workspace for finding, reviewing, and organizing structured knowledge.
-palette_rationale: Warm neutral surfaces, graphite text, muted blue accent, and limited semantic colors create a quiet reading environment with reliable action contrast.
-type_rationale: Legible sans-serif with two weights; compact labels support scanning while generous body leading supports extended reading.
-layout_rules: Persistent primary navigation; search at the top of the hierarchy; two-column wide layout; single-column narrow layout; metadata secondary to title and summary; one primary action per view.
-motion_intent: Short fades and small positional transitions communicate loading, selection, and panel changes; honor reduced-motion settings.
-avoided_traps: Decorative gradients, ungrouped dense lists, hover-only actions, color-only states, and stacked modals.
+Positioning:
+Calm analytical workspace prioritizing clarity, orientation, and low visual noise.
+Palette rationale:
+Warm neutral canvas, white surfaces, charcoal text, blue accent, and distinct semantic states provide hierarchy without decoration.
+Type rationale:
+Neutral sans-serif, clear numerals, compact labels, three-level hierarchy, and 1.25–1.5 line-height support scanning.
+Layout rules:
+Use a 12-column grid, 16px base gap, summary metrics first, primary visualization second, and detail records third; collapse by available width.
+Motion intent:
+Use brief opacity and position transitions for state changes only; provide a static reduced-motion mode.
+Avoided traps:
+Dashboard clutter, excessive borders, tiny labels, decorative charts, color-only status, hidden filters, and unnecessary overlays.
