@@ -1,58 +1,55 @@
 meta:
-  date: "2026-11-29"
+  date: "2026-11-30"
   projectId: "project-001"
   layer: semantic
 color:
   background:
-    canvas: "#FFFFFF"
-    surface: "#F7F8FA"
-    raised: "#FFFFFF"
-    inverse: "#17202A"
+    canvas: "#ffffff"
+    surface: "#f7f8fa"
+    raised: "#ffffff"
+    inverse: "#17202a"
   text:
-    primary: "#17202A"
-    secondary: "#53606D"
-    muted: "#6B7785"
-    inverse: "#FFFFFF"
-    disabled: "#9AA5B1"
+    primary: "#17202a"
+    secondary: "#52606d"
+    muted: "#697586"
+    inverse: "#ffffff"
+    link: "#1d5fd1"
   border:
-    default: "#D5DCE3"
-    strong: "#AAB5C0"
-    subtle: "#E8ECF0"
-    focus: "#1459B8"
-  accent:
-    default: "#1459B8"
-    hover: "#0D438C"
-    active: "#092F66"
-    subtle: "#EAF2FF"
-  state:
-    success: "#237A57"
-    successSubtle: "#E8F5EE"
-    warning: "#8A5A00"
-    warningSubtle: "#FFF4D6"
-    error: "#B42318"
-    errorSubtle: "#FDECEA"
-    info: "#1459B8"
-    infoSubtle: "#EAF2FF"
+    subtle: "#d9e1ea"
+    strong: "#9aa8b6"
+    focus: "#1d5fd1"
+  status:
+    info: "#1d5fd1"
+    success: "#1f7a4d"
+    warning: "#9a6700"
+    error: "#b42318"
+    neutral: "#697586"
+  action:
+    primary: "#1d5fd1"
+    primaryHover: "{color.action.primaryPressed}"
+    primaryPressed: "#174ea6"
+    secondary: "#eef3fb"
+    destructive: "#b42318"
 typography:
   fontFamily:
     sans: "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
     mono: "ui-monospace, SFMono-Regular, Consolas, monospace"
-  size:
+  fontSize:
     xs: "0.75rem"
     sm: "0.875rem"
     md: "1rem"
-    lg: "1.125rem"
-    xl: "1.5rem"
-    display: "2rem"
-  lineHeight:
-    tight: "1.2"
-    normal: "1.5"
-    relaxed: "1.65"
-  weight:
+    lg: "1.25rem"
+    xl: "1.75rem"
+    display: "2.25rem"
+  fontWeight:
     regular: 400
     medium: 500
     semibold: 600
     bold: 700
+  lineHeight:
+    tight: 1.2
+    normal: 1.5
+    relaxed: 1.7
 spacing:
   "0": "0"
   "1": "0.25rem"
@@ -64,6 +61,7 @@ spacing:
   "8": "2rem"
   "10": "2.5rem"
   "12": "3rem"
+  "16": "4rem"
 radius:
   none: "0"
   sm: "0.25rem"
@@ -73,48 +71,45 @@ radius:
 border:
   thin: "1px"
   thick: "2px"
-  style: solid
 shadow:
-  none: none
-  sm: "0 1px 2px rgb(23 32 42 / 8%)"
-  md: "0 4px 12px rgb(23 32 42 / 12%)"
-  lg: "0 12px 32px rgb(23 32 42 / 16%)"
+  none: "none"
+  sm: "0 1px 2px rgb(23 32 42 / 0.08)"
+  md: "0 4px 12px rgb(23 32 42 / 0.12)"
 opacity:
   disabled: 0.5
-  muted: 0.72
+  muted: 0.7
   overlay: 0.6
 motion:
   duration:
-    instant: "0ms"
-    fast: "120ms"
+    fast: "100ms"
     normal: "200ms"
-    slow: "320ms"
+    slow: "300ms"
   easing:
     standard: "cubic-bezier(0.2, 0, 0, 1)"
-    emphasized: "cubic-bezier(0.2, 0, 0, 0.2)"
-  reduced: none
+    emphasis: "cubic-bezier(0.2, 0, 0, 1)"
+  reduced: "none"
 layout:
-  contentMax: "72rem"
-  detailWidth: "24rem"
-  controlHeight: "2.75rem"
-  headerHeight: "4rem"
-  gridGap: "{spacing.6}"
+  contentMax: "1200px"
+  readingMax: "840px"
+  sidebarWidth: "280px"
+  gutter: "{spacing.4}"
+  touchTarget: "44px"
 size:
-  targetMin: "2.75rem"
-  iconSm: "1rem"
-  iconMd: "1.25rem"
-  iconLg: "1.5rem"
-  avatar: "2rem"
+  controlHeight: "44px"
+  iconSm: "16px"
+  iconMd: "20px"
+  iconLg: "24px"
 zIndex:
   base: 0
   sticky: 10
   dropdown: 20
-  dialog: 30
+  overlay: 30
   toast: 40
 state:
-  focusRing: "0 0 0 3px {color.accent.subtle}, 0 0 0 5px {color.border.focus}"
+  focusRing: "0 0 0 3px rgb(29 95 209 / 0.32)"
   disabledOpacity: "{opacity.disabled}"
-  selectedBackground: "{color.accent.subtle}"
-  invalidBorder: "{color.state.error}"
-  successText: "{color.state.success}"
+  hoverOpacity: 0.92
+  pressedScale: 0.98
   loadingOpacity: "{opacity.muted}"
+  errorBorder: "{color.status.error}"
+  successBorder: "{color.status.success}"
