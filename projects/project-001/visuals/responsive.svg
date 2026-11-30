@@ -1,12 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 420" role="img" aria-label="Responsive layout bands">
-<rect width="1000" height="420" fill="#f7f8fa"/>
-<g font-family="sans-serif" fill="#17202a"><text x="30" y="36" font-size="20" font-weight="700">Responsive layout bands</text><text x="50" y="94">Compact</text><text x="330" y="94">Standard</text><text x="650" y="94">Wide</text></g>
-<rect x="30" y="116" width="220" height="250" rx="10" fill="#fff" stroke="#aeb7c4"/>
-<rect x="52" y="140" width="176" height="34" rx="5" fill="#dfe4eb"/><rect x="52" y="194" width="176" height="100" rx="5" fill="#eef1f5"/><rect x="52" y="314" width="84" height="28" rx="5" fill="#1f5eff"/>
-<rect x="290" y="116" width="300" height="250" rx="10" fill="#fff" stroke="#aeb7c4"/>
-<rect x="312" y="140" width="256" height="34" rx="5" fill="#dfe4eb"/><rect x="312" y="194" width="116" height="100" rx="5" fill="#eef1f5"/><rect x="444" y="194" width="124" height="100" rx="5" fill="#eef1f5"/><rect x="312" y="314" width="96" height="28" rx="5" fill="#1f5eff"/>
-<rect x="630" y="116" width="340" height="250" rx="10" fill="#fff" stroke="#aeb7c4"/>
-<rect x="652" y="140" width="296" height="34" rx="5" fill="#dfe4eb"/><rect x="652" y="194" width="90" height="120" rx="5" fill="#eef1f5"/><rect x="756" y="194" width="90" height="120" rx="5" fill="#eef1f5"/><rect x="860" y="194" width="88" height="120" rx="5" fill="#eef1f5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 420" role="img" aria-label="Responsive layout rules">
+<title>Responsive layout rules</title>
+<rect width="1080" height="420" fill="#f7f8fa"/>
+<g font-family="Arial,sans-serif" fill="#283142">
+<rect x="24" y="32" width="320" height="340" rx="8" fill="#fff" stroke="#c8ced8"/>
+<rect x="380" y="32" width="320" height="340" rx="8" fill="#fff" stroke="#c8ced8"/>
+<rect x="736" y="32" width="320" height="340" rx="8" fill="#fff" stroke="#c8ced8"/>
+<text x="48" y="68" font-size="18" font-weight="700">Compact ≤599</text>
+<text x="404" y="68" font-size="18" font-weight="700">Mid 600–959</text>
+<text x="760" y="68" font-size="18" font-weight="700">Wide ≥960</text>
+<text x="48" y="108" font-size="15">Single column</text><text x="48" y="136" font-size="15">Collapsed navigation</text><text x="48" y="164" font-size="15">Full-width actions</text><text x="48" y="192" font-size="15">Targets ≥44px</text>
+<text x="404" y="108" font-size="15">Two content bands</text><text x="404" y="136" font-size="15">Condensed navigation</text><text x="404" y="164" font-size="15">Adaptive cards</text><text x="404" y="192" font-size="15">Stable reading width</text>
+<text x="760" y="108" font-size="15">Persistent navigation</text><text x="760" y="136" font-size="15">Multi-column grid</text><text x="760" y="164" font-size="15">Bounded content</text><text x="760" y="192" font-size="15">No excess stretch</text>
+<text x="48" y="280" font-size="14">Order: title → status → action → detail</text>
+<text x="404" y="280" font-size="14">Order: title → summary → detail</text>
+<text x="760" y="280" font-size="14">Order: navigation → summary → detail</text>
+</g>
 </svg>
-Rules: compact stacks content; standard uses two columns; wide may use three. Navigation collapses before content becomes constrained. Text wraps and controls do not depend on hover.
-Quality gates: no horizontal overflow, stable reading order, reversible breakpoints, usable touch targets, and retained status/recovery actions.
+Representation rationale: three width bands express structural adaptation rather than simple scaling.
+Quality gates: no horizontal overflow; meaningful order is preserved; targets are at least 44px; wide content is bounded; text remains readable.
+Repository path intent: /projects/project-001/sections/f/responsive.svg
