@@ -1,20 +1,19 @@
 Breakpoints:
-- Compact: 0–479px.
-- Small: 480–767px.
-- Medium: 768–1199px.
-- Large: 1200–1599px.
-- Wide: 1600px and above.
+- xs: 0–359px
+- sm: 360–767px
+- md: 768–1023px
+- lg: 1024–1439px
+- xl: 1440px+
 
-Responsive rules:
-- Use 4px spacing increments.
-- Outer padding: 16px compact, 24px small, 32px medium, 40px large.
-- Stack title and actions below 768px.
-- Use full-width controls below 480px and inline controls from 768px.
-- Collapse secondary navigation below 768px.
-- Convert tables to labeled cards below 768px.
-- Place detail below collection below 768px; use a drawer or dialog below 480px.
-- Maintain 44×44px minimum targets at every breakpoint.
-- Preserve reading order and allow essential labels to wrap.
-- Avoid truncating statuses, errors, and action labels.
-- Use horizontal scrolling only for non-essential wide data.
-- Cap content width at 72rem and preserve stable media dimensions.
+Rules:
+- Use fluid containers with 16px minimum inline padding and 1200px maximum content width.
+- xs/sm: single column, stacked controls, full-width primary action, collapsible navigation.
+- md: optional two-column content, shared control rows, persistent context.
+- lg/xl: optional sidebar up to 280px, reading column 640–840px, supplementary panel up to 320px.
+- Use at least 44×44px touch targets on coarse pointers.
+- Allow wrapping; never truncate essential labels or errors.
+- Convert dense tables to cards, prioritized columns, or horizontal scroll below md.
+- Use near-full-width dialogs below md and capped dialogs above md.
+- Keep at least 4px spacing between adjacent targets.
+- Support 200% zoom and reflow without loss of content or function.
+- Respect reduced-motion preferences at every breakpoint.
