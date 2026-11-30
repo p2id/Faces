@@ -1,16 +1,14 @@
-Performance budgets:
+Budgets:
+- Initial HTML: ≤100 KB compressed.
 - Critical CSS: ≤50 KB compressed.
-- Initial JavaScript: ≤150 KB compressed.
-- First-view transfer: ≤500 KB compressed.
-- First Contentful Paint: ≤1.8 seconds.
-- Largest Contentful Paint: ≤2.5 seconds.
-- Interaction to Next Paint: ≤200 ms.
+- Pre-interaction JavaScript: ≤150 KB compressed.
+- Largest Contentful Paint: ≤2.5s on representative mid-tier mobile.
+- Interaction responsiveness: ≤100ms.
 - Cumulative Layout Shift: ≤0.1.
-- Interactive readiness: ≤3.5 seconds.
-- Maximum font families: 2.
-- Maximum font weights: 3.
-- Responsive images use modern formats and lazy loading below the fold.
-- Reserve dimensions for media and asynchronous content.
-- Virtualize collections exceeding 100 visible-capable entries.
-- Avoid autoplay, unnecessary animation, and unbounded polling.
-- Test keyboard, touch, reduced-motion, slow-network, and no-script presentation.
+- Local interaction acknowledgement: ≤100ms.
+- Local completion feedback: ≤1s.
+- Fonts: maximum 2 families and 4 weights.
+- Images: responsive, modern format, bounded dimensions, lazy-loaded below the fold.
+- Reserve space for media, fonts, and asynchronous content.
+- Defer non-critical code and decorative effects.
+- Default animation duration: ≤300ms; disable nonessential motion when reduced motion is enabled.
