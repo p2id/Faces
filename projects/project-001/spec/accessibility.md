@@ -1,16 +1,15 @@
-Accessibility targets:
-- WCAG 2.2 AA conformance.
-- Full keyboard operation and logical tab order.
-- Visible focus indicator with at least 3:1 contrast.
-- Text contrast of at least 4.5:1 for normal text and 3:1 for large text.
-- Non-text controls and meaningful graphics at least 3:1 contrast.
-- Interactive target minimum: 44×44 CSS px.
-- Never use color alone for status, selection, validation, or errors.
-- Provide accessible names, roles, values, and relationships.
-- Give every input a visible label and associated help or error text.
-- Announce dynamic status and errors through suitable live regions.
-- Dialogs identify purpose, trap focus, support Escape, and restore focus.
-- Respect reduced-motion preferences.
-- Support 200% text resize and 320px reflow without loss of function.
-- Use semantic landmarks, headings, lists, tables, buttons, and links.
-- Provide meaningful text alternatives for informative graphics.
+Targets:
+- Meet WCAG 2.2 AA for applicable interface content.
+- Provide keyboard access for every interactive function.
+- Maintain visible focus with at least 3:1 contrast against adjacent colors.
+- Maintain 4.5:1 contrast for normal text, 3:1 for large text, and 3:1 for non-text boundaries.
+- Use semantic landmarks and headings in logical order.
+- Provide programmatic labels, descriptions, relationships, and states.
+- Use text, icons, or patterns in addition to color.
+- Announce meaningful asynchronous updates through suitable live regions.
+- Give icon-only controls accessible names.
+- Trap dialog focus while open and return focus on close.
+- Associate errors with fields and summarize multiple errors.
+- Support keyboard, touch, zoom to 200%, reflow, high contrast, and reduced motion.
+- Do not use placeholder text as the only label.
+- Provide captions or transcripts for meaningful media.
