@@ -1,26 +1,33 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-label="Generic product experience layout">
-<title>Generic product experience layout</title>
-<rect width="960" height="560" fill="#f7f8fa"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Generic product experience wireframe">
+<title>Generic product experience wireframe</title>
+<rect width="960" height="640" fill="#f7f8fa"/>
 <rect x="24" y="24" width="912" height="64" rx="8" fill="#fff" stroke="#c8ced8"/>
-<rect x="48" y="46" width="180" height="18" rx="4" fill="#d9dee7"/>
-<rect x="720" y="44" width="80" height="22" rx="4" fill="#e8ebf0"/>
-<rect x="816" y="44" width="88" height="22" rx="4" fill="#1f5eff"/>
-<rect x="24" y="112" width="224" height="420" rx="8" fill="#fff" stroke="#c8ced8"/>
-<rect x="48" y="144" width="160" height="12" rx="3" fill="#d9dee7"/>
-<rect x="48" y="184" width="160" height="36" rx="6" fill="#e8ebf0"/>
-<rect x="48" y="236" width="160" height="12" rx="3" fill="#d9dee7"/>
-<rect x="48" y="268" width="160" height="12" rx="3" fill="#d9dee7"/>
-<rect x="272" y="112" width="664" height="120" rx="8" fill="#fff" stroke="#c8ced8"/>
-<rect x="296" y="140" width="260" height="18" rx="4" fill="#b9c1ce"/>
-<rect x="296" y="176" width="480" height="12" rx="3" fill="#e0e4ea"/>
-<rect x="272" y="256" width="320" height="276" rx="8" fill="#fff" stroke="#c8ced8"/>
-<rect x="616" y="256" width="320" height="276" rx="8" fill="#fff" stroke="#c8ced8"/>
-<rect x="296" y="284" width="180" height="14" rx="3" fill="#b9c1ce"/>
-<rect x="640" y="284" width="180" height="14" rx="3" fill="#b9c1ce"/>
-<rect x="296" y="328" width="248" height="56" rx="6" fill="#eef1f5"/>
-<rect x="640" y="328" width="248" height="56" rx="6" fill="#eef1f5"/>
-<rect x="296" y="408" width="120" height="32" rx="5" fill="#1f5eff"/>
-<rect x="640" y="408" width="120" height="32" rx="5" fill="#1f5eff"/>
+<rect x="48" y="46" width="132" height="18" rx="4" fill="#283142"/>
+<rect x="720" y="44" width="72" height="22" rx="4" fill="#e6eaf0"/>
+<rect x="808" y="44" width="96" height="22" rx="4" fill="#356ae6"/>
+<rect x="24" y="112" width="208" height="496" rx="8" fill="#fff" stroke="#c8ced8"/>
+<rect x="48" y="144" width="144" height="16" rx="4" fill="#7a8494"/>
+<rect x="48" y="188" width="144" height="36" rx="6" fill="#edf2ff"/>
+<rect x="48" y="244" width="144" height="16" rx="4" fill="#c8ced8"/>
+<rect x="48" y="284" width="144" height="16" rx="4" fill="#c8ced8"/>
+<rect x="48" y="324" width="144" height="16" rx="4" fill="#c8ced8"/>
+<rect x="256" y="112" width="680" height="104" rx="8" fill="#fff" stroke="#c8ced8"/>
+<rect x="288" y="144" width="240" height="22" rx="4" fill="#283142"/>
+<rect x="288" y="180" width="360" height="12" rx="4" fill="#c8ced8"/>
+<rect x="816" y="148" width="88" height="32" rx="6" fill="#356ae6"/>
+<rect x="256" y="240" width="328" height="160" rx="8" fill="#fff" stroke="#c8ced8"/>
+<rect x="608" y="240" width="328" height="160" rx="8" fill="#fff" stroke="#c8ced8"/>
+<rect x="288" y="272" width="120" height="16" rx="4" fill="#7a8494"/>
+<rect x="640" y="272" width="120" height="16" rx="4" fill="#7a8494"/>
+<circle cx="344" cy="336" r="34" fill="#dce6ff"/>
+<rect x="400" y="320" width="128" height="14" rx="4" fill="#c8ced8"/>
+<circle cx="696" cy="336" r="34" fill="#dce6ff"/>
+<rect x="752" y="320" width="128" height="14" rx="4" fill="#c8ced8"/>
+<rect x="256" y="424" width="680" height="184" rx="8" fill="#fff" stroke="#c8ced8"/>
+<rect x="288" y="456" width="180" height="16" rx="4" fill="#283142"/>
+<path d="M288 560h592M288 520h592M288 480h592M320 552l92-40 80 18 96-66 88 34 92-78" fill="none" stroke="#dfe4ec" stroke-width="2"/>
+<path d="M320 552l92-40 80 18 96-66 88 34 92-78" fill="none" stroke="#356ae6" stroke-width="4"/>
 </svg>
-Rationale: a persistent frame, navigation region, summary region, and two content modules show hierarchy without product-specific content.
-Quality gates: landmark order, scalable structure, visible focus path, minimum target size, content-length tolerance, and loading/empty/error coverage.
+Representation rationale: low-fidelity structure communicates hierarchy, navigation, summary, action placement, and content density without brand commitment.
+Quality gates: hierarchy is clear; primary action has one priority; layout supports 100% and 200% viewing; loading, empty, error, and focus states are documented.
+Repository path intent: /projects/project-001/sections/e/wireframes.svg
