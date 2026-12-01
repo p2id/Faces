@@ -1,8 +1,9 @@
 Supporting evidence summary:
-- Modular grouping and explicit hierarchy support scanning across varied product contexts.
-- Progressive disclosure and inline feedback reduce clutter while preserving discoverability.
-- Contrast, visible focus, text labels, non-color status, and reduced-motion alternatives establish accessible defaults.
-- Container-based reflow is more reusable than fixed device-specific layouts.
-- Analytics workspace leads the weighted comparison at 4.80/5, followed by Review queue at 4.60/5.
-- Confidence is high for foundational patterns, medium for domain selection, and low for unvalidated density, accent, and content details.
-- Required validation points: information density, chart treatment, accent contrast, narrow-screen transformation, and keyboard flow.
+- Visible hierarchy and stable orientation improve comprehension across generic product experiences.
+- Modular surfaces adapt well to varied information density and screen widths.
+- Accessibility is strongest when contrast, labels, focus, keyboard access, target sizing, and motion preferences are core behavior.
+- Responsive quality depends on prioritizing content rather than shrinking desktop layouts.
+- Neutral palettes with semantic accents support broad reuse and reduce interpretive bias.
+- Planning workspace provides the widest coverage of organization, status, comparison, filtering, feedback, and responsive states.
+- Domain ranking is a decision aid; scores should change only when new product evidence materially changes fit.
+- Confidence is high for hierarchy, accessibility, responsiveness, and predictability; medium for domain ranking and visual preference.
