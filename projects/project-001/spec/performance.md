@@ -1,14 +1,14 @@
-Budgets:
+# Performance Budgets
 - Initial HTML: ≤100 KB compressed.
 - Critical CSS: ≤50 KB compressed.
-- Pre-interaction JavaScript: ≤150 KB compressed.
-- Largest Contentful Paint: ≤2.5s on representative mid-tier mobile.
-- Interaction responsiveness: ≤100ms.
+- Initial route script: ≤170 KB compressed.
+- Initial transfer: ≤500 KB compressed, excluding selected media.
+- First Contentful Paint: ≤1.8s.
+- Largest Contentful Paint: ≤2.5s on a representative mobile connection.
+- Interaction to Next Paint: ≤200ms for common actions.
 - Cumulative Layout Shift: ≤0.1.
-- Local interaction acknowledgement: ≤100ms.
-- Local completion feedback: ≤1s.
-- Fonts: maximum 2 families and 4 weights.
-- Images: responsive, modern format, bounded dimensions, lazy-loaded below the fold.
-- Reserve space for media, fonts, and asynchronous content.
-- Defer non-critical code and decorative effects.
-- Default animation duration: ≤300ms; disable nonessential motion when reduced motion is enabled.
+- Initial load long tasks: fewer than two tasks over 50ms.
+- Images: responsive formats, explicit dimensions, lazy-load below-fold media.
+- Rendering: reserve space for loading, error, and feedback content.
+- Interaction: debounce search, limit visible result work, avoid repeated full-page recalculation.
+- Optional resource failures must not block core content or primary actions.
