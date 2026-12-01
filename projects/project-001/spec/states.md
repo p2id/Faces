@@ -1,33 +1,32 @@
-Component inventory:
-- Header: default, compact, scrolled, navigation-expanded, disabled-action.
-- Navigation item: default, hover, focus-visible, active, visited, disabled.
-- Breadcrumb: default, current, collapsed, unavailable.
-- Heading block: default, with-status, loading, error.
-- Search field: empty, focused, filled, loading, no-results, invalid, disabled, read-only.
-- Select/filter: closed, open, selected, multi-selected, invalid, disabled.
-- Sort control: default, selected, open, disabled.
-- View switcher: list-selected, grid-selected, focus-visible, disabled.
-- Button: default, hover, pressed, focus-visible, loading, success, disabled, destructive, destructive-confirmation.
-- Link: default, hover, focus-visible, visited, disabled.
-- Card: default, hover, focused, selected, disabled, loading, unavailable.
-- List row: default, hover, focused, selected, expanded, disabled, loading.
-- Badge/status: neutral, positive, informative, caution, negative, disabled.
-- Tooltip: hidden, visible, delayed, dismissed.
-- Dialog/popover: closed, opening, open, validation-error, submitting, success, closing.
-- Text input: empty, focused, filled, invalid, valid, disabled, read-only.
-- Text area: empty, focused, filled, invalid, valid, disabled, read-only.
-- Checkbox: unchecked, checked, indeterminate, focused, disabled, invalid.
-- Radio group: unselected, selected, focused, disabled, invalid.
-- Tabs: inactive, active, focused, disabled, overflow.
-- Banner/alert: info, success, warning, error, dismissible, dismissed.
-- Progress indicator: not-started, active, complete, error.
-- Skeleton region: loading, loaded, failed.
-- Empty state: default, filtered, recoverable-error.
-- Pagination: default, current, unavailable, loading, disabled.
+# Component Inventory and States
+- App shell: default, loading, constrained, error, offline, focus-visible.
+- Header: default, compact, action-hover, action-pressed, action-disabled, focus-visible.
+- Navigation: default, selected, hover, pressed, disabled, focus-visible, collapsed.
+- Search field: empty, filled, focused, invalid, disabled, read-only.
+- Select: closed, open, selected, invalid, disabled, focus-visible.
+- Filter bar: default, active-filter, reset-available, loading, disabled.
+- Result collection: loading, populated, empty, filtered-empty, error, stale, paginated.
+- Result card: default, hover, pressed, selected, disabled, focus-visible.
+- Detail panel: placeholder, loading, populated, editing, saving, saved, validation-error, error.
+- Text input: empty, filled, focused, invalid, disabled, read-only.
+- Text area: empty, filled, focused, invalid, disabled, read-only.
+- Button: default, hover, pressed, focus-visible, disabled, loading, destructive.
+- Checkbox: unchecked, checked, indeterminate, focus-visible, disabled, invalid.
+- Radio group: unselected, selected, focus-visible, disabled, invalid.
+- Badge: neutral, positive, warning, negative, informative, disabled.
+- Alert: info, success, warning, error, dismissible, dismissed.
+- Progress: determinate, indeterminate, complete, failed.
+- Empty state: default, filtered, retryable.
+- Dialog: closed, opening, open, submitting, validation-error, closing.
+- Toast: queued, visible, paused, dismissed, action-available.
+- Tooltip: hidden, visible, focus-visible, delayed.
+- Pagination: default, selected-page, previous-disabled, next-disabled, loading.
+- Footer: default, compact, link-hover, link-focus-visible.
 
-State rules:
-- Focus-visible is distinct from hover.
-- Loading preserves structure and prevents layout shift.
-- Disabled controls remain perceivable and non-interactive.
-- Errors identify location and recovery action.
-- Success confirms completion without blocking navigation.
+## State Rules
+- Loading preserves layout dimensions and exposes progress text.
+- Disabled controls remain readable and non-interactive.
+- Invalid controls include adjacent text guidance.
+- Focus-visible uses a persistent high-contrast outline.
+- Success and error states remain perceivable without color.
+- Consequential destructive actions require explicit confirmation.
