@@ -1,21 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1080 420" role="img" aria-label="Responsive layout rules">
-<title>Responsive layout rules</title>
-<rect width="1080" height="420" fill="#f7f8fa"/>
-<g font-family="Arial,sans-serif" fill="#283142">
-<rect x="24" y="32" width="320" height="340" rx="8" fill="#fff" stroke="#c8ced8"/>
-<rect x="380" y="32" width="320" height="340" rx="8" fill="#fff" stroke="#c8ced8"/>
-<rect x="736" y="32" width="320" height="340" rx="8" fill="#fff" stroke="#c8ced8"/>
-<text x="48" y="68" font-size="18" font-weight="700">Compact ≤599</text>
-<text x="404" y="68" font-size="18" font-weight="700">Mid 600–959</text>
-<text x="760" y="68" font-size="18" font-weight="700">Wide ≥960</text>
-<text x="48" y="108" font-size="15">Single column</text><text x="48" y="136" font-size="15">Collapsed navigation</text><text x="48" y="164" font-size="15">Full-width actions</text><text x="48" y="192" font-size="15">Targets ≥44px</text>
-<text x="404" y="108" font-size="15">Two content bands</text><text x="404" y="136" font-size="15">Condensed navigation</text><text x="404" y="164" font-size="15">Adaptive cards</text><text x="404" y="192" font-size="15">Stable reading width</text>
-<text x="760" y="108" font-size="15">Persistent navigation</text><text x="760" y="136" font-size="15">Multi-column grid</text><text x="760" y="164" font-size="15">Bounded content</text><text x="760" y="192" font-size="15">No excess stretch</text>
-<text x="48" y="280" font-size="14">Order: title → status → action → detail</text>
-<text x="404" y="280" font-size="14">Order: title → summary → detail</text>
-<text x="760" y="280" font-size="14">Order: navigation → summary → detail</text>
-</g>
-</svg>
-Representation rationale: three width bands express structural adaptation rather than simple scaling.
-Quality gates: no horizontal overflow; meaningful order is preserved; targets are at least 44px; wide content is bounded; text remains readable.
-Repository path intent: /projects/project-001/sections/f/responsive.svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-label="Responsive layout bands">
+<rect width="960" height="420" fill="#fff"/><g fill="none" stroke="#667085" stroke-width="2"><rect x="24" y="24" width="280" height="330" rx="8"/><rect x="340" y="24" width="280" height="330" rx="8"/><rect x="656" y="24" width="280" height="330" rx="8"/><rect x="48" y="72" width="232" height="48" rx="6"/><rect x="48" y="144" width="232" height="168" rx="6"/><rect x="364" y="72" width="232" height="48" rx="6"/><rect x="364" y="144" width="232" height="80" rx="6"/><rect x="364" y="240" width="112" height="72" rx="6"/><rect x="484" y="240" width="112" height="72" rx="6"/><rect x="680" y="72" width="232" height="48" rx="6"/><rect x="680" y="144" width="112" height="168" rx="6"/><rect x="808" y="144" width="104" height="168" rx="6"/></g><g fill="#667085" font-family="sans-serif" font-size="16"><text x="48" y="52">Narrow</text><text x="364" y="52">Medium</text><text x="680" y="52">Wide</text></g></svg>
+Responsive rationale: preserve task order, readable measure, target size, and content priority rather than device labels. Gates: no horizontal overflow, predictable reflow, usable controls, preserved meaning at text zoom, and matching visual and document order.
