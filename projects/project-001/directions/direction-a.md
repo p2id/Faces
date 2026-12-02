@@ -1,6 +1,6 @@
-POSITIONING: Calm operational clarity for organizing priorities and next steps.
-PALETTE RATIONALE: Warm off-white canvas, charcoal text, slate surfaces, and muted blue accent reduce fatigue while preserving action prominence.
-TYPE RATIONALE: Neutral sans serif with strong x-height, compact headings, 1.45 body line height, and tabular numerals.
-LAYOUT RULES: Persistent wide-screen navigation; single-column narrow-screen layout; summary strip above the primary list or board; filters near results; detail in a drawer.
-MOTION INTENT: Short transitions for drawers, filtering, and saved states; no looping motion; honor reduced-motion preferences.
-AVOIDED TRAPS: Overloaded dashboards, excessive color coding, hidden filters, equal emphasis for all actions, drag-only interaction, ambiguous statuses.
+Positioning: Calm, precise planning surface for quick orientation and low-friction action.
+Palette rationale: Warm neutral base, charcoal text, slate controls, and one cool-blue accent create hierarchy without noise.
+Type rationale: Legible neutral sans serif, high x-height, tabular numerals for dates, and three restrained text levels.
+Layout rules: Context row first; summary above detail; two-column desktop grid; 8px spacing rhythm; single-column mobile collapse.
+Motion intent: Short opacity and position transitions for state changes; no decorative motion; honor reduced-motion settings.
+Avoided traps: Overloaded dashboards, excessive color coding, hidden filters, tiny date controls, modal-first editing.
