@@ -1,40 +1,39 @@
-# Product Experience Specification
-Date: 2026-12-01
 Project: project-001
+Date: 2026-12-02
+Scope: Generic, reusable product experience.
 
-## Surfaces
-- Overview: page title, filters, result collection, selected-item summary.
-- Detail: title, status, metadata, description, actions.
-- Feedback: loading, empty, validation, error, success.
-- Navigation: header, section navigation, contextual back action.
+Surfaces:
+- Responsive application shell
+- Overview surface
+- Collection surface
+- Detail surface
+- Feedback, loading, empty, error, and offline surfaces
 
-## Sections
-1. Header: product label, page title, utility actions.
-2. Filter bar: search, category, status, reset.
-3. Results: count, sort, cards or rows, pagination.
-4. Detail panel: selected item, metadata, description, actions.
-5. Feedback region: inline messages, alerts, progress, confirmation.
-6. Footer: version, help, legal links.
+Sections:
+1. Shell: navigation, search, status area, settings.
+2. Header: title, supporting text, primary and secondary actions.
+3. Overview: summary cards, trend panel, recent activity.
+4. Collection: filters, sorting, result list, pagination.
+5. Detail: metadata, grouped information, related items, actions.
+6. Feedback: banners, validation, toasts, confirmation dialog.
+7. Footer: legal links, support link, version label.
 
-## Real Content Examples
-- Page title: "Product overview"
-- Search placeholder: "Search products"
-- Filter label: "Status"
-- Options: "All", "Active", "Archived"
-- Result count: "24 products"
-- Item title: "Standard plan"
-- Metadata: "Updated 1 Dec 2026 · 12 features"
-- Description: "Core features for everyday product use."
-- Primary action: "View details"
-- Secondary action: "Save changes"
-- Empty message: "No products match these filters."
-- Error message: "Results could not be loaded. Try again."
-- Confirmation: "Changes saved."
-- Validation: "Enter a valid product name."
+Real content examples:
+- Title: “Overview”
+- Supporting text: “Review current activity and recent changes.”
+- Primary action: “Create item”
+- Search placeholder: “Search items”
+- Filter: “Status”; values: “All”, “Active”, “Archived”
+- Empty message: “No items match these filters.”
+- Loading message: “Loading items…”
+- Error message: “Items could not be loaded. Try again.”
+- Confirmation title: “Archive item?”
+- Confirmation action: “Archive”
+- Success message: “Item archived.”
+- Version label: “Version 1.0.0”
 
-## Content Rules
-- Use concise, literal, sentence-case labels.
-- Keep one primary action per surface.
-- Show status, date, and key metadata near the title.
-- Do not communicate meaning by color alone.
-- Preserve entered values after recoverable errors.
+Content rules:
+- Use concise sentence case and stable labels.
+- Pair icon-only actions with accessible names.
+- Never use color as the only status signal.
+- Keep one clear primary action per context.
