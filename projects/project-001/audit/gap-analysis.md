@@ -1,20 +1,10 @@
 # Gap analysis
-Project: project-001
-Reference date: 2026-11-28
-
-Covered: primary workspace, baseline states, semantic tokens, three responsive views, primary flow, and semantic specimens.
-
-Open gaps:
-- Confirm compact-layout content limits.
-- Measure component focus indicators.
-- Validate final token contrast.
-- Define localization expansion limits.
-- Add a confirmation pattern if destructive actions are introduced.
-
-Priority: resolve accessibility and state gaps before visual refinement.
-
-Acceptance: each gap records observable evidence, status, decision, affected path, and publication impact. Status values: open, accepted, closed.
-
-Repository path intent: /projects/project-001/design/sections/h/gap-analysis.md.
-
-Writing rule: separate confirmed scope, assumptions, and deferred scope. Publishing rule: retain unresolved items and never remove them without a recorded decision.
+| Area | Coverage | Remaining gap | Resolution gate |
+|---|---|---|---|
+| Structure | Complete | Representative content scale needs review | Confirm hierarchy and measure |
+| States | Broad | Recovery wording is generic | Validate every entry and exit path |
+| Tokens | Defined | Theme values are unassigned | Map semantic tokens and check contrast |
+| Responsive | Defined | Thresholds need calibration | Test narrow, medium, wide, and text zoom |
+| Accessibility | Baseline | Manual and automated checks pending | Pass keyboard, focus, contrast, semantics |
+| Documentation | Complete | Revision record requires maintenance | Update audit trail on material change |
+Writing rule: state observable behavior, constraints, rationale, and acceptance criteria; avoid unsupported claims or implied dependencies. Publishing rule: release only when gates pass, gaps have measurable resolution criteria, all paths use `project-001`, and all artifacts use date `2026-12-02`.
