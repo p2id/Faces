@@ -1,32 +1,32 @@
-# Component Inventory and States
-- App shell: default, loading, constrained, error, offline, focus-visible.
-- Header: default, compact, action-hover, action-pressed, action-disabled, focus-visible.
-- Navigation: default, selected, hover, pressed, disabled, focus-visible, collapsed.
-- Search field: empty, filled, focused, invalid, disabled, read-only.
-- Select: closed, open, selected, invalid, disabled, focus-visible.
-- Filter bar: default, active-filter, reset-available, loading, disabled.
-- Result collection: loading, populated, empty, filtered-empty, error, stale, paginated.
-- Result card: default, hover, pressed, selected, disabled, focus-visible.
-- Detail panel: placeholder, loading, populated, editing, saving, saved, validation-error, error.
-- Text input: empty, filled, focused, invalid, disabled, read-only.
-- Text area: empty, filled, focused, invalid, disabled, read-only.
-- Button: default, hover, pressed, focus-visible, disabled, loading, destructive.
-- Checkbox: unchecked, checked, indeterminate, focus-visible, disabled, invalid.
-- Radio group: unselected, selected, focus-visible, disabled, invalid.
-- Badge: neutral, positive, warning, negative, informative, disabled.
-- Alert: info, success, warning, error, dismissible, dismissed.
-- Progress: determinate, indeterminate, complete, failed.
-- Empty state: default, filtered, retryable.
-- Dialog: closed, opening, open, submitting, validation-error, closing.
-- Toast: queued, visible, paused, dismissed, action-available.
-- Tooltip: hidden, visible, focus-visible, delayed.
-- Pagination: default, selected-page, previous-disabled, next-disabled, loading.
-- Footer: default, compact, link-hover, link-focus-visible.
+Component inventory and states:
+- Shell: default, navigation-expanded, navigation-collapsed, offline, degraded.
+- Header: default, compact, with-primary-action, with-secondary-actions, loading.
+- Navigation: expanded, collapsed, selected, hover, focus-visible, disabled.
+- Search field: empty, focused, filled, loading, no-results, invalid, disabled.
+- Button: default, hover, focus-visible, pressed, loading, success, disabled.
+- Icon button: default, hover, focus-visible, pressed, disabled, tooltip-visible.
+- Select: closed, open, placeholder, selected, invalid, loading, disabled.
+- Checkbox: unchecked, checked, indeterminate, focus-visible, invalid, disabled.
+- Radio group: unselected, selected, focus-visible, invalid, disabled.
+- Text input: empty, focused, filled, valid, invalid, disabled, readonly.
+- Textarea: empty, focused, filled, invalid, disabled, readonly.
+- Tabs: default, selected, hover, focus-visible, disabled.
+- Breadcrumbs: default, current, truncated, focus-visible.
+- Card: default, hoverable, selected, focus-within, loading, disabled.
+- Data list: loading, populated, empty, no-results, error, offline.
+- Table: loading, populated, sorted, filtered, empty, error, responsive-stacked.
+- Pagination: default, first-page, middle-page, last-page, disabled, loading.
+- Status badge: neutral, info, positive, warning, critical, disabled.
+- Alert/banner: info, positive, warning, critical, dismissible.
+- Toast: entering, visible, exiting, paused, action-available.
+- Dialog: closed, opening, open, submitting, success, error.
+- Tooltip: hidden, visible, delayed, disabled.
+- Skeleton: active, complete, reduced-motion.
+- Divider: default, section, inset.
 
-## State Rules
-- Loading preserves layout dimensions and exposes progress text.
-- Disabled controls remain readable and non-interactive.
-- Invalid controls include adjacent text guidance.
-- Focus-visible uses a persistent high-contrast outline.
-- Success and error states remain perceivable without color.
-- Consequential destructive actions require explicit confirmation.
+State rules:
+- Focus-visible uses a clear 2px outline and offset.
+- Loading preserves geometry and exposes progress semantics.
+- Errors identify the affected control and corrective action.
+- Empty states explain the condition and provide one relevant next step.
+- Destructive actions require confirmation when consequences are durable.
