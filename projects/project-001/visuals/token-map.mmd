@@ -1,29 +1,21 @@
-flowchart LR
-A[Foundation] --> B[Color]
-A --> C[Type]
-A --> D[Space]
-A --> E[Shape]
-A --> F[Motion]
-B --> B1[canvas #F7F8FA]
-B --> B2[surface #FFFFFF]
-B --> B3[text #283142]
-B --> B4[accent #356AE6]
-C --> C1[body 16/24]
-C --> C2[heading 24/32]
-D --> D1[unit 4px]
-D --> D2[scale 4 8 12 16 24 32]
-E --> E1[radius 6px]
-E --> E2[border 1px]
-F --> F1[fast 120ms]
-F --> F2[standard 200ms]
-G[Components] --> G1[button]
-G --> G2[field]
-G --> G3[card]
-G --> G4[notice]
-G1 --> B4
-G2 --> C1
-G3 --> E1
-G4 --> B3
-Representation rationale: foundation tokens flow into component decisions for consistency and controlled change.
-Quality gates: visible values map to tokens; contrast is verified; spacing uses the base unit; reduced-motion behavior is defined.
-Repository path intent: /projects/project-001/sections/f/token-map.mmd
+graph LR
+ A[Semantic tokens] --> B[Color]
+ A --> C[Type]
+ A --> D[Space]
+ A --> E[Shape]
+ A --> F[Motion]
+ B --> B1[Canvas]
+ B --> B2[Surface]
+ B --> B3[Content]
+ B --> B4[Action]
+ C --> C1[Heading]
+ C --> C2[Body]
+ C --> C3[Meta]
+ D --> D1[Inset]
+ D --> D2[Stack]
+ D --> D3[Cluster]
+ E --> E1[Radius]
+ E --> E2[Border]
+ F --> F1[Duration]
+ F --> F2[Reduced motion]
+Mapping rationale: components consume semantic tokens rather than raw values. Raw values require documented rationale, contrast review, and impact review. Token names remain stable across themes and sections.
