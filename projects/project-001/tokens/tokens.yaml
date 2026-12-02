@@ -1,56 +1,34 @@
 meta:
-  project: project-001
-  date: 2026-12-01
-  layer: semantic
+  projectId: project-001
+  date: 2026-12-02
 color:
-  bg:
-    canvas: "{color.neutral.0}"
-    surface: "{color.neutral.100}"
-    subtle: "{color.neutral.200}"
-    inverse: "{color.neutral.900}"
-  text:
-    primary: "{color.neutral.900}"
-    secondary: "{color.neutral.650}"
-    muted: "{color.neutral.550}"
-    inverse: "{color.neutral.0}"
-    link: "{color.blue.700}"
+  background:
+    canvas: "#FFFFFF"
+    surface: "#F8FAFC"
+    raised: "#FFFFFF"
+    inverse: "#0F172A"
+  content:
+    primary: "#0F172A"
+    secondary: "#475569"
+    muted: "#64748B"
+    inverse: "#FFFFFF"
   border:
-    default: "{color.neutral.300}"
-    strong: "{color.neutral.500}"
-    focus: "{color.blue.600}"
-  action:
-    primary: "{color.blue.700}"
-    primaryHover: "{color.blue.800}"
-    primaryPressed: "{color.blue.900}"
-    secondary: "{color.neutral.100}"
+    default: "#CBD5E1"
+    strong: "#94A3B8"
+    focus: "#2563EB"
+  accent:
+    default: "#2563EB"
+    hover: "#1D4ED8"
+    pressed: "#1E40AF"
   state:
-    info: "{color.blue.700}"
-    success: "{color.green.700}"
-    warning: "{color.amber.700}"
-    danger: "{color.red.700}"
-  neutral:
-    "0": "#FFFFFF"
-    "100": "#F8FAFC"
-    "200": "#E2E8F0"
-    "300": "#CBD5E1"
-    "500": "#64748B"
-    "550": "#475569"
-    "650": "#334155"
-    "900": "#0F172A"
-  blue:
-    "600": "#2563EB"
-    "700": "#1D4ED8"
-    "800": "#1E40AF"
-    "900": "#1E3A8A"
-  green:
-    "700": "#15803D"
-  amber:
-    "700": "#B45309"
-  red:
-    "700": "#B91C1C"
+    info: "#2563EB"
+    positive: "#15803D"
+    warning: "#B45309"
+    critical: "#B91C1C"
+    disabled: "#94A3B8"
 typography:
   fontFamily:
-    sans: "system-ui, sans-serif"
+    base: "system-ui, sans-serif"
     mono: "ui-monospace, monospace"
   size:
     xs: "0.75rem"
@@ -59,15 +37,15 @@ typography:
     lg: "1.125rem"
     xl: "1.5rem"
     2xl: "2rem"
+  lineHeight:
+    tight: "1.2"
+    normal: "1.5"
+    loose: "1.7"
   weight:
     regular: "400"
     medium: "500"
     semibold: "600"
     bold: "700"
-  lineHeight:
-    tight: "1.2"
-    normal: "1.5"
-    loose: "1.7"
 spacing:
   "0": "0"
   "1": "0.25rem"
@@ -77,9 +55,7 @@ spacing:
   "6": "1.5rem"
   "8": "2rem"
   "12": "3rem"
-  "16": "4rem"
 radius:
-  none: "0"
   sm: "0.25rem"
   md: "0.5rem"
   lg: "0.75rem"
@@ -87,16 +63,14 @@ radius:
 border:
   thin: "1px"
   thick: "2px"
-  focus: "2px"
 shadow:
   none: "none"
   sm: "0 1px 2px rgb(15 23 42 / 0.08)"
   md: "0 4px 12px rgb(15 23 42 / 0.12)"
-  lg: "0 12px 32px rgb(15 23 42 / 0.16)"
 opacity:
   disabled: "0.5"
-  muted: "0.7"
-  overlay: "0.6"
+  muted: "0.72"
+  overlay: "0.56"
 motion:
   duration:
     fast: "120ms"
@@ -107,32 +81,25 @@ motion:
     emphasized: "cubic-bezier(0.2, 0, 0, 1)"
   reduced: "0ms"
 layout:
-  contentMax: "80rem"
-  readingMax: "42rem"
-  columns: "12"
-  gutter: "{spacing.6}"
+  contentMax: "90rem"
+  textMax: "45rem"
   pagePadding: "{spacing.4}"
+  sectionGap: "{spacing.8}"
+  gridGap: "{spacing.6}"
 size:
   controlHeight: "2.75rem"
-  icon: "1.25rem"
+  iconSm: "1rem"
+  iconMd: "1.25rem"
+  iconLg: "1.5rem"
   touchTarget: "2.75rem"
 zIndex:
   base: "0"
   sticky: "10"
-  dropdown: "20"
-  toast: "30"
-  modal: "40"
+  popover: "20"
+  dialog: "30"
+  toast: "40"
 state:
-  focusRing:
-    width: "{border.focus}"
-    color: "{color.border.focus}"
-    offset: "2px"
-  disabled:
-    opacity: "{opacity.disabled}"
-    cursor: "not-allowed"
-  selected:
-    background: "{color.blue.700}"
-    text: "{color.text.inverse}"
-  error:
-    border: "{color.state.danger}"
-    text: "{color.state.danger}"
+  focusRing: "0 0 0 {border.thick} {color.border.focus}"
+  disabledOpacity: "{opacity.disabled}"
+  hoverTransition: "{motion.duration.fast} {motion.easing.standard}"
+  loadingOpacity: "{opacity.muted}"
