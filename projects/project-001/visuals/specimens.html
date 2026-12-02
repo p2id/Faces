@@ -1,16 +1,27 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Generic product experience specimen</title>
-<style>
-:root{--surface:#fff;--page:#f7f8fa;--text:#17202a;--muted:#596575;--line:#c8ced8;--accent:#1f5eff}
-*{box-sizing:border-box}body{margin:0;background:var(--page);color:var(--text);font:16px/1.5 system-ui,sans-serif}main{max-width:960px;margin:auto;padding:24px}section{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:24px;margin-block:16px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}label{display:block;font-weight:650;margin:12px 0 4px}input,select{width:100%;padding:10px;border:1px solid var(--line);border-radius:6px;font:inherit}button{padding:10px 16px;border:0;border-radius:6px;background:var(--accent);color:#fff;font:inherit;font-weight:650}.notice{padding:12px;border-left:4px solid var(--accent);background:#eef3ff}button:focus-visible,input:focus-visible,select:focus-visible{outline:3px solid #9bb6ff;outline-offset:2px}@media(max-width:640px){main{padding:12px}.grid{grid-template-columns:1fr}section{padding:16px}}
-</style>
-</head>
-<body><main>
-<section aria-labelledby="title"><h1 id="title">Overview</h1><p>Review current status and continue to the next available action.</p><div class="notice" role="status">Status is ready for review.</div></section>
-<section aria-labelledby="form-title"><h2 id="form-title">Input specimen</h2><div class="grid"><div><label for="field-a">Primary value</label><input id="field-a" name="field-a"></div><div><label for="field-b">Secondary value</label><select id="field-b" name="field-b"><option>Select an option</option></select></div></div><p><button type="button">Continue</button></p></section>
-</main></body></html>
-Rationale: the specimen demonstrates hierarchy, semantic controls, visible focus, status feedback, responsive stacking, and neutral copy.
-Quality gates: keyboard access, label association, focus visibility, readable contrast, responsive reflow, valid landmarks, and no color- or hover-only action.
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Generic UI specimens</title></head>
+<body>
+<main>
+<section aria-labelledby="primary-heading">
+<h1 id="primary-heading">Primary heading</h1>
+<p>Supporting text establishes context using concise, replaceable content.</p>
+<button type="button">Primary action</button>
+<button type="button">Secondary action</button>
+</section>
+<section aria-labelledby="input-heading">
+<h2 id="input-heading">Input specimen</h2>
+<label for="field">Descriptive label</label>
+<input id="field" name="field" aria-describedby="hint">
+<p id="hint">Optional guidance appears before validation.</p>
+</section>
+<section aria-labelledby="state-heading">
+<h2 id="state-heading">State specimens</h2>
+<p role="status">Loading status</p>
+<p>No content is available yet.</p>
+<p role="alert">A recoverable issue occurred. Review the field and try again.</p>
+</section>
+</main>
+</body>
+</html>
+Publishing rules: keep specimens self-contained, semantic, keyboard-operable, text-zoom tolerant, and free of private or production data. Include visible focus, sufficient contrast, explicit state examples, and no hidden interaction assumptions.
