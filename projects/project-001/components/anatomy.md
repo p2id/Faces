@@ -1,48 +1,43 @@
-# Shared Anatomy and Interaction Rules
+Global anatomy:
+- Shell: navigation region, main region, optional complementary region, footer.
+- Header: context, page title, supporting text, action group.
+- Content section: heading, description, content container, status or empty treatment.
+- Collection: controls, result summary, items, pagination.
+- Feedback: status indicator, message, recovery action, dismissal control.
+- Dialog: backdrop, modal surface, heading, body, action row.
 
-## Page Shell
-Anatomy: header, navigation, main landmark, feedback region, footer.
-Variants: standard, compact, constrained.
-States: default, loading, error, offline.
-Usage: establish hierarchy and predictable navigation.
-Anti-patterns: competing page titles, skipped headings, content behind fixed UI.
-Accessibility: landmarks, one primary heading, skip link, logical focus order.
+Variants:
+- Density: comfortable, compact.
+- Layout: single-column, split-column, grid, stacked-mobile.
+- Content: populated, empty, loading, error, offline.
+- Emphasis: neutral, highlighted, critical.
 
-## Filter Bar
-Anatomy: search, filter controls, result count, reset action.
-Variants: inline, wrapped, stacked.
-States: default, active-filter, loading, disabled.
-Usage: keep filtering controls near results.
-Anti-patterns: unclear scope, unannounced reset effect, automatic destructive reset.
-Accessibility: visible labels, grouped controls, announced result changes, keyboard menus.
+States:
+- Resting: stable content and available actions.
+- Focused: visible keyboard focus with preserved context.
+- Processing: progress indication without geometry change.
+- Completed: confirmation or updated content.
+- Blocked: clear reason and next action.
+- Unavailable: disabled control with explanation where useful.
 
-## Results
-Anatomy: count, sort control, collection, pagination or continuation.
-Variants: list, grid, compact list.
-States: loading, populated, empty, filtered-empty, error.
-Usage: preserve stable order and clear scan paths.
-Anti-patterns: layout shift, continuation without position feedback, inaccessible custom list controls.
-Accessibility: list semantics, announced count, descriptive empty/error messages, keyboard access.
+Usage:
+- Compose semantic regions before decorative containers.
+- Keep hierarchy as title, context, content, actions.
+- Use one clear reading order and primary action.
+- Preserve anatomy while changing density or layout.
 
-## Detail Panel
-Anatomy: title, status, metadata, description, actions, related content.
-Variants: inline, side panel, full page.
-States: placeholder, loading, populated, editing, saving, saved, validation-error, error.
-Usage: show context before actions and keep the primary action prominent.
-Anti-patterns: action without context, hidden unsaved changes, silent content replacement.
-Accessibility: heading hierarchy, readable line length, labeled sections, announced updates.
+Anti-patterns:
+- Containers without grouping purpose.
+- Hidden actions at narrow widths.
+- Truncated essential labels.
+- Nested dialogs or competing alerts.
+- Mixed interaction patterns for equivalent controls.
+- Layout shifts from late status, media, or validation content.
 
-## Feedback Region
-Anatomy: message, severity, optional recovery action.
-Variants: inline, banner, toast, empty state.
-States: informational, success, warning, error, dismissed.
-Usage: state what happened and what can be done next.
-Anti-patterns: generic error, transient critical information, duplicate announcements.
-Accessibility: appropriate status or alert role, text plus non-color cue, accessible dismissal, reduced motion.
-
-## Global Rules
-- Prefer native semantics over custom interactions.
-- Keep anatomy stable across variants.
-- Use tokens for visual values.
-- Provide visible focus, readable labels, and predictable keyboard behavior.
-- Validate at 320px width, 200% zoom, keyboard-only input, and reduced-motion settings.
+Accessibility:
+- Use landmarks and ordered headings.
+- Maintain logical DOM and focus order across responsive variants.
+- Expose state changes programmatically.
+- Provide text alternatives for meaningful visuals.
+- Maintain contrast, target size, keyboard support, zoom, and reduced-motion behavior.
+- Give every actionable region a unique accessible name.
