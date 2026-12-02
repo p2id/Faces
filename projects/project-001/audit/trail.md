@@ -1,20 +1,8 @@
 # Audit trail
-Project: project-001
-Reference date: 2026-11-28
-Scope: Sections E–H for a generic product experience.
-
-Coverage:
-- E: hierarchy, wireframes, and baseline states.
-- F: semantic tokens and responsive transformations.
-- G: primary flow and semantic specimens.
-- H: evidence, gaps, path intent, and publication controls.
-
-Quality gates: accessibility, contrast, hierarchy, state completeness, responsive behavior, focus order, content clarity, motion fallback, traceability, and publication readiness.
-
-Representation rationale: SVG expresses inspectable geometry; MMD expresses relationships; HTML expresses semantic examples; MD records decisions and controls.
-
-Dedicated repository path intent: /projects/project-001/design/sections/{e,f,g,h}; shared rules: /projects/project-001/design/shared.
-
-Writing rules: use neutral sentence case, observable behavior, concise labels, and explicit assumptions. Avoid implementation detail, personal data, names, brands, and anthropomorphic language.
-
-Publishing rules: preserve stable paths, date, project id, cross-links, and superseded records. Do not publish with unresolved critical gates.
+- Project: `project-001`
+- Date: `2026-12-02`
+- Scope: sections E–H covering structure, states, tokens, responsive behavior, flows, specimens, documentation, and indexes.
+- Representation rationale: SVG expresses geometry; Mermaid expresses relationships and transitions; HTML verifies semantic structure; Markdown records rationale, gates, paths, and decisions.
+- Quality gates: syntax, hierarchy, state completeness, token integrity, responsive reflow, accessibility semantics, keyboard path, contrast, content clarity, path consistency, and cross-file alignment.
+- Path intent: artifacts remain in dedicated project and section directories without duplicate canonical files.
+- Change rule: record date, scope, rationale, affected paths, gate result, and unresolved gaps for every revision.
