@@ -1,16 +1,3 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 420" role="img" aria-label="Product state matrix">
-<title>Product state matrix</title>
-<rect width="900" height="420" fill="#fff"/>
-<g font-family="Arial,sans-serif" font-size="16" fill="#283142">
-<text x="28" y="34" font-weight="700">Surface</text><text x="220" y="34" font-weight="700">Ready</text><text x="360" y="34" font-weight="700">Loading</text><text x="510" y="34" font-weight="700">Empty</text><text x="650" y="34" font-weight="700">Error</text><text x="790" y="34" font-weight="700">Focus</text>
-<text x="28" y="86">Overview</text><text x="220" y="86">Summary</text><text x="360" y="86">Placeholder</text><text x="510" y="86">Prompt</text><text x="650" y="86">Retry</text><text x="790" y="86">Ring</text>
-<text x="28" y="146">List</text><text x="220" y="146">Rows</text><text x="360" y="146">Skeleton</text><text x="510" y="146">Guidance</text><text x="650" y="146">Notice</text><text x="790" y="146">Row</text>
-<text x="28" y="206">Form</text><text x="220" y="206">Fields</text><text x="360" y="206">Disabled</text><text x="510" y="206">Optional</text><text x="650" y="206">Inline text</text><text x="790" y="206">Label</text>
-<text x="28" y="266">Dialog</text><text x="220" y="266">Content</text><text x="360" y="266">Progress</text><text x="510" y="266">N/A</text><text x="650" y="266">Recovery</text><text x="790" y="266">Dismiss</text>
-<text x="28" y="326">Notice</text><text x="220" y="326">Success</text><text x="360" y="326">Pending</text><text x="510" y="326">N/A</text><text x="650" y="326">Action</text><text x="790" y="326">Close</text>
-</g>
-<g stroke="#d8dde6"><path d="M16 48h868M16 108h868M16 168h868M16 228h868M16 288h868M16 348h868"/></g>
-</svg>
-Representation rationale: the matrix exposes state coverage across common surfaces before publication.
-Quality gates: each applicable surface has ready, loading, empty, error, and focus treatment; recovery text has a clear next action; focus remains visible.
-Repository path intent: /projects/project-001/sections/e/state-matrix.svg
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-label="Interface state matrix">
+<rect width="900" height="360" fill="#fff"/><g fill="none" stroke="#667085" stroke-width="2"><rect x="20" y="20" width="860" height="320" rx="8"/><line x1="20" y1="78" x2="880" y2="78"/><line x1="180" y1="20" x2="180" y2="340"/><line x1="350" y1="20" x2="350" y2="340"/><line x1="520" y1="20" x2="520" y2="340"/><line x1="700" y1="20" x2="700" y2="340"/><line x1="20" y1="130" x2="880" y2="130"/><line x1="20" y1="182" x2="880" y2="182"/><line x1="20" y1="234" x2="880" y2="234"/><line x1="20" y1="286" x2="880" y2="286"/></g><g fill="#667085" font-family="sans-serif" font-size="16"><text x="38" y="55">State</text><text x="198" y="55">Entry</text><text x="368" y="55">Response</text><text x="538" y="55">Exit</text><text x="718" y="55">Gate</text><text x="38" y="112">Default</text><text x="38" y="164">Loading</text><text x="38" y="216">Empty</text><text x="38" y="268">Error</text><text x="38" y="320">Complete</text></g></svg>
+Coverage intent: document default, loading, empty, error, complete, focus, disabled, reduced-motion, narrow viewport, and text-zoom states. Each state requires an observable entry condition, response, recovery or exit, and acceptance gate.
