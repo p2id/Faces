@@ -1,15 +1,15 @@
-# Accessibility Targets
-- Meet WCAG 2.2 AA.
-- Normal text contrast: at least 4.5:1; large text: at least 3:1.
-- Non-text control and focus contrast: at least 3:1.
-- All functionality works with keyboard only.
-- Focus indicators are visible, persistent, and not obscured.
-- Interactive targets are at least 44×44px.
-- Use native semantics, landmarks, logical headings, labels, descriptions, and list semantics.
-- Associate form labels, hints, required indicators, and errors programmatically.
-- Announce loading completion, errors, confirmations, and result-count changes appropriately.
-- Dialogs have a label, focus containment, Escape handling, and focus restoration.
-- Respect reduced-motion preferences; never rely on motion to communicate meaning.
-- Do not use color alone for status, selection, errors, or required content.
-- Support 200% zoom and 320px CSS width without loss of content or function.
-- Use plain language and descriptive link text.
+Targets:
+- WCAG 2.2 AA conformance.
+- Text contrast: minimum 4.5:1 normal and 3:1 large text.
+- Non-text contrast: minimum 3:1 for controls, boundaries, and focus indicators.
+- Keyboard access for every interactive function.
+- Visible, non-obscured, logical focus indicators.
+- Minimum 44×44px touch targets with spacing between adjacent targets.
+- Native landmarks, headings, buttons, labels, lists, tables, and dialogs.
+- Visible labels, instructions, inline errors, and programmatic relationships.
+- Announce loading completion, errors, status changes, and toast content appropriately.
+- Honor reduced-motion preferences.
+- Do not use color as the sole validation or status signal.
+- Support 200% zoom and narrow-viewport reflow.
+- Use plain language, descriptive links, and sentence case.
+- Test keyboard-only, screen reader, contrast, zoom, reduced motion, touch, and error recovery.
