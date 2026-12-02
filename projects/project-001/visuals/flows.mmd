@@ -1,18 +1,20 @@
 flowchart TD
-A[Open surface] --> B{Content available?}
-B -->|No| C[Show empty guidance]
-B -->|Yes| D[Show overview]
-D --> E{Action required?}
-E -->|No| F[Review detail]
-E -->|Yes| G[Open focused action]
-G --> H{Input valid?}
-H -->|No| I[Show inline correction]
-I --> G
-H -->|Yes| J[Show progress]
-J --> K{Completed?}
-K -->|No| L[Show recoverable error]
-L --> G
-K -->|Yes| M[Show confirmation]
-Representation rationale: the flow covers useful, empty, invalid, pending, recoverable, and completed paths without implementation coupling.
-Quality gates: every branch has visible status; entered context is preserved after correction; errors provide a next action; completion is distinct from progress.
-Repository path intent: /projects/project-001/sections/g/flows.mmd
+ A[Open surface] --> B{Ready?}
+ B -->|yes| C[Review content]
+ B -->|loading| D[Show progress]
+ D --> C
+ C --> E{Input required?}
+ E -->|no| F[Continue]
+ E -->|yes| G[Enter or select value]
+ G --> H{Valid?}
+ H -->|no| I[Show local guidance]
+ I --> G
+ H -->|yes| F
+ F --> J[Confirm outcome]
+ J --> K[Show complete state]
+ C --> L[No content]
+ L --> M[Show useful next step]
+ C --> N[Failure]
+ N --> O[Explain recovery]
+ O --> C
+Flow rationale: every branch has a visible state, bounded action, and recoverable path. Gates: keyboard-complete paths, logical focus, announced status changes, adjacent error guidance, and clear confirmation or reversal for consequential actions.
