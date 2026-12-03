@@ -1,3 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-label="Interface state matrix">
-<rect width="900" height="360" fill="#fff"/><g fill="none" stroke="#667085" stroke-width="2"><rect x="20" y="20" width="860" height="320" rx="8"/><line x1="20" y1="78" x2="880" y2="78"/><line x1="180" y1="20" x2="180" y2="340"/><line x1="350" y1="20" x2="350" y2="340"/><line x1="520" y1="20" x2="520" y2="340"/><line x1="700" y1="20" x2="700" y2="340"/><line x1="20" y1="130" x2="880" y2="130"/><line x1="20" y1="182" x2="880" y2="182"/><line x1="20" y1="234" x2="880" y2="234"/><line x1="20" y1="286" x2="880" y2="286"/></g><g fill="#667085" font-family="sans-serif" font-size="16"><text x="38" y="55">State</text><text x="198" y="55">Entry</text><text x="368" y="55">Response</text><text x="538" y="55">Exit</text><text x="718" y="55">Gate</text><text x="38" y="112">Default</text><text x="38" y="164">Loading</text><text x="38" y="216">Empty</text><text x="38" y="268">Error</text><text x="38" y="320">Complete</text></g></svg>
-Coverage intent: document default, loading, empty, error, complete, focus, disabled, reduced-motion, narrow viewport, and text-zoom states. Each state requires an observable entry condition, response, recovery or exit, and acceptance gate.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-label="Interface state coverage matrix">
+<rect width="900" height="360" fill="#fff"/>
+<g font-family="sans-serif" font-size="16" fill="#17202a">
+<text x="24" y="32" font-weight="700">State coverage</text>
+<text x="24" y="76">Surface</text><text x="220" y="76">Default</text><text x="360" y="76">Loading</text><text x="500" y="76">Empty</text><text x="640" y="76">Error</text><text x="780" y="76">Disabled</text>
+<text x="24" y="124">Overview</text><text x="24" y="174">Collection</text><text x="24" y="224">Detail</text><text x="24" y="274">Form</text>
+<g fill="#27744a"><text x="220" y="124">✓</text><text x="360" y="124">✓</text><text x="500" y="124">✓</text><text x="640" y="124">✓</text><text x="780" y="124">✓</text><text x="220" y="174">✓</text><text x="360" y="174">✓</text><text x="500" y="174">✓</text><text x="640" y="174">✓</text><text x="780" y="174">✓</text><text x="220" y="224">✓</text><text x="360" y="224">✓</text><text x="500" y="224">✓</text><text x="640" y="224">✓</text><text x="780" y="224">✓</text><text x="220" y="274">✓</text><text x="360" y="274">✓</text><text x="500" y="274">✓</text><text x="640" y="274">✓</text><text x="780" y="274">✓</text></g>
+</g>
+</svg>
+Rationale: every primary surface has predictable progress, absence, failure, and unavailable-action treatment.
