@@ -1,18 +1,21 @@
-Breakpoints:
-- xs: 0–479px
-- sm: 480–767px
-- md: 768–1023px
-- lg: 1024–1279px
-- xl: 1280px and above
+# Responsive Rules
 
-Responsive rules:
-- xs: single column, 16px page padding, drawer navigation, stacked records, full-width primary action.
-- sm: single column, 20px page padding, two-column cards where content permits.
-- md: optional two-column content, 24px page padding, persistent navigation when space permits.
-- lg: 1200px maximum content width, 24–32px page padding, side panels permitted.
-- xl: 1440px maximum content width, 32px page padding, readable line lengths.
-- Reflow controls before truncating labels.
-- Preserve reading order, focus order, and action hierarchy.
-- Use horizontal scrolling only for data that cannot safely stack.
-- Maintain 44×44px targets on coarse pointers.
-- Support 200% zoom without loss of essential function.
+## Breakpoints
+- Compact: 0–599px
+- Medium: 600–1023px
+- Expanded: 1024–1439px
+- Wide: 1440px+
+
+## Rules
+- Gutters: 16px compact, 24px medium, 32px expanded and wide.
+- Compact uses one column and stacked controls.
+- Medium uses one or two columns by content priority.
+- Expanded may use a main region plus a 280–360px secondary panel.
+- Wide caps readable content at 1200px unless comparison requires more width.
+- Navigation collapses below 600px.
+- Tables scroll or become labeled stacked rows below 600px.
+- Dialogs use 16px compact margins and a maximum width of 560px.
+- Interactive targets are at least 44×44px.
+- Essential information and actions do not depend on hover.
+- Preserve reading order, focus order, and action priority.
+- Support zoom to 200% without loss of content or function.
