@@ -1,3 +1,21 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Generic product experience wireframe">
-<rect width="960" height="540" fill="#fff"/><g fill="none" stroke="#667085" stroke-width="2"><rect x="24" y="24" width="912" height="64" rx="8"/><rect x="24" y="112" width="264" height="360" rx="8"/><rect x="312" y="112" width="624" height="168" rx="8"/><rect x="312" y="304" width="300" height="168" rx="8"/><rect x="628" y="304" width="308" height="168" rx="8"/><line x1="48" y1="56" x2="260" y2="56"/><line x1="48" y1="152" x2="232" y2="152"/><line x1="48" y1="188" x2="220" y2="188"/><line x1="48" y1="224" x2="244" y2="224"/><line x1="340" y1="144" x2="820" y2="144"/><line x1="340" y1="176" x2="760" y2="176"/><line x1="340" y1="208" x2="700" y2="208"/><line x1="340" y1="336" x2="560" y2="336"/><line x1="656" y1="336" x2="880" y2="336"/></g><g fill="#667085"><circle cx="58" cy="56" r="8"/><rect x="776" y="42" width="112" height="28" rx="6"/></g></svg>
-Rationale: low-fidelity geometry exposes hierarchy, grouping, density, and reading order before styling. Gates: complete primary regions, clear order, replaceable labels, no hidden dependencies.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Generic product interface wireframe">
+<rect width="960" height="640" fill="#f7f8fa"/>
+<rect x="32" y="24" width="896" height="56" rx="8" fill="#fff" stroke="#c9ced6"/>
+<rect x="56" y="44" width="128" height="16" rx="4" fill="#27313d"/>
+<rect x="704" y="42" width="96" height="20" rx="4" fill="#dfe4ea"/>
+<rect x="816" y="42" width="80" height="20" rx="4" fill="#2d6cdf"/>
+<rect x="32" y="104" width="220" height="504" rx="8" fill="#fff" stroke="#c9ced6"/>
+<rect x="56" y="136" width="144" height="16" rx="4" fill="#27313d"/>
+<rect x="56" y="184" width="144" height="12" rx="4" fill="#aab2bd"/>
+<rect x="56" y="224" width="144" height="12" rx="4" fill="#aab2bd"/>
+<rect x="56" y="264" width="144" height="12" rx="4" fill="#aab2bd"/>
+<rect x="280" y="104" width="648" height="152" rx="8" fill="#fff" stroke="#c9ced6"/>
+<rect x="312" y="136" width="280" height="22" rx="4" fill="#27313d"/>
+<rect x="312" y="176" width="440" height="12" rx="4" fill="#aab2bd"/>
+<rect x="752" y="160" width="128" height="36" rx="6" fill="#2d6cdf"/>
+<rect x="280" y="280" width="204" height="152" rx="8" fill="#fff" stroke="#c9ced6"/>
+<rect x="508" y="280" width="204" height="152" rx="8" fill="#fff" stroke="#c9ced6"/>
+<rect x="736" y="280" width="192" height="152" rx="8" fill="#fff" stroke="#c9ced6"/>
+<rect x="280" y="456" width="648" height="152" rx="8" fill="#fff" stroke="#c9ced6"/>
+</svg>
+Rationale: low-fidelity geometry isolates hierarchy, navigation, density, and action priority before visual styling.
