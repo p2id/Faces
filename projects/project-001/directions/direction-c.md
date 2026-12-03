@@ -1,6 +1,6 @@
-Positioning: Flexible planning toolkit balancing overview, filtering, and focused detail.
-Palette rationale: White and graphite foundation with a violet active-context accent; tinted surfaces separate groups sparingly.
-Type rationale: Open sans serif, generous line height, distinct labels, and consistent date and count alignment.
-Layout rules: Filterable card grid with persistent summary strip; equal card padding; three columns on wide screens; one column with priority sorting on narrow screens.
-Motion intent: Fast, quiet filtering and sorting transitions; preserve spatial continuity; disable nonessential motion when requested.
-Avoided traps: Uniform cards that hide priority, filter overload, abrupt shifts, decorative gradients, excessive elevation.
+Positioning: Spacious, guided workspace emphasizing progressive disclosure and visible next states.
+Palette rationale: Soft neutral surfaces, deep accent, and low-saturation semantic tones support calm hierarchy and focus.
+Type rationale: Neutral sans-serif with generous line height, distinct labels, and restrained section sizing.
+Layout rules: Single primary column with optional secondary rail; overview cards precede detail; controls group by task; mobile preserves order and touch size.
+Motion intent: Short reveal and confirmation transitions that preserve spatial context; every animation has a static alternative.
+Avoided traps: Excessive whitespace that obscures relationships, decorative guidance, modal-heavy navigation, vague empty states, animated status indicators.
