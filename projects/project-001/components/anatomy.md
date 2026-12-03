@@ -1,43 +1,41 @@
-Global anatomy:
-- Shell: navigation region, main region, optional complementary region, footer.
-- Header: context, page title, supporting text, action group.
-- Content section: heading, description, content container, status or empty treatment.
-- Collection: controls, result summary, items, pagination.
-- Feedback: status indicator, message, recovery action, dismissal control.
-- Dialog: backdrop, modal surface, heading, body, action row.
+# Shared Anatomy and Interaction Model
 
-Variants:
-- Density: comfortable, compact.
-- Layout: single-column, split-column, grid, stacked-mobile.
-- Content: populated, empty, loading, error, offline.
-- Emphasis: neutral, highlighted, critical.
+## Global Shell
+- Anatomy: navigation, content container, page header, contextual actions, secondary region.
+- Variants: compact, split-view, full-width.
+- States: loading, ready, empty, error, unavailable.
+- Usage: preserve stable navigation and content order.
+- Anti-patterns: moving navigation, excessive chrome, hidden primary action.
+- Accessibility: landmarks, skip link, one page heading, logical tab order.
 
-States:
-- Resting: stable content and available actions.
-- Focused: visible keyboard focus with preserved context.
-- Processing: progress indication without geometry change.
-- Completed: confirmation or updated content.
-- Blocked: clear reason and next action.
-- Unavailable: disabled control with explanation where useful.
+## Control Bar
+- Anatomy: search, filters, sort, view toggle, clear action.
+- Variants: minimal, expanded, compact.
+- States: idle, focused, filtering, no-results, disabled.
+- Usage: group related controls and expose active criteria.
+- Anti-patterns: unlabeled icons, uncleared filters, scattered controls.
+- Accessibility: grouped labels, keyboard access, announced result updates.
 
-Usage:
-- Compose semantic regions before decorative containers.
-- Keep hierarchy as title, context, content, actions.
-- Use one clear reading order and primary action.
-- Preserve anatomy while changing density or layout.
+## Content Region
+- Anatomy: heading, summary, collection, pagination or load control.
+- Variants: grid, list, table, detail.
+- States: loading, populated, empty, partial, error.
+- Usage: select the structure that supports comparison or scanning.
+- Anti-patterns: dense compact-screen tables, inconsistent row actions, layout shift.
+- Accessibility: semantic headings, table headers, descriptive empty and error states.
 
-Anti-patterns:
-- Containers without grouping purpose.
-- Hidden actions at narrow widths.
-- Truncated essential labels.
-- Nested dialogs or competing alerts.
-- Mixed interaction patterns for equivalent controls.
-- Layout shifts from late status, media, or validation content.
+## Overlay Layer
+- Anatomy: scrim, surface, title, content, actions, close control.
+- Variants: popover, menu, dialog, tooltip.
+- States: closed, opening, open, focused, submitting, error.
+- Usage: anchor contextual content to its trigger and preserve context.
+- Anti-patterns: hiding essential content, off-screen placement, hover-only menus.
+- Accessibility: correct role, focus management, Escape dismissal, contrast, reduced motion.
 
-Accessibility:
-- Use landmarks and ordered headings.
-- Maintain logical DOM and focus order across responsive variants.
-- Expose state changes programmatically.
-- Provide text alternatives for meaningful visuals.
-- Maintain contrast, target size, keyboard support, zoom, and reduced-motion behavior.
-- Give every actionable region a unique accessible name.
+## Feedback Layer
+- Anatomy: marker, concise message, optional detail, recovery or dismiss action.
+- Variants: inline, banner, toast, empty, error.
+- States: pending, success, caution, error, resolved.
+- Usage: match urgency and persistence to consequence.
+- Anti-patterns: unexplained codes, duplicate alerts, irreversible action without confirmation.
+- Accessibility: text-first communication, disciplined live regions, focus movement only when necessary.
