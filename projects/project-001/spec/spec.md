@@ -1,39 +1,38 @@
-Project: project-001
-Date: 2026-12-02
-Scope: Generic, reusable product experience.
+# Product Experience Specification
+- Date: 2026-12-03
+- Project: project-001
+- Scope: generic, neutral, reusable product interface.
 
-Surfaces:
-- Responsive application shell
-- Overview surface
-- Collection surface
-- Detail surface
-- Feedback, loading, empty, error, and offline surfaces
+## Surfaces
+1. Workspace: overview, controls, collection, preview.
+2. Detail: title, metadata, summary, structured content, actions.
+3. Overlay: dialog, menu, popover, tooltip.
+4. Feedback: inline message, banner, empty state, error state.
 
-Sections:
-1. Shell: navigation, search, status area, settings.
-2. Header: title, supporting text, primary and secondary actions.
-3. Overview: summary cards, trend panel, recent activity.
-4. Collection: filters, sorting, result list, pagination.
-5. Detail: metadata, grouped information, related items, actions.
-6. Feedback: banners, validation, toasts, confirmation dialog.
-7. Footer: legal links, support link, version label.
+## Sections
+- Navigation: product label, destinations, contextual action.
+- Page header: title, description, status, primary action.
+- Control bar: search, filter, sort, view mode, clear action.
+- Content region: cards, rows, table, or detail blocks.
+- Secondary panel: related information or guidance.
+- Footer: supporting links, version, status.
 
-Real content examples:
+## Real Content Examples
 - Title: “Overview”
-- Supporting text: “Review current activity and recent changes.”
-- Primary action: “Create item”
-- Search placeholder: “Search items”
-- Filter: “Status”; values: “All”, “Active”, “Archived”
-- Empty message: “No items match these filters.”
-- Loading message: “Loading items…”
-- Error message: “Items could not be loaded. Try again.”
-- Confirmation title: “Archive item?”
-- Confirmation action: “Archive”
-- Success message: “Item archived.”
-- Version label: “Version 1.0.0”
+- Description: “Review current items and recent changes.”
+- Search: “Search items”
+- Filters: “Status”, “Category”, “Updated”
+- Values: “Active”, “Pending”, “Archived”
+- Action: “Create item”
+- Empty: “No items match these filters.”
+- Success: “Item saved.”
+- Error: “Unable to load items. Try again.”
+- Confirmation: “Remove this item?” / “This action cannot be undone.”
+- Labels: “Summary”, “Last updated”, “Category”
+- Pagination: “Showing 1–20 of 84”
 
-Content rules:
-- Use concise sentence case and stable labels.
-- Pair icon-only actions with accessible names.
-- Never use color as the only status signal.
-- Keep one clear primary action per context.
+## Content Rules
+- Use direct, neutral, sentence-case language.
+- Make each action describe its result.
+- Preserve entered values after recoverable errors.
+- Use dates as “03 Dec 2026”.
