@@ -1,6 +1,6 @@
-Positioning: Calm, precise planning surface for quick orientation and low-friction action.
-Palette rationale: Warm neutral base, charcoal text, slate controls, and one cool-blue accent create hierarchy without noise.
-Type rationale: Legible neutral sans serif, high x-height, tabular numerals for dates, and three restrained text levels.
-Layout rules: Context row first; summary above detail; two-column desktop grid; 8px spacing rhythm; single-column mobile collapse.
-Motion intent: Short opacity and position transitions for state changes; no decorative motion; honor reduced-motion settings.
-Avoided traps: Overloaded dashboards, excessive color coding, hidden filters, tiny date controls, modal-first editing.
+Positioning: Calm, structured planning surface optimized for orientation and prioritization.
+Palette rationale: Warm-neutral canvas, charcoal text, muted blue accent, and restrained semantic tones create hierarchy without noise.
+Type rationale: Neutral sans-serif with clear numerals, moderate x-height, and two primary weights for scanning.
+Layout rules: Persistent wide-screen navigation; title and primary action share a row; summary strip precedes a two-column workspace; detail content stacks below on narrow screens.
+Motion intent: 120–180ms fades and positional shifts for state changes; provide static equivalents for reduced motion.
+Avoided traps: Overloaded dashboards, oversized decoration, hidden filters, competing primary actions, color-only status.
