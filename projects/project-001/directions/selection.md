@@ -1,5 +1,4 @@
-Selected direction: Direction A.
-Rationale: Provides the clearest reusable planning structure with strong scanability, accessible contrast options, and resilient responsive behavior.
-Criteria: clarity 30%; accessibility 25%; reuse 20%; responsive resilience 15%; distinctiveness 10%.
-Lock: Preserve Direction A positioning, palette logic, type hierarchy, layout rhythm, motion restraint, and avoided traps.
-Fallback: Use Direction B when sequence visibility or completion communication dominates; use Direction C when filtering and comparison dominate.
+Selected: Direction A.
+Rationale: Best balance of density, orientation, responsive transformation, and reusable structure for the selected domain. Direction B is the fallback for highly comparative data; Direction C is the fallback for low-density disclosure-led experiences.
+Selection lock: Preserve Direction A positioning, palette logic, typography behavior, layout hierarchy, motion limits, and avoided-trap list.
+Acceptance checks: Clear primary action, visible location, keyboard-complete controls, compliant contrast, non-color status, no mobile overlap, and reduced-motion equivalence.
