@@ -1,20 +1,14 @@
-flowchart TD
- A[Open surface] --> B{Ready?}
- B -->|yes| C[Review content]
- B -->|loading| D[Show progress]
- D --> C
- C --> E{Input required?}
- E -->|no| F[Continue]
- E -->|yes| G[Enter or select value]
- G --> H{Valid?}
- H -->|no| I[Show local guidance]
- I --> G
- H -->|yes| F
- F --> J[Confirm outcome]
- J --> K[Show complete state]
- C --> L[No content]
- L --> M[Show useful next step]
- C --> N[Failure]
- N --> O[Explain recovery]
- O --> C
-Flow rationale: every branch has a visible state, bounded action, and recoverable path. Gates: keyboard-complete paths, logical focus, announced status changes, adjacent error guidance, and clear confirmation or reversal for consequential actions.
+graph TD
+A[Entry] --> B[Overview]
+B --> C[Collection]
+C --> D[Detail]
+D --> E[Edit]
+E --> F[Validate]
+F --> G[Complete]
+F --> H[Recoverable error]
+H --> E
+C --> I[No results]
+I --> C
+B --> J[Loading]
+J --> B
+Flow rationale: the primary path is linear, editing is reversible, and validation or retrieval issues have explicit recovery paths.
