@@ -1,41 +1,40 @@
-# Shared Anatomy and Interaction Model
+# Shared anatomy and behavior
+## Shell
+- Anatomy: header, navigation, main, optional aside, footer.
+- Variants: full navigation, collapsed navigation, focused task layout.
+- States: default, loading, offline, error.
+- Usage: keep landmarks, title, and page padding consistent.
+- Anti-patterns: changing navigation placement, hidden page title, layout shift.
+- Accessibility: use banner, navigation, main, complementary, and contentinfo landmarks as applicable.
 
-## Global Shell
-- Anatomy: navigation, content container, page header, contextual actions, secondary region.
-- Variants: compact, split-view, full-width.
-- States: loading, ready, empty, error, unavailable.
-- Usage: preserve stable navigation and content order.
-- Anti-patterns: moving navigation, excessive chrome, hidden primary action.
-- Accessibility: landmarks, skip link, one page heading, logical tab order.
+## Content region
+- Anatomy: title, description, action group, sections, feedback region.
+- Variants: single column, split column, dense collection.
+- States: default, loading, empty, filtered-empty, error.
+- Usage: place the primary action near the title; group related content.
+- Anti-patterns: unexplained space, excessive nesting, duplicate headings.
+- Accessibility: logical heading order, skip link, status announcements, readable line length.
 
-## Control Bar
-- Anatomy: search, filters, sort, view toggle, clear action.
-- Variants: minimal, expanded, compact.
-- States: idle, focused, filtering, no-results, disabled.
-- Usage: group related controls and expose active criteria.
-- Anti-patterns: unlabeled icons, uncleared filters, scattered controls.
-- Accessibility: grouped labels, keyboard access, announced result updates.
+## Form region
+- Anatomy: fieldset, legend, labels, controls, helper text, errors, action row.
+- Variants: inline, stacked, multi-section.
+- States: pristine, changed, validating, invalid, submitting, saved.
+- Usage: preserve entered values; show requiredness and correction guidance.
+- Anti-patterns: unexplained disabled submit, destructive reset, top-only errors.
+- Accessibility: fieldsets for related controls, explicit labels, linked instructions, keyboard-complete flow.
 
-## Content Region
-- Anatomy: heading, summary, collection, pagination or load control.
-- Variants: grid, list, table, detail.
-- States: loading, populated, empty, partial, error.
-- Usage: select the structure that supports comparison or scanning.
-- Anti-patterns: dense compact-screen tables, inconsistent row actions, layout shift.
-- Accessibility: semantic headings, table headers, descriptive empty and error states.
+## Collection region
+- Anatomy: search, filters, result summary, table or cards, pagination, empty state.
+- Variants: table, card grid, compact list.
+- States: initial, loading, results, no-results, error, selected.
+- Usage: preserve filters; provide a clear reset; announce result changes.
+- Anti-patterns: unexpected context reset, unpositioned pagination, ambiguous row actions.
+- Accessibility: named filters, exposed values, keyboard sorting and pagination, result announcements.
 
-## Overlay Layer
-- Anatomy: scrim, surface, title, content, actions, close control.
-- Variants: popover, menu, dialog, tooltip.
-- States: closed, opening, open, focused, submitting, error.
-- Usage: anchor contextual content to its trigger and preserve context.
-- Anti-patterns: hiding essential content, off-screen placement, hover-only menus.
-- Accessibility: correct role, focus management, Escape dismissal, contrast, reduced motion.
-
-## Feedback Layer
-- Anatomy: marker, concise message, optional detail, recovery or dismiss action.
-- Variants: inline, banner, toast, empty, error.
-- States: pending, success, caution, error, resolved.
-- Usage: match urgency and persistence to consequence.
-- Anti-patterns: unexplained codes, duplicate alerts, irreversible action without confirmation.
-- Accessibility: text-first communication, disciplined live regions, focus movement only when necessary.
+## Overlay region
+- Anatomy: trigger, backdrop, panel, title, content, actions, close control.
+- Variants: modal, drawer, menu, tooltip.
+- States: hidden, opening, open, busy, closing.
+- Usage: keep overlays focused, dismissible, and within the viewport.
+- Anti-patterns: essential information only in tooltips, background interaction during modal use, off-screen panels.
+- Accessibility: correct role, focus management, Escape behavior, sufficient contrast, reduced-motion support.
