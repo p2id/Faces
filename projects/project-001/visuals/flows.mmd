@@ -1,14 +1,14 @@
-graph TD
-A[Entry] --> B[Overview]
-B --> C[Collection]
-C --> D[Detail]
-D --> E[Edit]
-E --> F[Validate]
-F --> G[Complete]
-F --> H[Recoverable error]
-H --> E
-C --> I[No results]
-I --> C
-B --> J[Loading]
-J --> B
-Flow rationale: the primary path is linear, editing is reversible, and validation or retrieval issues have explicit recovery paths.
+flowchart LR
+A[Start] --> B[Browse]
+B --> C[Inspect]
+C --> D{Input valid?}
+D -->|No| E[Explain constraint]
+E --> C
+D -->|Yes| F[Review]
+F --> G[Confirm]
+G --> H[Status]
+H --> I[Finish]
+H --> C
+Rationale: The flow makes forward progress explicit and provides a reversible correction path.
+Quality gates: every branch has a destination; invalid input preserves context; review is distinct from confirmation; status supports retry or return.
+Repository path intent: /design/sections/g/flows.mmd. Mermaid source is canonical; rendered diagrams are derivatives.
