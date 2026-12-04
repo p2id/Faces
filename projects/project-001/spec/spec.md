@@ -1,38 +1,21 @@
-# Product Experience Specification
-- Date: 2026-12-03
+# Product experience
+- Date: 2026-12-04
 - Project: project-001
-- Scope: generic, neutral, reusable product interface.
+- Purpose: neutral interface for reviewing content, filtering results, viewing details, and updating preferences.
 
 ## Surfaces
-1. Workspace: overview, controls, collection, preview.
-2. Detail: title, metadata, summary, structured content, actions.
-3. Overlay: dialog, menu, popover, tooltip.
-4. Feedback: inline message, banner, empty state, error state.
+- App shell: header, navigation, main content, optional aside, footer.
+- Overview: summary cards, activity panel, primary action.
+- Collection: search, filters, result table, pagination.
+- Detail: title, status, metadata, grouped content, contextual actions.
+- Settings: preference groups, fields, save and reset actions.
+- Feedback: alerts, validation, loading, empty, error, and confirmation.
 
-## Sections
-- Navigation: product label, destinations, contextual action.
-- Page header: title, description, status, primary action.
-- Control bar: search, filter, sort, view mode, clear action.
-- Content region: cards, rows, table, or detail blocks.
-- Secondary panel: related information or guidance.
-- Footer: supporting links, version, status.
-
-## Real Content Examples
-- Title: “Overview”
-- Description: “Review current items and recent changes.”
-- Search: “Search items”
-- Filters: “Status”, “Category”, “Updated”
-- Values: “Active”, “Pending”, “Archived”
-- Action: “Create item”
-- Empty: “No items match these filters.”
-- Success: “Item saved.”
-- Error: “Unable to load items. Try again.”
-- Confirmation: “Remove this item?” / “This action cannot be undone.”
-- Labels: “Summary”, “Last updated”, “Category”
-- Pagination: “Showing 1–20 of 84”
-
-## Content Rules
-- Use direct, neutral, sentence-case language.
-- Make each action describe its result.
-- Preserve entered values after recoverable errors.
-- Use dates as “03 Dec 2026”.
+## Sections and example content
+- Header: “Workspace”; links “Overview”, “Collection”, “Settings”; action “Help”.
+- Overview: “Overview”; cards “Total items”, “Active items”, “Recent changes”; panel “Activity summary”; action “View collection”.
+- Collection: “Collection”; placeholder “Search items”; filter “Status”; actions “Apply filters”, “Clear”; columns “Name”, “Status”, “Updated”, “Actions”; empty text “No items match these filters.”
+- Detail: “Item overview”; badge “Active”; groups “Summary”, “Attributes”, “History”; actions “Edit”, “Back to collection”.
+- Settings: “Settings”; groups “Display”, “Notifications”, “Preferences”; actions “Save changes”, “Reset”.
+- Feedback: “Changes saved.”, “Review the highlighted fields.”, “Something went wrong. Try again.”, “Loading content…”, “Are you sure you want to continue?”
+- Content rules: use sentence case, explicit verbs, concise labels, unique headings, and non-color status cues.
