@@ -1,17 +1,13 @@
-# Accessibility Targets
-- Conform to WCAG 2.2 AA.
-- Contrast: at least 4.5:1 for normal text and 3:1 for large text and UI boundaries.
-- Never use color alone for status, selection, or errors.
-- Provide a clearly visible keyboard focus indicator with at least 2px equivalent distinction.
-- Maintain logical headings and landmarks.
-- Give every control a visible label or accessible name.
-- Give every icon-only control an accessible name.
-- Dialogs use modal semantics, trap focus, and restore focus on close.
-- Menus, tabs, disclosures, and selections expose correct states.
-- Associate errors with fields and state the correction.
-- Use live regions for meaningful updates without excessive interruption.
-- Support keyboard operation without pointer-only dependencies.
-- Respect reduced-motion preferences and avoid flashing content.
-- Provide text alternatives for meaningful non-text content.
-- Maintain 44×44px minimum target size.
-- Support zoom and reflow without horizontal scrolling for standard content.
+# Accessibility targets
+- WCAG 2.2 AA conformance.
+- Keyboard: all controls reachable and operable; visible focus; logical order; no keyboard trap except active dialogs.
+- Focus: 2px minimum indicator or equivalent; at least 3:1 contrast against adjacent colors.
+- Contrast: 4.5:1 normal text, 3:1 large text, and 3:1 meaningful non-text elements.
+- Targets: interactive controls minimum 44×44px with adequate separation.
+- Reflow: usable at 200% zoom and 320px CSS width without loss of content or function.
+- Semantics: native controls, one page heading, logical heading hierarchy, landmarks, correct names and roles.
+- Forms: persistent labels, associated instructions, programmatic errors, clear correction guidance.
+- Status: polite announcements for non-critical updates; assertive announcements only when necessary.
+- Dialogs: labelled title, focus containment, Escape support, close control, background inertness, focus restoration.
+- Tables: caption or accessible name, header associations, sort direction, named row actions.
+- Color and motion: never use color alone; support reduced motion; avoid flashing content.
