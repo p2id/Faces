@@ -1,21 +1,16 @@
-# Responsive Rules
+# Breakpoints
+- xs: 0–479px
+- sm: 480–767px
+- md: 768–1023px
+- lg: 1024–1279px
+- xl: 1280px and above
 
-## Breakpoints
-- Compact: 0–599px
-- Medium: 600–1023px
-- Expanded: 1024–1439px
-- Wide: 1440px+
-
-## Rules
-- Gutters: 16px compact, 24px medium, 32px expanded and wide.
-- Compact uses one column and stacked controls.
-- Medium uses one or two columns by content priority.
-- Expanded may use a main region plus a 280–360px secondary panel.
-- Wide caps readable content at 1200px unless comparison requires more width.
-- Navigation collapses below 600px.
-- Tables scroll or become labeled stacked rows below 600px.
-- Dialogs use 16px compact margins and a maximum width of 560px.
-- Interactive targets are at least 44×44px.
-- Essential information and actions do not depend on hover.
-- Preserve reading order, focus order, and action priority.
-- Support zoom to 200% without loss of content or function.
+# Responsive rules
+- Base: mobile-first; full-width container; 16px horizontal padding; minimum 44px control target.
+- xs: single column; collapsed navigation; stacked cards and forms; tables become cards or horizontal scroll; near-full-width overlays.
+- sm: form groups wrap; cards use two columns when readable; preserve labels.
+- md: visible navigation permitted; two-column content permitted; tabular results remain tabular when readable.
+- lg: content max-width 1200px; persistent side navigation permitted; detail layout may use main and aside.
+- xl: content max-width 1280px; add whitespace without increasing control height.
+- All widths: wrap before truncating; expose full text for ellipsized content; support portrait, landscape, 200% zoom, and 320px CSS width.
+- Motion: honor prefers-reduced-motion and replace transitions with immediate changes.
