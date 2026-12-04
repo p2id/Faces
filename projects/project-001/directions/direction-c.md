@@ -1,6 +1,17 @@
-Positioning: Spacious, guided workspace emphasizing progressive disclosure and visible next states.
-Palette rationale: Soft neutral surfaces, deep accent, and low-saturation semantic tones support calm hierarchy and focus.
-Type rationale: Neutral sans-serif with generous line height, distinct labels, and restrained section sizing.
-Layout rules: Single primary column with optional secondary rail; overview cards precede detail; controls group by task; mobile preserves order and touch size.
-Motion intent: Short reveal and confirmation transitions that preserve spatial context; every animation has a static alternative.
-Avoided traps: Excessive whitespace that obscures relationships, decorative guidance, modal-heavy navigation, vague empty states, animated status indicators.
+Positioning:
+- Editorial overview that makes progress and exceptions easy to scan.
+
+Palette rationale:
+- Soft neutral canvas, restrained violet emphasis, and optional high-contrast dark mode; semantic colors remain supplementary.
+
+Type rationale:
+- Expressive but readable display scale for section openings, neutral body type for sustained reading, short line lengths for scanning.
+
+Layout rules:
+- Summary strip followed by grouped sections; consistent card anatomy; three-column wide layout; prioritized sequence on narrow screens.
+
+Motion intent:
+- Gentle section reveal and continuity-preserving chart transitions, with static equivalents and reduced-motion support.
+
+Avoided traps:
+- Decorative presentation, oversized headings, ambiguous card affordances, chart dependence, excessive whitespace around routine actions.
