@@ -1,19 +1,27 @@
-graph LR
-A[Color] --> A1[Canvas]
-A --> A2[Surface]
-A --> A3[Text]
-A --> A4[Accent]
-B[Type] --> B1[Display]
-B --> B2[Heading]
-B --> B3[Body]
-B --> B4[Label]
-C[Space] --> C1[4]
-C --> C2[8]
-C --> C3[16]
-C --> C4[24]
-D[Shape] --> D1[Radius]
-D --> D2[Border]
-D --> D3[Elevation]
-E[Motion] --> E1[Duration]
-E --> E2[ReducedMotion]
-Token rationale: semantic roles make visual decisions reusable and auditable. Components reference semantic tokens, not unscoped raw values.
+mindmap
+  root((Product experience tokens))
+    Color
+      canvas: #FFFFFF
+      surface: #F5F7F8
+      ink: #172026
+      muted: #5B6870
+      accent: #2457D6
+      critical: #B42318
+    Type
+      family: system sans
+      scale: 12 / 14 / 16 / 20 / 28
+      line-height: 1.4
+    Space
+      unit: 4px
+      steps: 1 / 2 / 3 / 4 / 6 / 8
+    Shape
+      radius: 4px
+      control-height: 40px
+      border: 1px
+    Motion
+      duration: 160ms
+      easing: ease-out
+      reduced-motion: none
+Rationale: Semantic primitives support consistent translation from structure to static reference.
+Quality gates: named tokens, testable contrast, base-unit spacing, reduced-motion behavior, and non-color state cues.
+Repository path intent: /design/sections/f/tokens.mmd. Publish values with usage notes; avoid unexplained one-off values.
