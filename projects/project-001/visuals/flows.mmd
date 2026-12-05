@@ -1,14 +1,17 @@
+# Experience flow
+```mermaid
 flowchart LR
-A[Start] --> B[Browse]
-B --> C[Inspect]
-C --> D{Input valid?}
-D -->|No| E[Explain constraint]
-E --> C
-D -->|Yes| F[Review]
-F --> G[Confirm]
-G --> H[Status]
-H --> I[Finish]
-H --> C
-Rationale: The flow makes forward progress explicit and provides a reversible correction path.
-Quality gates: every branch has a destination; invalid input preserves context; review is distinct from confirmation; status supports retry or return.
-Repository path intent: /design/sections/g/flows.mmd. Mermaid source is canonical; rendered diagrams are derivatives.
+A[Entry]-->B[Orient]
+B-->C[Choose action]
+C-->D[Review]
+D-->E[Confirm]
+E-->F[Completion]
+D-->G[Correct]
+G-->D
+B-->H[Empty or unavailable]
+H-->C
+```
+Rationale: The flow provides one dominant route, reversible correction, and explicit fallback states.
+Quality coverage: entry, orientation, action, review, confirmation, completion, empty, unavailable, validation, and recovery.
+Writing rules: use concise labels; state observable outcomes; avoid blame; pair errors with corrective guidance; never imply unverified completion.
+Publishing rules: publish only when labels, states, accessibility notes, responsive rules, rationale, and unresolved gaps are documented together.
