@@ -1,7 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 300" role="img" aria-label="Generic state matrix">
-<g fill="none" stroke="#263238" stroke-width="2"><rect x="20" y="20" width="860" height="240" rx="6"/><path d="M20 70h860M20 130h860M20 190h860M230 20v240M450 20v240M670 20v240"/></g>
-<g fill="#263238" font-family="sans-serif" font-size="15"><text x="35" y="52">STATE</text><text x="245" y="52">VISIBLE SIGNAL</text><text x="465" y="52">PRIMARY ACTION</text><text x="685" y="52">RECOVERY</text><text x="35" y="105">Empty</text><text x="245" y="105">Guidance and value</text><text x="465" y="105">Begin</text><text x="685" y="105">Browse alternatives</text><text x="35" y="165">Loading</text><text x="245" y="165">Stable placeholder</text><text x="465" y="165">Wait without duplicate input</text><text x="685" y="165">Retry or return</text><text x="35" y="225">Error</text><text x="245" y="225">Cause and next step</text><text x="465" y="225">Retry</text><text x="685" y="225">Preserve prior input</text></g>
-</svg>
-Rationale: Observable states are defined before visual polish to prevent silent or ambiguous transitions.
-Quality gates: empty, loading, success, and error coverage; concise labels; reversible recovery; preserved context; contrast and focus applicability.
-Repository path intent: /design/sections/e/state-matrix.svg. Synchronize changes with wireframes and specimens.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-label="Component state matrix">
+<title>Component state matrix</title>
+<rect width="900" height="360" fill="#fff"/>
+<g font-family="Arial,sans-serif" font-size="14" fill="#28313d">
+<text x="32" y="32" font-weight="700">Component</text><text x="220" y="32" font-weight="700">Default</text><text x="380" y="32" font-weight="700">Focus</text><text x="540" y="32" font-weight="700">Disabled</text><text x="700" y="32" font-weight="700">Error</text>
+<path d="M24 48H876M24 104H876M24 160H876M24 216H876M24 272H876M24 328H876" stroke="#d7dce4"/>
+<text x="32" y="84">Action</text><text x="32" y="140">Field</text><text x="32" y="196">Select</text><text x="32" y="252">Card</text><text x="32" y="308">Notice</text>
+<rect x="210" y="66" width="96" height="28" rx="5" fill="#2f6fed"/><rect x="370" y="66" width="96" height="28" rx="5" fill="#2f6fed" stroke="#152c66" stroke-width="3"/><rect x="530" y="66" width="96" height="28" rx="5" fill="#d9dee7"/><rect x="690" y="66" width="96" height="28" rx="5" fill="#b42318"/>
+<rect x="210" y="122" width="96" height="28" rx="4" fill="#fff" stroke="#667085"/><rect x="370" y="122" width="96" height="28" rx="4" fill="#fff" stroke="#2f6fed" stroke-width="3"/><rect x="530" y="122" width="96" height="28" rx="4" fill="#f0f2f5" stroke="#c9ced6"/><rect x="690" y="122" width="96" height="28" rx="4" fill="#fff" stroke="#b42318" stroke-width="2"/>
+</g></svg>
+Coverage: default, focus, disabled, and error are shown; hover, pressed, loading, empty, success, and validation-message states are required in implementation.
+Rationale: A matrix makes behavior comparable and prevents color-only state communication.
