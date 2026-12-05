@@ -1,27 +1,16 @@
-mindmap
-  root((Product experience tokens))
-    Color
-      canvas: #FFFFFF
-      surface: #F5F7F8
-      ink: #172026
-      muted: #5B6870
-      accent: #2457D6
-      critical: #B42318
-    Type
-      family: system sans
-      scale: 12 / 14 / 16 / 20 / 28
-      line-height: 1.4
-    Space
-      unit: 4px
-      steps: 1 / 2 / 3 / 4 / 6 / 8
-    Shape
-      radius: 4px
-      control-height: 40px
-      border: 1px
-    Motion
-      duration: 160ms
-      easing: ease-out
-      reduced-motion: none
-Rationale: Semantic primitives support consistent translation from structure to static reference.
-Quality gates: named tokens, testable contrast, base-unit spacing, reduced-motion behavior, and non-color state cues.
-Repository path intent: /design/sections/f/tokens.mmd. Publish values with usage notes; avoid unexplained one-off values.
+# Token map
+Project: project-001
+Date: 2026-12-05
+Purpose: stable, reusable visual decisions.
+
+| Group | Token | Value | Intent |
+|---|---|---|---|
+| Color | canvas/surface | #F7F8FA / #FFFFFF | page / container |
+| Color | text/muted | #28313D / #667085 | primary / supporting text |
+| Color | action/danger | #2F6FED / #B42318 | primary / error feedback |
+| Space | 1–6 | 4, 8, 12, 16, 24, 32px | layout rhythm |
+| Radius | sm/md/lg | 4 / 8 / 12px | control / card / container |
+| Type | body/title | 16/24 / 28/36px | readable hierarchy |
+| Motion | standard | 160ms ease-out | non-essential transitions |
+
+Rules: reference tokens instead of raw values; preserve contrast; support reduced motion; document justified exceptions beside the consuming artifact.
