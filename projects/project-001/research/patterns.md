@@ -1,55 +1,79 @@
-Project: project-001
-Date: 2026-12-04
+Project ID: project-001
+Date: 2026-12-05
+Cycle lock: Neutral utility system; planning workspace selected.
 
 Dominant patterns:
-- Clear hierarchy, one primary task per view, persistent orientation, grouped content, concise status feedback.
-- Modular cards, lists, tabs, filters, summaries, inline validation, progressive disclosure.
-- Responsive-first layouts that stack by priority and preserve primary actions.
+- Clear hierarchy with compact header, primary content, secondary context, and persistent status.
+- Modular cards, grouped controls, tabs, tables, filters, and progressive disclosure.
+- Neutral surfaces, restrained accent color, strong contrast, and limited decoration.
+- Inline editing, direct manipulation, visible confirmation, and reversible changes.
 
 Emerging patterns:
-- Contextual action bars, adjustable content density, explainable summaries, semantic design tokens, reduced-motion modes.
+- Command-style search for navigation and actions.
+- Contextual side panels that preserve the primary view.
+- Compact or comfortable density modes.
+- Semantic status colors paired with labels and icons.
+- Configurable responsive panels with stable content priority.
 
 Deprecated patterns:
-- Decorative hero areas, icon-only actions, deep nested menus, modal-heavy flows, placeholder-only labels, color-only status.
+- Excessive gradients, ornamental glass effects, and low-contrast text.
+- Ambiguous icon-only primary actions.
+- Modal-heavy flows and long introductory carousels.
+- Fixed-width layouts and hover-dependent functionality.
 
 Outlier patterns:
-- Split-view comparison, exception-first summaries, chronological activity strips, focus-mode workspaces.
+- Asymmetric comparison views.
+- Timeline and calendar hybrids embedded in data surfaces.
+- Single-screen workspaces with configurable panels.
+- Structured empty states without decorative imagery.
 
 Visual DNA:
-- Neutral surfaces, high-contrast text, one restrained accent, compact elevation, 8px spacing rhythm, 10–12px radius, semantic colors, purposeful dividers.
+- Neutral canvas, elevated surfaces used sparingly, restrained borders.
+- 8px spacing base, 10–14px radius, consistent alignment.
+- One accent family plus semantic success, warning, and error colors.
+- Strong contrast among titles, labels, values, and supporting text.
+- No imagery, character, avatar, or human representation required.
 
 Interactional DNA:
-- One clear primary action, direct manipulation where useful, immediate feedback, progressive disclosure, predictable focus order, reversible consequential actions.
+- One obvious primary action per surface.
+- Immediate feedback for input, filtering, sorting, and saving.
+- Persistent filter and sort state.
+- Keyboard operation, visible focus, and escape-to-dismiss overlays.
+- Explicit confirmation for destructive or irreversible actions.
 
 Accessibility DNA:
-- WCAG-aligned contrast, semantic headings, persistent labels, visible focus, keyboard access, minimum 44px targets, non-color status cues, reduced-motion support, logical reading order.
+- WCAG-aligned contrast; status never depends on color alone.
+- Logical headings, landmarks, labels, and reading order.
+- Inline error messaging with programmatic association.
+- Minimum 44px touch targets.
+- Reduced-motion support and focus preservation after updates.
 
 Responsive DNA:
-- Content-driven breakpoints, stacking before shrinking, preserved primary actions, labeled card conversion for dense tables, discoverable navigation, limited horizontal scrolling.
+- Wide screens: primary workspace with optional contextual panel.
+- Medium screens: collapsible secondary panel and condensed navigation.
+- Narrow screens: single-column flow with stacked controls.
+- Dense tables may scroll horizontally without hiding essential status.
+- Primary task, status, and action visibility remain stable at every breakpoint.
 
 Candidate product domains:
-- Resource planning: Organizes items, priorities, allocation, and progress in reusable overview and detail structures.
-- Learning library: Supports browsing, filtering, content detail, saved states, and progress summaries.
-- Service request center: Presents guided intake, request status, categorization, and resolution information.
-- Finance overview: Combines summaries, trends, categories, and review states in a dense dashboard.
-- Inventory catalog: Supports search, filtering, comparison, item detail, and availability states.
-- Schedule coordination: Organizes time blocks, conflicts, priorities, and agenda views.
+1. Planning workspace: Organizes tasks, milestones, priorities, and progress in one adaptable view.
+2. Resource catalog: Enables browsing, filtering, comparison, and saving of structured items.
+3. Operations dashboard: Presents statuses, exceptions, trends, and required actions.
+4. Learning library: Supports discovery, filtering, progress tracking, and content resumption.
+5. Service booking: Supports availability review, option selection, and schedule confirmation.
+6. Finance overview: Presents categories, balances, trends, and upcoming commitments.
 
 Weighted scoring matrix:
-Criteria weights: task clarity 25, reusable structure 20, accessibility fit 20, responsive fit 15, distinctiveness 10, simplicity 10. Scores use 1–5; totals are out of 500.
-Domain                         Clarity Reuse Access Responsive Distinct Simple Total
-Resource planning              4       5     5      4          3          4      430
-Learning library               5       4     4      5          3          4      425
-Service request center         5       4     5      4          3          4      430
-Finance overview               4       4     4      4          4          3      395
-Inventory catalog              4       5     4      4          4          4      420
-Schedule coordination          4       4     4      3          3          4      385
+Weights: task clarity 25%; responsive fit 20%; accessibility 20%; visual reuse 15%; interaction depth 10%; neutral extensibility 10%.
+Planning workspace: 9, 9, 9, 9, 9, 9 = 9.0
+Resource catalog: 9, 9, 9, 9, 8, 9 = 8.9
+Learning library: 8, 9, 9, 8, 8, 9 = 8.6
+Operations dashboard: 8, 8, 8, 9, 9, 8 = 8.2
+Service booking: 8, 8, 8, 8, 8, 8 = 8.0
+Finance overview: 8, 8, 8, 8, 8, 7 = 7.9
 
 Selected domain rationale:
-- Select resource planning because it covers overview, filtering, detail, comparison, status, and responsive structures without requiring specialized assumptions or sensitive content. Its top score is tied, and its structure is the simplest broad reusable base.
-
-Cycle lock:
-- Keep the selected domain, core hierarchy, navigation model, accessibility baseline, and token system stable for this cycle; vary only presentation details under review.
+Planning workspace scores highest because it supports modular hierarchy, readable density, progressive disclosure, responsive prioritization, and a reusable neutral system.
 
 Fallback rule:
-- If evidence is insufficient or scores remain within five points, use the simplest selected-domain structure and preserve all accessibility and responsive rules.
+If planning workspace fails clarity, narrow-screen usability, or accessibility checks, use resource catalog while retaining the same visual, interactional, and responsive DNA.
