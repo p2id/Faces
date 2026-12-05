@@ -1,13 +1,16 @@
-# Performance budgets
-- Critical CSS: ≤50KB compressed.
-- Initial JavaScript: ≤150KB compressed.
-- Primary-view transfer: ≤500KB compressed excluding deferred media.
-- LCP: ≤2.5s on a mid-tier mobile connection.
-- FCP: ≤1.8s.
-- INP: ≤200ms for common actions.
-- CLS: ≤0.1.
-- Time to interactive: ≤3.5s.
-- Frame work: ≤16ms per interaction frame.
-- Images: responsive formats, intrinsic dimensions, lazy loading below the fold.
-- Fonts: maximum two families and two initial weights; use metric-compatible fallbacks.
-- Loading: skeletons for regions expected within 1s; progress for longer operations; preserve layout during loading, empty, and error states.
+Budgets:
+- Initial HTML: ≤100 KB compressed.
+- Critical CSS: ≤40 KB compressed.
+- Initial JavaScript: ≤170 KB compressed.
+- First-view transfer: ≤500 KB compressed, excluding selected media.
+- First Contentful Paint: ≤1.8 s.
+- Largest Contentful Paint: ≤2.5 s.
+- Interaction to Next Paint: ≤200 ms.
+- Cumulative Layout Shift: ≤0.1.
+- Interactive readiness: ≤3.5 s.
+- No blocking third-party resources during initial render.
+- Images are responsive, compressed, dimensioned, and lazy-loaded below the fold.
+- Virtualize collections exceeding 100 visible records.
+- Animate only transform and opacity.
+- Split non-critical code and cache immutable assets.
+- Show skeletons after 300 ms; show progress for waits beyond 1 s.
