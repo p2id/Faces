@@ -1,40 +1,38 @@
-# Shared anatomy and behavior
-## Shell
-- Anatomy: header, navigation, main, optional aside, footer.
-- Variants: full navigation, collapsed navigation, focused task layout.
-- States: default, loading, offline, error.
-- Usage: keep landmarks, title, and page padding consistent.
-- Anti-patterns: changing navigation placement, hidden page title, layout shift.
-- Accessibility: use banner, navigation, main, complementary, and contentinfo landmarks as applicable.
+Shared anatomy:
+- Shell: header, navigation, main region, optional complementary region, footer.
+- Content block: eyebrow, heading, supporting text, controls, content, feedback.
+- Control: accessible name, value, affordance, state indicator, focus treatment.
+- Collection item: title, summary, metadata, status, primary action, optional overflow action.
+- Overlay: backdrop, panel, heading, content, action group, close control.
 
-## Content region
-- Anatomy: title, description, action group, sections, feedback region.
-- Variants: single column, split column, dense collection.
-- States: default, loading, empty, filtered-empty, error.
-- Usage: place the primary action near the title; group related content.
-- Anti-patterns: unexplained space, excessive nesting, duplicate headings.
-- Accessibility: logical heading order, skip link, status announcements, readable line length.
+Variants:
+- Density: compact, comfortable.
+- Emphasis: primary, secondary, quiet.
+- Content: short, standard, extended.
+- Layout: stacked, inline, grid, split.
+- Status: neutral, informative, positive, caution, negative.
 
-## Form region
-- Anatomy: fieldset, legend, labels, controls, helper text, errors, action row.
-- Variants: inline, stacked, multi-section.
-- States: pristine, changed, validating, invalid, submitting, saved.
-- Usage: preserve entered values; show requiredness and correction guidance.
-- Anti-patterns: unexplained disabled submit, destructive reset, top-only errors.
-- Accessibility: fieldsets for related controls, explicit labels, linked instructions, keyboard-complete flow.
+States:
+- Every interactive element supports default, hover where applicable, pressed, focus-visible, disabled, loading, selected where applicable, invalid where applicable, and error recovery where applicable.
+- Containers support default, loading, empty, unavailable, and error where applicable.
 
-## Collection region
-- Anatomy: search, filters, result summary, table or cards, pagination, empty state.
-- Variants: table, card grid, compact list.
-- States: initial, loading, results, no-results, error, selected.
-- Usage: preserve filters; provide a clear reset; announce result changes.
-- Anti-patterns: unexpected context reset, unpositioned pagination, ambiguous row actions.
-- Accessibility: named filters, exposed values, keyboard sorting and pagination, result announcements.
+Usage:
+- Use one visual hierarchy and one primary action per region.
+- Keep labels specific, predictable, and action-oriented.
+- Group related information with consistent spacing.
+- Place feedback adjacent to affected content.
+- Prefer progressive disclosure for dense content.
 
-## Overlay region
-- Anatomy: trigger, backdrop, panel, title, content, actions, close control.
-- Variants: modal, drawer, menu, tooltip.
-- States: hidden, opening, open, busy, closing.
-- Usage: keep overlays focused, dismissible, and within the viewport.
-- Anti-patterns: essential information only in tooltips, background interaction during modal use, off-screen panels.
-- Accessibility: correct role, focus management, Escape behavior, sufficient contrast, reduced-motion support.
+Anti-patterns:
+- Do not use decorative elements as functional controls.
+- Do not hide essential information behind hover or color.
+- Do not combine unrelated actions in one control.
+- Do not rely on motion without a static alternative.
+- Do not truncate critical labels, errors, or statuses.
+
+Accessibility:
+- Use semantic markup and a logical heading hierarchy.
+- Preserve keyboard order and visible focus.
+- Provide accessible names and state announcements.
+- Maintain AA contrast and 44px targets.
+- Support zoom, reflow, reduced motion, screen readers, and keyboard-only operation.
