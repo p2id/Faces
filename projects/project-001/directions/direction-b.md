@@ -1,17 +1,6 @@
-Positioning:
-- Focused planning workspace that turns many items into an ordered next view.
-
-Palette rationale:
-- Cool gray foundation, green for confirmed states, and amber for attention; every semantic color pairs with text or an icon.
-
-Type rationale:
-- Compact sans-serif body text, generous line height, prominent section labels, and aligned numeric values.
-
-Layout rules:
-- Two-pane comparison on wide screens; single-column sequence on narrow screens; grouped rows; actions adjacent to relevant content.
-
-Motion intent:
-- Subtle reorder and expansion transitions communicate continuity; no motion is required to understand state.
-
-Avoided traps:
-- Drag-only interaction, tiny targets, excessive density, hidden selection state, abrupt reflow, irreversible bulk actions.
+Positioning: Focused comparison workspace for converting structured information into clear selections.
+Palette rationale: Cool-neutral base with restrained violet accent for active comparison states; semantic colors remain distinct and labeled.
+Type rationale: Legible sans-serif with tabular numerals and clear weight contrast between selected and unselected content.
+Layout rules: Split view on wide screens, stacked comparison sections on narrow screens, aligned columns, and contextual summary that remains available.
+Motion intent: Subtle selection emphasis and measured row expansion; essential information never depends on animation.
+Avoided traps: Excessive density, tiny hit areas, color-only selection, uncontrolled horizontal scrolling, and disappearing comparison state.
