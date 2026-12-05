@@ -1,48 +1,39 @@
-# Component contracts
-## Button
-- Anatomy: label, optional icon, optional progress indicator.
-- Variants: primary, secondary, tertiary, danger, icon-only.
-- States: default, hover, focus-visible, pressed, disabled, loading, selected.
-- Usage: use explicit verbs; limit primary actions per region.
-- Anti-patterns: vague labels, competing primary actions, unlabeled icon-only controls.
-- Accessibility: native button, 44px target, visible focus, preserved accessible name while loading.
+Button
+- Anatomy: label, optional icon, optional loading indicator.
+- Variants: primary, secondary, quiet, destructive, icon-only.
+- States: default, hover, pressed, focus-visible, disabled, loading, confirmation-required.
+- Usage: use one primary action per region and concise verbs.
+- Anti-patterns: vague labels, unnamed icon-only controls, low-contrast disabled text.
+- Accessibility: native button semantics, keyboard activation, visible focus, 44px target.
 
-## Input
-- Anatomy: label, control, hint, error, optional affordance.
-- Variants: text, search, number, textarea.
-- States: empty, filled, focus, invalid, valid, disabled, read-only, loading.
-- Usage: keep labels persistent; provide concise examples and requirements.
-- Anti-patterns: placeholder-only labels, silent validation, unexplained format rules.
-- Accessibility: associated label, keyboard operation, linked instructions and errors.
+Field
+- Anatomy: label, control, hint, validation message.
+- Variants: text, search, select, checkbox, radio, textarea.
+- States: empty, filled, focused, valid, invalid, disabled, read-only.
+- Usage: associate labels and messages programmatically.
+- Anti-patterns: placeholder-only labels, color-only errors, clearing valid input unexpectedly.
+- Accessibility: explicit label, described hint/error, required state, announced validation.
 
-## Select
-- Anatomy: label, trigger, value, menu, options, hint or error.
-- Variants: single, grouped, compact.
-- States: closed, open, selected, focus-visible, invalid, disabled, loading.
-- Usage: use for mutually exclusive choices; keep options concise.
-- Anti-patterns: long prose menus, hidden selection, pointer-only operation.
-- Accessibility: prefer native select; expose expanded, selected, and invalid semantics.
+Card
+- Anatomy: container, heading, summary, metadata, action area.
+- Variants: standard, selectable, featured, compact.
+- States: default, hover, selected, focus-visible, loading, unavailable, error.
+- Usage: keep one purpose and predictable actions.
+- Anti-patterns: nested interactive controls, unfocusable clickable containers, excessive text.
+- Accessibility: semantic heading, keyboard-operable action, logical reading order, textual status.
 
-## Table
-- Anatomy: caption, toolbar, header row, body rows, status, pagination.
-- Variants: compact, standard, responsive.
-- States: loading, empty, filtered-empty, sorted, selected, error.
-- Usage: keep comparable columns; name row actions by purpose.
-- Anti-patterns: unreadable density, color-only status, inaccessible overflow.
-- Accessibility: caption or name, header associations, sort direction, keyboard-accessible actions.
-
-## Dialog
+Dialog
 - Anatomy: backdrop, title, description, content, actions, close control.
 - Variants: confirmation, form, informational.
-- States: closed, opening, open, busy, validation-error, closing.
-- Usage: reserve for focused decisions and short tasks.
-- Anti-patterns: nested dialogs, destructive default action, lost context on dismissal.
-- Accessibility: labelled dialog, focus containment, Escape support, inert background, focus restoration.
+- States: closed, opening, open, submitting, error, closing.
+- Usage: interrupt only for important decisions.
+- Anti-patterns: routine content in dialogs, stacked dialogs, unclear destructive consequences.
+- Accessibility: dialog role, labelled title, focus containment, Escape handling, focus restoration.
 
-## Alert and toast
-- Anatomy: status icon, message, optional action, dismiss control.
-- Variants: info, success, warning, error.
-- States: visible, dismissible, persistent, entering, exiting.
-- Usage: place inline alerts near affected content; use toasts for brief global feedback.
-- Anti-patterns: auto-dismiss critical errors, excessive stacking, color-only meaning.
-- Accessibility: suitable live-region priority, readable timeout, named dismiss control.
+Notice
+- Anatomy: intent marker, message, optional action, dismiss control.
+- Variants: info, success, caution, error.
+- States: hidden, visible, dismissing.
+- Usage: place feedback near its cause and retain critical messages.
+- Anti-patterns: auto-dismissed critical errors, color-only meaning, ambiguous recovery.
+- Accessibility: suitable live-region politeness, textual intent, named dismiss control.
