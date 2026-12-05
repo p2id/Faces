@@ -1,16 +1,21 @@
-# Breakpoints
-- xs: 0–479px
-- sm: 480–767px
-- md: 768–1023px
-- lg: 1024–1279px
-- xl: 1280px and above
+Breakpoints:
+- Base: 0–479px.
+- Small: 480–767px.
+- Medium: 768–1023px.
+- Large: 1024–1439px.
+- Wide: 1440px and above.
 
-# Responsive rules
-- Base: mobile-first; full-width container; 16px horizontal padding; minimum 44px control target.
-- xs: single column; collapsed navigation; stacked cards and forms; tables become cards or horizontal scroll; near-full-width overlays.
-- sm: form groups wrap; cards use two columns when readable; preserve labels.
-- md: visible navigation permitted; two-column content permitted; tabular results remain tabular when readable.
-- lg: content max-width 1200px; persistent side navigation permitted; detail layout may use main and aside.
-- xl: content max-width 1280px; add whitespace without increasing control height.
-- All widths: wrap before truncating; expose full text for ellipsized content; support portrait, landscape, 200% zoom, and 320px CSS width.
-- Motion: honor prefers-reduced-motion and replace transitions with immediate changes.
+Responsive rules:
+- Base uses one column, 16px padding, stacked actions, full-width controls.
+- Small uses 20px padding and a two-column card grid when space permits.
+- Medium uses 24px padding, collapsible navigation, and two-column layout.
+- Large uses 32px padding, persistent navigation, and 1280px maximum content width.
+- Wide uses centered content, 40px outer padding, and an optional secondary rail.
+- Preserve reading order and expose essential content at every width.
+- Collapse navigation below 1024px.
+- Stack actions below 480px.
+- Convert tables to labeled cards or horizontal scroll below 768px.
+- Maintain minimum 44×44px touch targets.
+- Keep dialogs within the viewport with scrollable content and fixed actions.
+- Expose hover actions on focus and touch.
+- Preserve focus, status, and error messaging at every width.
