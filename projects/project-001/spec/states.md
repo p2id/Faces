@@ -1,30 +1,21 @@
-# Component inventory and states
-- App shell: default, loading, offline, error.
-- Header: default, compact, menu-open, action-focus, disabled-action.
-- Navigation: default, active, hover, focus-visible, collapsed, expanded, disabled.
-- Breadcrumbs: default, truncated, current, focus-visible.
-- Page header: default, with-action, loading, error.
-- Button: default, hover, focus-visible, pressed, disabled, loading, destructive, selected.
-- Icon button: default, hover, focus-visible, pressed, disabled, loading, selected.
-- Text input: empty, filled, hover, focus, focus-visible, invalid, valid, disabled, read-only, loading.
-- Textarea: empty, filled, focus-visible, invalid, disabled, read-only.
-- Select: closed, open, selected, focus-visible, invalid, disabled, loading.
-- Checkbox: unchecked, checked, indeterminate, focus-visible, disabled, invalid.
-- Radio: unselected, selected, focus-visible, disabled, invalid.
-- Switch: off, on, focus-visible, disabled, loading.
-- Tabs: inactive, active, hover, focus-visible, disabled, loading.
-- Badge: neutral, informative, positive, warning, negative, disabled.
-- Card: default, hoverable, selected, focus-visible, disabled, loading.
-- Alert: info, success, warning, error, dismissible, persistent.
-- Table: default, loading, empty, filtered-empty, row-hover, row-selected, sortable, sorted-ascending, sorted-descending, error.
-- Pagination: default, page-selected, previous-disabled, next-disabled, loading.
-- Modal: closed, opening, open, closing, busy, validation-error.
-- Drawer: closed, opening, open, closing, busy.
-- Toast: entering, visible, pausing, exiting, dismissed.
-- Tooltip: hidden, visible, focus-visible, delayed, unavailable.
-- Progress: determinate, indeterminate, complete, error.
-- Skeleton: visible, loaded, error.
-- Empty state: default, filtered, error, action-available.
-- Divider: default, inset, vertical.
-- Footer: default, compact, loading.
-- Rules: preserve dimensions during loading; expose invalid details; provide recovery for empty and error states; use non-color selected and status cues; show focus-visible on every keyboard control.
+Component inventory and states:
+- Header: default, compact, scrolled, focus-visible, disabled-action.
+- Navigation: expanded, collapsed, selected, hover, focus-visible, disabled, overflow.
+- Page heading: default, with-action, loading, error.
+- Search field: empty, filled, focused, hover, invalid, disabled, loading.
+- Filter control: closed, open, selected, multi-selected, disabled, invalid.
+- Sort control: default, open, selected, disabled.
+- Button: default, hover, pressed, focus-visible, disabled, loading, destructive-confirmation.
+- Card: default, hover, selected, focus-visible, loading, unavailable, error.
+- List row: default, hover, selected, focus-visible, loading, unavailable.
+- Status badge: neutral, informative, positive, caution, negative, disabled.
+- Tabs: default, selected, hover, focus-visible, disabled.
+- Disclosure: collapsed, expanded, focus-visible, disabled.
+- Dialog: closed, opening, open, submitting, error, closing.
+- Notice: hidden, visible, success, caution, error, dismissing.
+- Pagination: default, previous-disabled, next-disabled, loading.
+- Empty state: default, filtered, initial, error-recovery.
+- Skeleton: visible, resolved, paused.
+- Form field: empty, filled, focused, valid, invalid, disabled, read-only.
+- Tooltip: hidden, visible, delayed, dismissed.
+- Footer link: default, hover, focus-visible, visited, disabled.
