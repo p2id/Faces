@@ -1,21 +1,34 @@
-# Product experience
-- Date: 2026-12-04
-- Project: project-001
-- Purpose: neutral interface for reviewing content, filtering results, viewing details, and updating preferences.
+Project: project-001
+Date: 2026-12-05
 
-## Surfaces
-- App shell: header, navigation, main content, optional aside, footer.
-- Overview: summary cards, activity panel, primary action.
-- Collection: search, filters, result table, pagination.
-- Detail: title, status, metadata, grouped content, contextual actions.
-- Settings: preference groups, fields, save and reset actions.
-- Feedback: alerts, validation, loading, empty, error, and confirmation.
+Surfaces:
+- Overview: summary, filters, collection, and primary action.
+- Collection: sortable items with status and metadata.
+- Detail: selected item information, grouped fields, and actions.
+- System: loading, empty, error, confirmation, and permission messaging.
 
-## Sections and example content
-- Header: “Workspace”; links “Overview”, “Collection”, “Settings”; action “Help”.
-- Overview: “Overview”; cards “Total items”, “Active items”, “Recent changes”; panel “Activity summary”; action “View collection”.
-- Collection: “Collection”; placeholder “Search items”; filter “Status”; actions “Apply filters”, “Clear”; columns “Name”, “Status”, “Updated”, “Actions”; empty text “No items match these filters.”
-- Detail: “Item overview”; badge “Active”; groups “Summary”, “Attributes”, “History”; actions “Edit”, “Back to collection”.
-- Settings: “Settings”; groups “Display”, “Notifications”, “Preferences”; actions “Save changes”, “Reset”.
-- Feedback: “Changes saved.”, “Review the highlighted fields.”, “Something went wrong. Try again.”, “Loading content…”, “Are you sure you want to continue?”
-- Content rules: use sentence case, explicit verbs, concise labels, unique headings, and non-color status cues.
+Sections:
+1. Header: product title, navigation, search, primary action.
+2. Page heading: title, description, contextual actions.
+3. Filter bar: query, status filter, sort, active-filter summary.
+4. Content region: cards or rows with title, summary, status, metadata, actions.
+5. Detail panel: title, description, fields, activity summary, secondary actions.
+6. Feedback region: validation, notices, progress, empty and recovery states.
+7. Footer: secondary links and version text.
+
+Real content examples:
+- Title: “Overview”
+- Description: “Review recent activity and available items.”
+- Search placeholder: “Search items”
+- Filter: “Status”
+- Values: “All”, “Active”, “Archived”
+- Sort: “Recently updated”, “Name”, “Status”
+- Item title: “Release checklist”
+- Summary: “Confirm content, layout, and accessibility before publishing.”
+- Metadata: “Updated Dec 5, 2026”
+- Primary action: “Create item”
+- Secondary action: “View details”
+- Empty message: “No items match these filters.”
+- Recovery action: “Clear filters”
+- Error message: “Something went wrong. Try again.”
+- Confirmation: “Changes saved.”
