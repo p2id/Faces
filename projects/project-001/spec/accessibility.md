@@ -1,13 +1,15 @@
-# Accessibility targets
-- WCAG 2.2 AA conformance.
-- Keyboard: all controls reachable and operable; visible focus; logical order; no keyboard trap except active dialogs.
-- Focus: 2px minimum indicator or equivalent; at least 3:1 contrast against adjacent colors.
-- Contrast: 4.5:1 normal text, 3:1 large text, and 3:1 meaningful non-text elements.
-- Targets: interactive controls minimum 44×44px with adequate separation.
-- Reflow: usable at 200% zoom and 320px CSS width without loss of content or function.
-- Semantics: native controls, one page heading, logical heading hierarchy, landmarks, correct names and roles.
-- Forms: persistent labels, associated instructions, programmatic errors, clear correction guidance.
-- Status: polite announcements for non-critical updates; assertive announcements only when necessary.
-- Dialogs: labelled title, focus containment, Escape support, close control, background inertness, focus restoration.
-- Tables: caption or accessible name, header associations, sort direction, named row actions.
-- Color and motion: never use color alone; support reduced motion; avoid flashing content.
+Targets:
+- Conform to WCAG 2.2 AA.
+- Provide keyboard access for every interactive function.
+- Use semantic landmarks, headings, lists, buttons, labels, and native form controls.
+- Maintain 4.5:1 contrast for normal text and 3:1 for large text and controls.
+- Maintain a visible focus indicator with at least 3:1 adjacent contrast.
+- Never communicate meaning by color alone.
+- Provide accessible names, descriptions, roles, values, and state changes.
+- Announce validation, asynchronous results, and loading completion appropriately.
+- Move focus into dialogs, contain it, and restore it on close.
+- Support 200% text resize and reflow without loss of content or function.
+- Respect reduced-motion preferences with non-motion alternatives.
+- Maintain minimum 44×44 CSS pixel target size.
+- Provide captions or transcripts for non-decorative media.
+- Test keyboard-only, screen reader, zoom, contrast, reduced motion, and touch operation.
