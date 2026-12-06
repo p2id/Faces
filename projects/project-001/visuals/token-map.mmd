@@ -1,16 +1,28 @@
-# Token map
-Project: project-001
-Date: 2026-12-05
-Purpose: stable, reusable visual decisions.
-
-| Group | Token | Value | Intent |
-|---|---|---|---|
-| Color | canvas/surface | #F7F8FA / #FFFFFF | page / container |
-| Color | text/muted | #28313D / #667085 | primary / supporting text |
-| Color | action/danger | #2F6FED / #B42318 | primary / error feedback |
-| Space | 1–6 | 4, 8, 12, 16, 24, 32px | layout rhythm |
-| Radius | sm/md/lg | 4 / 8 / 12px | control / card / container |
-| Type | body/title | 16/24 / 28/36px | readable hierarchy |
-| Motion | standard | 160ms ease-out | non-essential transitions |
-
-Rules: reference tokens instead of raw values; preserve contrast; support reduced motion; document justified exceptions beside the consuming artifact.
+mindmap
+  root((Generic Product Tokens))
+    Color
+      Canvas #FFFFFF
+      Surface #F8FAFC
+      Text #101828
+      Muted #667085
+      Border #D0D5DD
+      Accent #344054
+      Danger #B42318
+    Type
+      Family system sans
+      Body 16px/24px
+      Label 14px/20px
+      Title 28px/36px
+    Space
+      Unit 4px
+      Section 24px
+      Container 32px
+    Shape
+      Radius 8px
+      Control height 40px
+      Focus ring 2px
+    Motion
+      Duration 160ms
+      Easing ease-out
+Rationale: semantic tokens separate visual intent from component values and support reuse across surfaces.
+Publishing rule: retain stable names; change values only with documented contrast, density, or compatibility evidence.
