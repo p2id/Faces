@@ -1,12 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-label="Component state matrix">
-<title>Component state matrix</title>
-<rect width="900" height="360" fill="#fff"/>
-<g font-family="Arial,sans-serif" font-size="14" fill="#28313d">
-<text x="32" y="32" font-weight="700">Component</text><text x="220" y="32" font-weight="700">Default</text><text x="380" y="32" font-weight="700">Focus</text><text x="540" y="32" font-weight="700">Disabled</text><text x="700" y="32" font-weight="700">Error</text>
-<path d="M24 48H876M24 104H876M24 160H876M24 216H876M24 272H876M24 328H876" stroke="#d7dce4"/>
-<text x="32" y="84">Action</text><text x="32" y="140">Field</text><text x="32" y="196">Select</text><text x="32" y="252">Card</text><text x="32" y="308">Notice</text>
-<rect x="210" y="66" width="96" height="28" rx="5" fill="#2f6fed"/><rect x="370" y="66" width="96" height="28" rx="5" fill="#2f6fed" stroke="#152c66" stroke-width="3"/><rect x="530" y="66" width="96" height="28" rx="5" fill="#d9dee7"/><rect x="690" y="66" width="96" height="28" rx="5" fill="#b42318"/>
-<rect x="210" y="122" width="96" height="28" rx="4" fill="#fff" stroke="#667085"/><rect x="370" y="122" width="96" height="28" rx="4" fill="#fff" stroke="#2f6fed" stroke-width="3"/><rect x="530" y="122" width="96" height="28" rx="4" fill="#f0f2f5" stroke="#c9ced6"/><rect x="690" y="122" width="96" height="28" rx="4" fill="#fff" stroke="#b42318" stroke-width="2"/>
-</g></svg>
-Coverage: default, focus, disabled, and error are shown; hover, pressed, loading, empty, success, and validation-message states are required in implementation.
-Rationale: A matrix makes behavior comparable and prevents color-only state communication.
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-label="Generic interface state matrix">
+<rect width="900" height="360" fill="#fff"/><g font-family="Arial" font-size="16" fill="#101828">
+<text x="30" y="32">Surface</text><text x="220" y="32">Default</text><text x="380" y="32">Focus</text><text x="540" y="32">Busy</text><text x="700" y="32">Error</text>
+<text x="30" y="88">Navigation</text><text x="220" y="88">available</text><text x="380" y="88">outlined</text><text x="540" y="88">stable</text><text x="700" y="88">notice</text>
+<text x="30" y="144">Input</text><text x="220" y="144">empty</text><text x="380" y="144">caret</text><text x="540" y="144">locked</text><text x="700" y="144">message</text>
+<text x="30" y="200">Action</text><text x="220" y="200">enabled</text><text x="380" y="200">ring</text><text x="540" y="200">progress</text><text x="700" y="200">retry</text>
+<text x="30" y="256">Content</text><text x="220" y="256">loaded</text><text x="380" y="256">selected</text><text x="540" y="256">placeholder</text><text x="700" y="256">recovery</text>
+<text x="30" y="312">Feedback</text><text x="220" y="312">hidden</text><text x="380" y="312">announced</text><text x="540" y="312">progressive</text><text x="700" y="312">persistent</text>
+</g><path d="M20 48H880M20 104H880M20 160H880M20 216H880M20 272H880M20 328H880M190 16V340M350 16V340M510 16V340M670 16V340" stroke="#d0d5dd"/>
+</svg>
+Coverage: default, focus, busy, error, empty, selected, recovery, and feedback states are defined for core surfaces. Acceptance requires visible state changes, keyboard access, non-color cues, status communication, and reversible recovery.
