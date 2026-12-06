@@ -1,38 +1,40 @@
-Shared anatomy:
-- Shell: header, navigation, main region, optional complementary region, footer.
-- Content block: eyebrow, heading, supporting text, controls, content, feedback.
-- Control: accessible name, value, affordance, state indicator, focus treatment.
-- Collection item: title, summary, metadata, status, primary action, optional overflow action.
-- Overlay: backdrop, panel, heading, content, action group, close control.
+# Shared Anatomy and Interaction Rules
 
-Variants:
-- Density: compact, comfortable.
-- Emphasis: primary, secondary, quiet.
-- Content: short, standard, extended.
-- Layout: stacked, inline, grid, split.
-- Status: neutral, informative, positive, caution, negative.
+## Shell
+- Anatomy: skip link, navigation, main region, status region, footer.
+- Variants: expanded, collapsed, compact.
+- States: default, loading, offline, restricted.
+- Usage: provide stable structure and predictable navigation.
+- Anti-patterns: changing navigation order, hidden current location, unnecessary nested scrolling.
+- Accessibility: landmarks, skip link, current-location state, logical tab order.
 
-States:
-- Every interactive element supports default, hover where applicable, pressed, focus-visible, disabled, loading, selected where applicable, invalid where applicable, and error recovery where applicable.
-- Containers support default, loading, empty, unavailable, and error where applicable.
+## Controls
+- Anatomy: label, input surface, affordance, helper or validation text.
+- Variants: filled, outlined, compact, full-width.
+- States: default, hover, focus-visible, active, disabled, invalid, loading.
+- Usage: expose clear choices and preserve context after updates.
+- Anti-patterns: low-contrast placeholders, unnamed icons, small targets, unexpected repositioning.
+- Accessibility: 44px minimum target, visible focus, programmatic labels, non-color state cues.
 
-Usage:
-- Use one visual hierarchy and one primary action per region.
-- Keep labels specific, predictable, and action-oriented.
-- Group related information with consistent spacing.
-- Place feedback adjacent to affected content.
-- Prefer progressive disclosure for dense content.
+## Feedback
+- Anatomy: status icon, message, detail, optional action, dismissal.
+- Variants: inline, banner, toast, dialog, progress.
+- States: informative, positive, caution, negative, loading, complete.
+- Usage: place feedback near its cause and provide recovery guidance.
+- Anti-patterns: generic failure text, disappearing critical errors, obscuring notification stacks, motion-only feedback.
+- Accessibility: suitable live-region priority, text equivalents, persistent critical feedback, reduced-motion support.
 
-Anti-patterns:
-- Do not use decorative elements as functional controls.
-- Do not hide essential information behind hover or color.
-- Do not combine unrelated actions in one control.
-- Do not rely on motion without a static alternative.
-- Do not truncate critical labels, errors, or statuses.
+## Content Collection
+- Anatomy: heading, controls, result count, collection, empty/error state, pagination.
+- Variants: list, grid, table, compact list.
+- States: populated, filtered, no-results, empty, loading, error, partial.
+- Usage: keep controls near results and retain active filter context.
+- Anti-patterns: silent filter clearing, unlabeled pagination, empty screens without a next action.
+- Accessibility: headings, result announcements, labelled controls, ordered reading flow, keyboard access.
 
-Accessibility:
-- Use semantic markup and a logical heading hierarchy.
-- Preserve keyboard order and visible focus.
-- Provide accessible names and state announcements.
-- Maintain AA contrast and 44px targets.
-- Support zoom, reflow, reduced motion, screen readers, and keyboard-only operation.
+## Global Rules
+- Prefer semantic HTML before ARIA.
+- Give every interactive element a visible or programmatic name.
+- Preserve context and provide recovery for every applicable state.
+- Do not rely on color, motion, sound, or position alone.
+- Keep visual hierarchy, keyboard order, and screen-reader order aligned.
