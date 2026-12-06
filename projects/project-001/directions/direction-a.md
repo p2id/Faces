@@ -1,6 +1,6 @@
-Positioning: Calm operational workspace for organizing priorities and progress with low cognitive overhead.
-Palette rationale: Warm-neutral canvas, light surfaces, charcoal text, and muted blue accent; semantic colors remain limited to status and validation.
-Type rationale: Neutral sans-serif with strong numerals, compact labels, and three size tiers for scanning.
-Layout rules: Persistent top context, central workspace, optional right detail panel, 8px grid, one primary action per region.
-Motion intent: Fast, quiet transitions for panel changes, filtering, and saved states; honor reduced-motion settings.
-Avoided traps: Dashboard clutter, decorative gradients, ambiguous icons, hidden status, and modal-first editing.
+Positioning: Structured command center for clear planning and rapid status scanning.
+Palette rationale: Warm off-white canvas, charcoal text, slate surfaces, and a single cobalt accent create high legibility with controlled emphasis; semantic green, amber, and red remain secondary and text-supported.
+Type rationale: Neutral sans-serif with tabular numerals; strong display-to-body scale contrast supports metrics, labels, and compact records.
+Layout rules: Persistent top bar; 12-column desktop grid; left context rail; metric strip above board; cards align to an 8-point rhythm; mobile uses ordered vertical sections.
+Motion intent: Fast, purposeful transitions for filtering, expansion, and state changes; respect reduced-motion settings; no continuous animation.
+Avoided traps: dashboard clutter, excessive badges, hidden filters, ambiguous color states, oversized decorative metrics, modal-first editing.
