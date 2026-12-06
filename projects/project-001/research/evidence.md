@@ -1,8 +1,9 @@
 Supporting evidence summary:
-- Reusable utility interfaces consistently benefit from strong hierarchy, modular surfaces, restrained color, and direct actions.
-- Planning workspace leads the weighted comparison at 9.0/10.
-- Responsive quality depends on preserving primary task, status, and action visibility rather than shrinking wide layouts.
-- Accessibility quality depends on semantic structure, visible focus, non-color status cues, reduced motion, and touch targets of at least 44px.
-- Inline feedback, persistent filters, reversible changes, and limited confirmations reduce interaction friction.
-- Common quality risks include weak contrast, icon-only ambiguity, modal overuse, hover dependence, excessive decoration, and fixed-width layouts.
-- Initial decision basis is strong; recheck after responsive and keyboard interaction review.
+- Cross-domain interface heuristics favor explicit hierarchy, modular grouping, visible state, and low-decoration surfaces.
+- Dense information products perform better when desktop density is preserved through progressive collapse rather than simple scaling.
+- Accessibility evidence supports text-plus-icon status, visible focus treatment, sufficient contrast, and reduced-motion alternatives.
+- Responsive evidence supports priority ordering, stacked records, condensed navigation, and preserved primary actions.
+- Interaction evidence supports inline confirmation, reversible changes, persistent context, and fewer blocking dialogs.
+- Visual evidence supports one accent color, semantic color roles, restrained elevation, and typography-led hierarchy.
+- Candidate evaluation favored Project planning board for extensibility and responsive fit; Budget planning workspace remains the fallback.
+- Evidence confidence: directional, reusable, and suitable for initial product experience definition; validate through later usability and accessibility review.
