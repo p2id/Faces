@@ -1,16 +1,16 @@
-Budgets:
-- Initial HTML: ≤100 KB compressed.
-- Critical CSS: ≤40 KB compressed.
-- Initial JavaScript: ≤170 KB compressed.
-- First-view transfer: ≤500 KB compressed, excluding selected media.
-- First Contentful Paint: ≤1.8 s.
-- Largest Contentful Paint: ≤2.5 s.
-- Interaction to Next Paint: ≤200 ms.
-- Cumulative Layout Shift: ≤0.1.
-- Interactive readiness: ≤3.5 s.
-- No blocking third-party resources during initial render.
-- Images are responsive, compressed, dimensioned, and lazy-loaded below the fold.
-- Virtualize collections exceeding 100 visible records.
-- Animate only transform and opacity.
-- Split non-critical code and cache immutable assets.
-- Show skeletons after 300 ms; show progress for waits beyond 1 s.
+# Performance Budgets
+- Initial HTML: 100 KB compressed maximum.
+- Critical CSS: 50 KB compressed maximum.
+- Initial-route JavaScript: 170 KB compressed maximum.
+- Initial transfer: 500 KB compressed maximum, excluding selected media.
+- First Contentful Paint: 1.8s maximum.
+- Largest Contentful Paint: 2.5s maximum.
+- Interaction to Next Paint: 200ms maximum.
+- Cumulative Layout Shift: 0.1 maximum.
+- Route transition: 500ms perceived maximum.
+- Initial main-thread blocking: 100ms maximum.
+- Use responsive image formats, reserved dimensions, and lazy loading below the fold.
+- Limit fonts to two families and four weights; provide fallback stacks.
+- Defer noncritical media and secondary panels.
+- Cache immutable assets with content-based versioning.
+- Keep enabled motion at 60fps and disable or reduce it when requested.
