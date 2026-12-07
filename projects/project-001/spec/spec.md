@@ -1,35 +1,37 @@
 # Product Experience Specification
-Date: 2026-12-06
-Project: project-001
+- Project: project-001
+- Date: 2026-12-07
+- Purpose: reusable product workspace for reviewing, filtering, creating, and inspecting structured items.
+- Tone: neutral, concise, predictable.
 
 ## Surfaces
-- Workspace: navigation, overview, controls, content collection, feedback.
-- Detail: title, metadata, status, content, related actions.
-- Collection: search, filters, sorting, list/grid/table, pagination.
-- System: loading, validation, confirmation, success, error, offline.
-- Responsive: compact mobile, tablet, desktop.
+1. Overview: summary, filters, results, notices.
+2. Create: labelled form, validation, cancel, save.
+3. Detail: title, metadata, status, description, edit, close.
+4. Feedback: loading, empty, error, success, confirmation.
 
 ## Sections
-1. Global shell
-2. Page header
-3. Search and filtering
-4. Content collection
-5. Detail panel
-6. Feedback and dialogs
-7. Footer
+- Global shell: product label, navigation, contextual actions.
+- Page header: title, supporting text, primary action.
+- Summary: labelled metrics and values.
+- Filters: search, selects, clear action, result count.
+- Results: table or cards, status, metadata, actions.
+- Side panel or dialog: detail and create content.
+- Feedback region: inline notices, toasts, validation, recovery actions.
 
 ## Real Content Examples
-- Title: “Overview”
-- Description: “Review current activity and recent changes.”
-- Search placeholder: “Search items”
-- Filter: “Status”
-- Values: “All”, “Active”, “Paused”, “Archived”
-- Primary action: “Create item”
-- Secondary action: “Export summary”
-- Empty state: “No items match these filters.”
-- Loading label: “Loading content”
-- Success: “Changes saved.”
-- Error: “Content could not be loaded. Try again.”
-- Confirmation: “Archive this item?”
-- Confirmation action: “Archive”
-- Metadata: “Updated 6 Dec 2026”
+- Title: "Workspace overview"
+- Supporting text: "Review current items and recent changes."
+- Primary action: "Create item"
+- Metrics: "Total items", "Open items", "Completed items"
+- Search label: "Search items"
+- Placeholder: "Search by title or category"
+- Table headings: "Title", "Category", "Status", "Updated", "Actions"
+- Form labels: "Title", "Description", "Category", "Status"
+- Placeholders: "Enter a title", "Add a short description"
+- Empty title: "No items found"
+- Empty text: "Adjust the filters or create a new item."
+- Validation: "Title is required."
+- Success: "Item created."
+- Error: "Unable to load items. Try again."
+- Confirmation: "Discard unsaved changes?"
