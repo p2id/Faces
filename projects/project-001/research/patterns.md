@@ -1,28 +1,78 @@
-Project: project-001 | Date: 2026-12-06
-Dominant: modular cards, compact navigation, clear primary action, neutral surfaces, semantic status, progressive disclosure, responsive table-to-card transformation.
-Emerging: command search, inline editing, persistent filters, density controls, lightweight charts, contrast preferences.
-Deprecated: decorative gradients, icon-only controls, hidden navigation, modal-heavy flows, low-contrast text, fixed-width layouts.
-Outlier: asymmetric editorial layouts, oversized metrics, monochrome systems with one accent, single-column dashboard compositions.
-Visual DNA: neutral canvas, one functional accent, 8-point spacing, 12px radius, thin borders, restrained elevation, strong type scale.
-Interaction DNA: visible status, direct manipulation, reversible actions, inline validation, predictable focus order, immediate feedback.
-Accessibility DNA: WCAG AA contrast target, visible focus, non-color status cues, semantic labels, 44px touch targets, reduced-motion support, logical reading order.
-Responsive DNA: 12-column desktop, 6-column tablet, single-column mobile, fluid type, priority-based collapse, stacked records, condensed navigation with preserved context.
+Project: project-001
+Date: 2026-12-07
+Scope: Generic, reusable product experience.
+
+Dominant patterns:
+- Clear hierarchy with one primary action per view.
+- Modular cards, lists, tables, tabs, filters, and progressive disclosure.
+- Neutral surfaces, restrained accent color, persistent status visibility.
+- Responsive layouts that preserve task priority.
+
+Emerging patterns:
+- Contextual command surfaces with visible scope.
+- Inline validation and reversible actions.
+- User-controlled density modes.
+- Content-aware empty states with next-step guidance.
+
+Deprecated patterns:
+- Decorative gradients without semantic purpose.
+- Unlabeled icon-only controls.
+- Modal-first routine flows.
+- Dense tables without sorting, filtering, or focus states.
+
+Outlier patterns:
+- Focused monochrome layouts.
+- Spatial canvases for relationship-heavy content.
+- Large status indicators for monitoring-oriented views.
+
+Visual DNA:
+- Warm- or cool-neutral surfaces; one high-contrast accent.
+- 8px spacing rhythm, moderate radius, low-elevation layering.
+- Thin borders, concise labels, restrained iconography.
+- Clear separation of primary content, metadata, and disabled states.
+
+Interactional DNA:
+- Direct manipulation with visible outcomes.
+- Consistent hover, focus, pressed, loading, success, and error states.
+- Keyboard-complete navigation and undo for consequential changes.
+- Visible, editable, resettable filters and preferences.
+- Explicit confirmation for destructive actions.
+
+Accessibility DNA:
+- WCAG-aligned contrast and non-color state cues.
+- Visible keyboard focus and logical tab order.
+- Semantic headings, labels, descriptions, and landmarks.
+- Minimum 44px touch targets where applicable.
+- Reduced-motion alternative and text equivalents for status.
+
+Responsive DNA:
+- Mobile-first content priority.
+- Single-column collapse at compact widths.
+- Tables become stacked records or scrollable views with preserved headers.
+- Navigation condenses without losing orientation.
+- Controls wrap or group before becoming icon-only.
 
 Candidate domains:
-1. Budget planning workspace — organizes categories, targets, actuals, and trends.
-2. Learning progress dashboard — presents modules, milestones, completion, and references.
-3. Inventory catalog — supports discovery, filtering, comparison, and detail inspection.
-4. Project planning board — organizes phases, tasks, dependencies, and progress.
-5. Media library — supports collection browsing, metadata, filtering, and saved views.
-6. Travel itinerary planner — structures dates, locations, reservations, and summaries.
+1. Content library — Searchable records with previews, metadata, filters, and collections.
+2. Analytics dashboard — Metrics, trends, comparisons, filters, and status summaries.
+3. Inventory catalog — Item grids, detail views, availability states, and comparisons.
+4. Planning workspace — Priorities, timelines, dependencies, and progress views.
+5. Settings console — Categorized options, validation, preferences, and system states.
 
-Weighted matrix: weights = clarity 25, extensibility 25, accessibility 20, responsive fit 15, distinction 15; scores are 1–5.
-Budget planning: 5,4,5,4,3 = 86
-Learning progress: 4,5,4,4,4 = 85
-Inventory catalog: 4,4,3,4,4 = 76
-Project planning: 4,5,4,5,4 = 88
-Media library: 3,4,4,3,5 = 75
-Travel itinerary: 4,3,4,4,4 = 75
-Selected domain: Project planning board; highest composite score with strong modularity, accessibility, responsive fit, and visual flexibility.
-Cycle lock: project-001 / 2026-12-06 / Project planning board.
-Fallback rule: use Budget planning workspace if selected-domain evidence becomes insufficient.
+Weighted scoring matrix:
+Weights: clarity 25%, reuse 20%, responsive fit 20%, accessibility fit 20%, visual flexibility 15%.
+Domain                 Clarity  Reuse  Responsive  Accessibility  Flexibility  Total
+Content library        5        5      5           5               5            5.00/5
+Analytics dashboard    5        5      5           5               4            4.80/5
+Inventory catalog      4        5      4           5               5            4.55/5
+Planning workspace     4        4      4           4               5            4.15/5
+Settings console       4        4      5           5               3            4.20/5
+
+Selected domain rationale:
+Content library ranks highest because it exercises search, filtering, metadata, empty states, responsive transformations, accessible status communication, and broad visual reuse without requiring specialized assumptions.
+
+Cycle lock:
+Lock the selected domain, scoring weights, neutral DNA, accessibility baseline, and responsive principles for 2026-12-07 under project-001.
+
+Fallback rule:
+If content-library assumptions reduce clarity during validation, use analytics dashboard while retaining the same DNA, scoring framework, accessibility requirements, and dated cycle lock.
