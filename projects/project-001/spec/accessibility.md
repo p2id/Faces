@@ -1,16 +1,14 @@
 # Accessibility Targets
-- Meet WCAG 2.2 AA across all surfaces.
-- Provide keyboard access for every interactive control.
-- Prevent unintended keyboard traps; contain focus only in active modal surfaces.
-- Maintain 4.5:1 normal-text contrast and 3:1 large-text contrast.
-- Maintain at least 3:1 focus-indicator contrast against adjacent colors.
-- Never communicate status through color alone.
-- Use semantic landmarks, headings, lists, tables, labels, and buttons.
-- Provide accessible names for icon-only controls.
-- Associate help and errors with their controls.
-- Announce loading, validation, errors, and completion through suitable live regions.
-- Support 200% zoom and reflow to 320 CSS px without loss of content or function.
-- Support keyboard, touch, switch, and screen-reader operation.
-- Respect reduced motion, increased contrast, forced colors, and text scaling.
-- Ensure dialogs have a title, purpose, initial focus, Escape handling, and focus restoration.
-- Provide captions or transcripts for required audio or video.
+- Target WCAG 2.2 AA.
+- Keyboard: all interactive elements reachable, ordered, and operable without pointer input.
+- Focus: visible, minimum 3:1 contrast, and not obscured.
+- Semantics: native controls, landmarks, headings, labels, table headers, and dialog semantics.
+- Status: announce loading, validation, success, and error changes with suitable live regions.
+- Forms: persistent labels; programmatically associated hints and errors.
+- Dialogs: labelled; focus moves in, is contained while modal, and returns on close.
+- Contrast: text and essential graphics meet 4.5:1; large text meets 3:1; never rely on color alone.
+- Motion: honor reduced-motion preferences; no essential information depends on animation.
+- Touch: minimum 44×44px targets with separation.
+- Reflow: usable at 200% zoom and 320px CSS width without loss of content or function.
+- Content: plain language, concise labels, clear errors, and recovery actions.
+- Testing: keyboard, screen reader, contrast, forced colors, zoom, reflow, reduced motion.
