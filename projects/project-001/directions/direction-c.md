@@ -1,6 +1,6 @@
-Positioning: Editorial planning workspace that emphasizes milestones and dependencies.
-Palette rationale: Pale sand base, ink text, terracotta accent, and restrained violet provide distinction while retaining neutral content surfaces.
-Type rationale: Display serif for section titles paired with compact sans-serif controls and data creates hierarchy.
-Layout rules: Asymmetric summary, horizontal milestone band, grouped phases, compact support panels; mobile restores a simple reading order.
-Motion intent: Subtle milestone emphasis and reveal; no parallax, loops, or motion required for comprehension.
-Avoided traps: style overpowering utility, small decorative type, weak data alignment, excessive asymmetry, inaccessible accent combinations.
+Positioning: High-density reference library for repeated lookup, comparison, and status review.
+Palette rationale: Cool neutral base, graphite text, and restrained green for confirmed states; every state also uses text or shape.
+Type rationale: Compact sans-serif with clear numerals, disciplined line height, and distinct heading-to-record scale steps.
+Layout rules: Wide-screen split view, compact-screen stacked records, sticky labels where useful, visible sort and filter controls, expandable secondary detail.
+Motion intent: Minimal feedback motion for loading and reversible expansion; no motion required to understand content.
+Avoided traps: Tiny targets, color-only status, clipped labels, unclear nested scrolling, dense ungrouped rows, and adjacent destructive actions.
