@@ -1,6 +1,6 @@
-Positioning: Structured command center for rapid planning and status scanning.
-Palette rationale: Warm off-white canvas, charcoal text, slate surfaces, and cobalt accent provide legibility and controlled emphasis; semantic colors remain labeled.
-Type rationale: Neutral sans-serif with tabular numerals supports metrics, labels, and compact records.
-Layout rules: Persistent top bar, context rail, metric strip, 12-column board, 8-point spacing, vertically ordered mobile sections.
-Motion intent: Fast transitions for filtering, expansion, and state changes; no looping motion; honor reduced-motion settings.
-Avoided traps: clutter, excessive badges, hidden filters, ambiguous states, decorative metrics, modal-first editing.
+Positioning: Calm, structured content library optimized for scanning and confident retrieval.
+Palette rationale: Soft neutral surfaces, deep charcoal text, and one muted blue accent for interaction and focus.
+Type rationale: Legible sans-serif with strong size contrast, compact metadata, and tabular numerals for comparison.
+Layout rules: Persistent context, optional secondary navigation, wide-screen filter rail, compact-screen filter sheet, responsive card-to-list transformation, 8px spacing rhythm.
+Motion intent: Short opacity and position transitions for filtering, selection, and panel changes; honor reduced-motion preferences.
+Avoided traps: Overloaded dashboards, decorative gradients, hidden filters, icon-only actions, excessive card variation, and modal-heavy navigation.
