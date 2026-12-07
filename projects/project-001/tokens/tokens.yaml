@@ -1,73 +1,59 @@
-meta:
-  date: "2026-12-06"
-  project: "project-001"
-  layer: "semantic"
+project: project-001
+date: 2026-12-07
 color:
+  palette:
+    neutral-0: "#FFFFFF"
+    neutral-50: "#F7F8FA"
+    neutral-100: "#EEF0F3"
+    neutral-500: "#697386"
+    neutral-700: "#344054"
+    neutral-900: "#101828"
+    brand-600: "#315EF5"
+    success-600: "#17803D"
+    warning-600: "#B54708"
+    danger-600: "#B42318"
   background:
-    canvas: "{color.neutral.0}"
-    surface: "{color.neutral.50}"
-    subtle: "{color.neutral.100}"
-    inverse: "{color.neutral.900}"
+    canvas: "{color.palette.neutral-0}"
+    subtle: "{color.palette.neutral-50}"
+    surface: "{color.palette.neutral-0}"
+    inverse: "{color.palette.neutral-900}"
   text:
-    primary: "{color.neutral.900}"
-    secondary: "{color.neutral.600}"
-    muted: "{color.neutral.500}"
-    inverse: "{color.neutral.0}"
-    link: "{color.blue.700}"
+    primary: "{color.palette.neutral-900}"
+    secondary: "{color.palette.neutral-700}"
+    muted: "{color.palette.neutral-500}"
+    inverse: "{color.palette.neutral-0}"
+    link: "{color.palette.brand-600}"
+    danger: "{color.palette.danger-600}"
   border:
-    default: "{color.neutral.300}"
-    strong: "{color.neutral.500}"
-    focus: "{color.blue.600}"
-  action:
-    primary: "{color.blue.700}"
-    primaryHover: "{color.blue.800}"
-    secondary: "{color.neutral.0}"
-    danger: "{color.red.700}"
+    default: "{color.palette.neutral-100}"
+    strong: "{color.palette.neutral-500}"
+    focus: "{color.palette.brand-600}"
+    danger: "{color.palette.danger-600}"
   state:
-    success: "{color.green.700}"
-    warning: "{color.amber.700}"
-    error: "{color.red.700}"
-    info: "{color.blue.700}"
-    selected: "{color.blue.100}"
-  neutral:
-    "0": "#FFFFFF"
-    "50": "#F8FAFC"
-    "100": "#F1F5F9"
-    "300": "#CBD5E1"
-    "500": "#64748B"
-    "600": "#475569"
-    "900": "#0F172A"
-  blue:
-    "100": "#DBEAFE"
-    "600": "#2563EB"
-    "700": "#1D4ED8"
-    "800": "#1E40AF"
-  green:
-    "700": "#15803D"
-  amber:
-    "700": "#B45309"
-  red:
-    "700": "#B91C1C"
+    hover: "{color.palette.neutral-50}"
+    selected: "#E8EDFF"
+    disabled: "{color.palette.neutral-100}"
+    success: "#E9F7EF"
+    warning: "#FFF4E5"
+    danger: "#FDECEC"
 typography:
-  fontFamily:
-    sans: "Inter, ui-sans-serif, system-ui, sans-serif"
-    mono: "ui-monospace, SFMono-Regular, monospace"
+  font-family: "system-ui, sans-serif"
   size:
     xs: "0.75rem"
     sm: "0.875rem"
     md: "1rem"
     lg: "1.125rem"
     xl: "1.5rem"
-    display: "2rem"
-  lineHeight:
+    2xl: "2rem"
+  line-height:
     tight: "1.2"
     normal: "1.5"
-    relaxed: "1.7"
+    loose: "1.7"
   weight:
-    regular: "400"
-    medium: "500"
-    semibold: "600"
-    bold: "700"
+    regular: 400
+    medium: 500
+    semibold: 600
+    bold: 700
 spacing:
   "0": "0"
   "1": "0.25rem"
@@ -85,46 +71,46 @@ radius:
 border:
   thin: "1px"
   thick: "2px"
-  style: "solid"
 shadow:
   none: "none"
-  sm: "0 1px 2px rgb(15 23 42 / 0.08)"
-  md: "0 4px 12px rgb(15 23 42 / 0.12)"
-  focus: "0 0 0 3px rgb(37 99 235 / 0.3)"
+  sm: "0 1px 2px rgb(16 24 40 / 0.08)"
+  md: "0 8px 24px rgb(16 24 40 / 0.12)"
 opacity:
   disabled: "0.5"
   muted: "0.7"
   overlay: "0.6"
 motion:
   duration:
-    fast: "100ms"
+    instant: "0ms"
+    fast: "120ms"
     normal: "200ms"
-    slow: "300ms"
+    slow: "320ms"
   easing:
     standard: "cubic-bezier(0.2, 0, 0, 1)"
-    emphasized: "cubic-bezier(0.2, 0, 0, 1)"
-  reduced: "0ms"
+    emphasized: "cubic-bezier(0.2, 0, 0, 0.2)"
+  reduced:
+    duration: "0ms"
 layout:
-  contentMax: "75rem"
-  readingMax: "45rem"
-  gutter: "{spacing.4}"
-  gridGap: "{spacing.6}"
+  content-max: "75rem"
+  page-gutter: "{spacing.4}"
+  wide-gutter: "{spacing.8}"
+  panel-width: "28rem"
+  grid-gap: "{spacing.4}"
 size:
-  controlHeight: "2.75rem"
+  control-height: "2.75rem"
   icon: "1.25rem"
-  touchTarget: "2.75rem"
+  touch-target: "2.75rem"
   avatar: "2rem"
-zIndex:
-  base: "0"
-  sticky: "10"
-  dropdown: "20"
-  overlay: "30"
-  dialog: "40"
-  toast: "50"
+z-index:
+  base: 0
+  sticky: 10
+  dropdown: 20
+  overlay: 30
+  dialog: 40
+  toast: 50
 state:
-  focusRing: "{shadow.focus}"
-  disabledOpacity: "{opacity.disabled}"
-  loadingOpacity: "{opacity.muted}"
-  selectedSurface: "{color.blue.100}"
-  errorBorder: "{color.red.700}"
-  successText: "{color.green.700}"
+  focus-ring: "0 0 0 3px rgb(49 94 245 / 0.32)"
+  disabled-opacity: "{opacity.disabled}"
+  loading-opacity: "0.65"
+  selected-border: "{color.border.focus}"
+  error-border: "{color.border.danger}"
