@@ -1,18 +1,12 @@
-# Breakpoints
-- xs: 0–479px, compact mobile.
-- sm: 480–767px, large mobile.
-- md: 768–1023px, tablet.
-- lg: 1024–1279px, small desktop.
-- xl: 1280px+, expanded desktop.
-
-## Rules
-- Use 16px minimum side padding and a 1200px maximum content width.
-- xs–sm: single column, collapsed navigation, full-width primary actions, stacked dialog actions.
-- xs–sm: use labeled cards or horizontal table scrolling for dense data.
-- md: optional navigation rail and two-column content where space permits.
-- lg–xl: persistent navigation, multi-column grids, inline actions.
-- Reduce spacing one step below md; retain 44px minimum touch targets.
-- Collapse secondary metadata before primary content.
-- Preserve reading order, focus order, and context at every breakpoint.
-- Keep headings fluid and limit reading lines to 60–75 characters.
-- Respect reduced-motion preferences at every breakpoint.
+# Responsive Rules
+- Breakpoints:
+  - xs: 0–479px
+  - sm: 480–767px
+  - md: 768–1023px
+  - lg: 1024–1279px
+  - xl: 1280px+
+- Mobile-first; usable at 320px width.
+- xs/sm: collapse navigation; stack header actions and filters; use cards or intentional horizontal table scrolling; make panels full-screen; use one-column forms and full-width primary actions.
+- md: retain compact navigation; use two-column forms when space permits; use side panel at minimum 360px width; use two-column metrics.
+- lg/xl: allow persistent navigation; constrain content to 1200px; place filters inline; use four-column metrics; use 400–520px side panels.
+- General: preserve 44px interactive targets; wrap or accessible-truncate text; use 16px narrow gutters and 24–32px wide gutters; support safe areas and 200% zoom.
