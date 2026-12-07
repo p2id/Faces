@@ -1,40 +1,46 @@
-# Shared Anatomy and Interaction Rules
+# Surface Anatomy
+- Shell: navigation region, content region, optional utility region.
+- Header: context, page title, supporting text, primary action.
+- Summary: metric cards arranged by available width.
+- Filters: search, selects, clear action, result count.
+- Results: table or cards, title, status, metadata, item action.
+- Detail: title, status, metadata, description, edit, close.
+- Form: title, labelled fields, hints, errors, validation summary, cancel, submit.
+- Feedback: skeleton, empty, error, inline notice, toast.
 
-## Shell
-- Anatomy: skip link, navigation, main region, status region, footer.
-- Variants: expanded, collapsed, compact.
-- States: default, loading, offline, restricted.
-- Usage: provide stable structure and predictable navigation.
-- Anti-patterns: changing navigation order, hidden current location, unnecessary nested scrolling.
-- Accessibility: landmarks, skip link, current-location state, logical tab order.
+## Composition Rules
+- One dominant heading per surface.
+- Group related controls in labelled regions.
+- Keep primary action placement stable across states.
+- Preserve narrow-screen content order on wide screens.
+- Use badges as supplemental status, never the sole status signal.
+- Keep destructive actions distinct and require clear confirmation.
 
-## Controls
-- Anatomy: label, input surface, affordance, helper or validation text.
-- Variants: filled, outlined, compact, full-width.
-- States: default, hover, focus-visible, active, disabled, invalid, loading.
-- Usage: expose clear choices and preserve context after updates.
-- Anti-patterns: low-contrast placeholders, unnamed icons, small targets, unexpected repositioning.
-- Accessibility: 44px minimum target, visible focus, programmatic labels, non-color state cues.
+## Shared Variants
+- Density: comfortable, compact.
+- Surface: canvas, raised, bordered.
+- Content: populated, empty, loading, error.
+- Emphasis: primary, secondary, muted, negative.
 
-## Feedback
-- Anatomy: status icon, message, detail, optional action, dismissal.
-- Variants: inline, banner, toast, dialog, progress.
-- States: informative, positive, caution, negative, loading, complete.
-- Usage: place feedback near its cause and provide recovery guidance.
-- Anti-patterns: generic failure text, disappearing critical errors, obscuring notification stacks, motion-only feedback.
-- Accessibility: suitable live-region priority, text equivalents, persistent critical feedback, reduced-motion support.
+## Shared States
+- Loading, populated, empty, filtered-empty, invalid, disabled, selected, error, success.
 
-## Content Collection
-- Anatomy: heading, controls, result count, collection, empty/error state, pagination.
-- Variants: list, grid, table, compact list.
-- States: populated, filtered, no-results, empty, loading, error, partial.
-- Usage: keep controls near results and retain active filter context.
-- Anti-patterns: silent filter clearing, unlabeled pagination, empty screens without a next action.
-- Accessibility: headings, result announcements, labelled controls, ordered reading flow, keyboard access.
+## Usage
+- Compose surfaces from labelled regions and reusable components.
+- Prefer native controls and progressive disclosure.
+- Provide a visible recovery path for non-success states.
 
-## Global Rules
-- Prefer semantic HTML before ARIA.
-- Give every interactive element a visible or programmatic name.
-- Preserve context and provide recovery for every applicable state.
-- Do not rely on color, motion, sound, or position alone.
-- Keep visual hierarchy, keyboard order, and screen-reader order aligned.
+## Anti-Patterns
+- Unlabelled controls.
+- Hover-only information.
+- Color-only meaning.
+- Unbounded dense layouts.
+- Hidden errors or silent state changes.
+- Motion that prevents completion.
+
+## Accessibility
+- Every surface has a landmark or labelled region.
+- Every control has an accessible name and exposed state.
+- Status changes are announced without stealing focus.
+- Focus remains visible and predictable.
+- Essential information works without color, motion, hover, or pointer input.
