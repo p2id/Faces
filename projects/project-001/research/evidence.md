@@ -1,8 +1,8 @@
 Supporting evidence summary:
-- Modular grouping and explicit hierarchy improve scanning in information-dense products.
-- Progressive collapse preserves desktop capability while reducing mobile overload.
-- Text-plus-icon status, visible focus, contrast compliance, and reduced-motion alternatives improve access.
-- Inline confirmation, reversible actions, persistent context, and fewer blocking dialogs reduce interaction friction.
-- Neutral surfaces, one accent, semantic color roles, and restrained elevation support reusable visual systems.
-- Project planning board scored highest for extensibility and responsive fit; Budget planning workspace is the fallback.
-- Evidence confidence: directional and suitable for initial experience definition; validate with later usability and accessibility review.
+- Explicit hierarchy, predictable navigation, visible state, and progressive disclosure support reusable product interfaces.
+- Content-heavy experiences cover search, filtering, sorting, metadata, empty states, responsive transformations, and accessibility states.
+- Neutral palettes and restrained elevation improve cross-domain adaptation and reduce semantic bias.
+- Consistent spacing, typography, focus treatment, and state language improve scanability and predictability.
+- Responsive quality is preserved by prioritizing content and controls rather than shrinking desktop layouts.
+- Reduced motion, non-color cues, semantic structure, and keyboard access are foundational requirements.
+- Evidence is a generic design synthesis for this cycle with no external dependencies.
