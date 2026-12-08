@@ -1,12 +1,19 @@
-# Responsive Rules
-- Breakpoints:
-  - xs: 0–479px
-  - sm: 480–767px
-  - md: 768–1023px
-  - lg: 1024–1279px
-  - xl: 1280px+
-- Mobile-first; usable at 320px width.
-- xs/sm: collapse navigation; stack header actions and filters; use cards or intentional horizontal table scrolling; make panels full-screen; use one-column forms and full-width primary actions.
-- md: retain compact navigation; use two-column forms when space permits; use side panel at minimum 360px width; use two-column metrics.
-- lg/xl: allow persistent navigation; constrain content to 1200px; place filters inline; use four-column metrics; use 400–520px side panels.
-- General: preserve 44px interactive targets; wrap or accessible-truncate text; use 16px narrow gutters and 24–32px wide gutters; support safe areas and 200% zoom.
+# Breakpoints
+- Compact: 0–479px.
+- Narrow: 480–767px.
+- Medium: 768–1023px.
+- Wide: 1024–1439px.
+- Expansive: 1440px and above.
+
+# Rules
+- Horizontal padding: 16px compact, 24px narrow/medium, 32px wide/expansive.
+- Content max width: 1200px; text measure: approximately 65–75 characters.
+- Collapse navigation below 768px behind an accessible menu control.
+- Stack header actions below 480px; keep the primary action first.
+- Metric grid: one column compact, two columns narrow, four columns at 768px and above.
+- Move secondary row metadata below primary text below 768px.
+- Permit horizontal scrolling for dense tabular content; do not compress below readability.
+- Dialog width: viewport minus 32px on small screens; maximum 560px.
+- Interactive targets remain at least 44px in every layout.
+- Do not require hover on touch layouts; prevent horizontal page overflow.
+- Preserve content order, focus order, and function through reflow and orientation changes.
