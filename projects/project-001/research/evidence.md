@@ -1,8 +1,8 @@
-Supporting evidence summary:
-- Explicit hierarchy, predictable navigation, visible state, and progressive disclosure support reusable product interfaces.
-- Content-heavy experiences cover search, filtering, sorting, metadata, empty states, responsive transformations, and accessibility states.
-- Neutral palettes and restrained elevation improve cross-domain adaptation and reduce semantic bias.
-- Consistent spacing, typography, focus treatment, and state language improve scanability and predictability.
-- Responsive quality is preserved by prioritizing content and controls rather than shrinking desktop layouts.
-- Reduced motion, non-color cues, semantic structure, and keyboard access are foundational requirements.
-- Evidence is a generic design synthesis for this cycle with no external dependencies.
+Evidence summary:
+• Clear hierarchy, restrained decoration, modular composition, and explicit status are the strongest recurring signals.
+• Cards and structured lists support scanning across wide and narrow viewports.
+• Search, filtering, progressive disclosure, and selected states are reusable interaction primitives.
+• Neutral contrast with one accent improves prioritization without decorative saturation.
+• Focus visibility, semantic labels, reduced motion, and non-color status indicators are baseline requirements.
+• Operations workspace leads the weighted comparison across reuse, clarity, accessibility, responsiveness, visual range, and interaction depth.
+• No supporting signal favors ornamental complexity, hidden navigation, carousel dependence, or color-only communication.
