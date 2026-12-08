@@ -1,78 +1,29 @@
 Project: project-001
-Date: 2026-12-07
-Scope: Generic, reusable product experience.
-
-Dominant patterns:
-- Clear hierarchy with one primary action per view.
-- Modular cards, lists, tables, tabs, filters, and progressive disclosure.
-- Neutral surfaces, restrained accent color, persistent status visibility.
-- Responsive layouts that preserve task priority.
-
-Emerging patterns:
-- Contextual command surfaces with visible scope.
-- Inline validation and reversible actions.
-- User-controlled density modes.
-- Content-aware empty states with next-step guidance.
-
-Deprecated patterns:
-- Decorative gradients without semantic purpose.
-- Unlabeled icon-only controls.
-- Modal-first routine flows.
-- Dense tables without sorting, filtering, or focus states.
-
-Outlier patterns:
-- Focused monochrome layouts.
-- Spatial canvases for relationship-heavy content.
-- Large status indicators for monitoring-oriented views.
-
-Visual DNA:
-- Warm- or cool-neutral surfaces; one high-contrast accent.
-- 8px spacing rhythm, moderate radius, low-elevation layering.
-- Thin borders, concise labels, restrained iconography.
-- Clear separation of primary content, metadata, and disabled states.
-
-Interactional DNA:
-- Direct manipulation with visible outcomes.
-- Consistent hover, focus, pressed, loading, success, and error states.
-- Keyboard-complete navigation and undo for consequential changes.
-- Visible, editable, resettable filters and preferences.
-- Explicit confirmation for destructive actions.
-
-Accessibility DNA:
-- WCAG-aligned contrast and non-color state cues.
-- Visible keyboard focus and logical tab order.
-- Semantic headings, labels, descriptions, and landmarks.
-- Minimum 44px touch targets where applicable.
-- Reduced-motion alternative and text equivalents for status.
-
-Responsive DNA:
-- Mobile-first content priority.
-- Single-column collapse at compact widths.
-- Tables become stacked records or scrollable views with preserved headers.
-- Navigation condenses without losing orientation.
-- Controls wrap or group before becoming icon-only.
-
+Date: 2026-12-08
+Cycle lock: 2026-12-08; retain selected domain, tokens, accessibility baseline, and responsive rules until review.
+Dominant patterns: calm utility surfaces; modular cards; clear hierarchy; persistent search or primary action; restrained color; progressive disclosure.
+Emerging patterns: command-style navigation; contextual filters; adaptive density; semantic color tokens; motion as state confirmation.
+Deprecated patterns: ornamental gradients; excessive glass effects; hidden primary actions; carousel-dependent discovery; low-contrast text.
+Outlier patterns: asymmetrical editorial grids; edge-to-edge data views; icon-first navigation; monochrome layouts with one signal color.
+Visual DNA: neutral foundation; one restrained accent; strong contrast; 8-point spacing; 12–16px radius; thin dividers; compact icons; low noise.
+Interactional DNA: predictable focus order; direct manipulation; reversible actions; visible selected states; inline validation; progressive disclosure; keyboard-complete controls.
+Accessibility DNA: WCAG 2.2 AA target; visible focus; semantic labels; 44px minimum touch targets; reduced-motion mode; non-color status cues; logical headings.
+Responsive DNA: mobile-first stacking; bounded fluid type; priority-based reordering; readable measure; adaptive density; no primary-task horizontal scrolling.
 Candidate domains:
-1. Content library — Searchable records with previews, metadata, filters, and collections.
-2. Analytics dashboard — Metrics, trends, comparisons, filters, and status summaries.
-3. Inventory catalog — Item grids, detail views, availability states, and comparisons.
-4. Planning workspace — Priorities, timelines, dependencies, and progress views.
-5. Settings console — Categorized options, validation, preferences, and system states.
-
-Weighted scoring matrix:
-Weights: clarity 25%, reuse 20%, responsive fit 20%, accessibility fit 20%, visual flexibility 15%.
-Domain                 Clarity  Reuse  Responsive  Accessibility  Flexibility  Total
-Content library        5        5      5           5               5            5.00/5
-Analytics dashboard    5        5      5           5               4            4.80/5
-Inventory catalog      4        5      4           5               5            4.55/5
-Planning workspace     4        4      4           4               5            4.15/5
-Settings console       4        4      5           5               3            4.20/5
-
-Selected domain rationale:
-Content library ranks highest because it exercises search, filtering, metadata, empty states, responsive transformations, accessible status communication, and broad visual reuse without requiring specialized assumptions.
-
-Cycle lock:
-Lock the selected domain, scoring weights, neutral DNA, accessibility baseline, and responsive principles for 2026-12-07 under project-001.
-
-Fallback rule:
-If content-library assumptions reduce clarity during validation, use analytics dashboard while retaining the same DNA, scoring framework, accessibility requirements, and dated cycle lock.
+1. Operations workspace — structured overview and action surfaces for recurring tasks.
+2. Catalog discovery — searchable collections with filters, comparison, and detail views.
+3. Learning library — organized resources with progress and reference pathways.
+4. Device control center — status, controls, alerts, and configuration surfaces.
+5. Media archive — browse, filter, search, and inspect categorized content.
+6. Planning board — summaries, scenarios, and structured decision views.
+Weighted criteria: reuse 25; clarity 20; accessibility fit 20; responsive fit 15; visual range 10; interaction depth 10.
+Matrix scores, in criterion order, with weighted total:
+Operations workspace: 5,5,5,5,4,5 = 4.85/5.
+Catalog discovery: 5,4,5,5,5,4 = 4.65/5.
+Learning library: 4,5,5,4,4,4 = 4.40/5.
+Device control center: 4,4,4,5,3,5 = 4.10/5.
+Media archive: 4,4,4,4,5,4 = 4.10/5.
+Planning board: 3,3,4,4,4,5 = 3.65/5.
+Selected domain: Operations workspace.
+Rationale: highest combined score with broad reusable patterns, clear hierarchy, meaningful states, and strong responsive and accessibility fit.
+Fallback rule: if domain validity or accessibility/responsive fit falls below 4/5, switch to Catalog discovery while retaining the core token system.
