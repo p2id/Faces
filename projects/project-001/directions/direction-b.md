@@ -1,6 +1,6 @@
-Positioning: Focused catalog experience emphasizing visual grouping, hierarchy, and low-friction browsing.
-Palette rationale: Light neutral canvas, subtly tinted groups, and restrained violet accent for collection and selection states.
-Type rationale: Neutral sans-serif with generous line height, medium-weight headings, and compact secondary labels.
-Layout rules: Flexible grid with stable card proportions, clear grouping labels, progressive detail disclosure, limited comparison overflow, single-column compact fallback.
-Motion intent: Subtle selection scale or elevation change, gentle panel expansion, no continuous animation, complete reduced-motion fallback.
-Avoided traps: Image-dependent meaning, unstable masonry, ambiguous selection, low-contrast metadata, auto-advancing content, and excessive ornament.
+Positioning: Focused workbench for deliberate review and completion.
+Palette rationale: Cool gray, deep ink, muted teal status, and amber attention color separate structure from urgency.
+Type rationale: Neutral sans-serif with open counters, clear weights, and generous line height for sustained reading.
+Layout rules: Persistent context rail on wide screens; single-column flow on narrow screens; grouped controls; explicit start and end states.
+Motion intent: Subtle sequencing between review stages; no essential information depends on motion; preserve spatial continuity.
+Avoided traps: Overlong forms, stacked dialogs, premature validation, dense control clusters, and ambiguous completion states.
