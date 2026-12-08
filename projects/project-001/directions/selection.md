@@ -1,7 +1,5 @@
 Selected direction: Direction A.
-Reason: Best balance of clarity, neutrality, responsive adaptability, accessibility, and reuse for the locked content-library domain.
-Confidence: High.
-Guardrails: Preserve neutral surfaces, one primary accent, visible filters, semantic hierarchy, visible focus, card-to-list responsiveness, and reduced-motion support.
-Reconsider only if validation materially weakens scanning, retrieval, or state comprehension relative to Direction B or C.
-Date lock: 2026-12-07.
-Project lock: project-001.
+Selection rationale: Best balance of neutral reuse, rapid comprehension, responsive resilience, accessibility clarity, and operational depth.
+Adoption rules: Use Direction A as the baseline; borrow Direction B staged completion for sequential review; borrow Direction C adaptive comparison where filtering is central.
+Non-negotiables: semantic hierarchy; visible focus; non-color status; one primary action per view; responsive priority order; reduced-motion support.
+Review trigger: Reassess on the next evidence review or when clarity, accessibility, or responsive fit materially declines.
