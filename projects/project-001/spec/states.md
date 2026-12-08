@@ -1,29 +1,28 @@
 # Component Inventory and States
-- App shell: default, navigation-expanded, navigation-collapsed, compact, overflow.
-- Page header: default, action-disabled, action-loading.
-- Metric card: default, loading, unavailable, hover, focus-visible, pressed.
-- Search field: empty, filled, focused, invalid, disabled, read-only.
-- Select field: closed, open, empty, selected, invalid, disabled, loading.
-- Filter group: default, active, clearing, disabled.
-- Button: default, hover, focus-visible, pressed, loading, disabled, destructive-confirm.
+- App shell: default, compact, navigation-collapsed, mobile.
+- Header: default, scrolled, action-focused.
+- Navigation: expanded, collapsed, selected, hover, focus-visible, disabled.
+- Button: default, hover, focus-visible, pressed, loading, disabled.
+- Icon button: default, hover, focus-visible, pressed, loading, disabled.
 - Link: default, hover, focus-visible, visited, disabled.
-- Tabs: default, active, hover, focus-visible, disabled.
-- Table: loading, populated, empty, filtered-empty, error, overflow.
-- Table row: default, hover, focus-visible, selected, disabled.
-- Card list: loading, populated, empty, error.
-- Item card: default, hover, focus-visible, selected, disabled.
-- Badge: neutral, informative, positive, warning, negative, disabled.
-- Pagination: default, previous-disabled, next-disabled, loading.
-- Form: pristine, dirty, submitting, submitted, invalid, error, disabled.
-- Text field: empty, filled, focused, invalid, disabled, read-only.
-- Text area: empty, filled, focused, invalid, disabled, read-only.
-- Checkbox: unchecked, checked, indeterminate, focused, disabled, invalid.
-- Radio group: unselected, selected, focused, disabled, invalid.
+- Input: empty, filled, hover, focus, invalid, valid, disabled, readonly.
+- Search: empty, filled, focused, filtering, no-results, disabled.
+- Select: closed, open, selected, invalid, disabled.
+- Checkbox: unchecked, checked, indeterminate, focused, disabled.
+- Radio group: unselected, selected, focused, invalid, disabled.
+- Switch: off, on, focused, disabled.
+- Textarea: empty, filled, focused, invalid, disabled, readonly.
+- Form: pristine, editing, submitting, success, error, disabled.
+- Card: default, hover, focused, selected, disabled, loading, error.
+- Metric card: loading, populated, unavailable, error.
+- List: loading, populated, empty, filtered-empty, error, disabled.
+- List row: default, hover, focused, selected, disabled.
+- Pagination: available, current, unavailable, disabled.
+- Tabs: default, selected, hover, focus-visible, disabled.
+- Badge: neutral, informative, positive, caution, negative.
+- Alert: info, success, warning, error, dismissible.
+- Toast: entering, visible, dismissing, expired.
 - Dialog: closed, opening, open, submitting, error, closing.
-- Side panel: closed, opening, open, resized, submitting, error, closing.
-- Toast: entering, visible, action-focused, exiting, dismissed.
-- Inline notice: informative, positive, warning, negative, dismissible.
-- Tooltip: hidden, visible, focus-visible.
-- Skeleton: visible, resolved, error.
-- Spinner: visible, hidden.
-- Divider: default, inset, full-width.
+- Tooltip: hidden, delayed, visible, dismissed.
+- Skeleton: loading, resolved, error.
+- State rules: preserve layout during loading; explain empty and error conditions; show focus visibly; pair status color with text, icon, or structure; keep disabled content readable.
