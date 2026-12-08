@@ -1,15 +1,14 @@
-# Performance Budgets
-- Initial HTML: 40KB compressed maximum.
-- Critical CSS: 30KB compressed maximum.
-- Initial JavaScript: 150KB compressed maximum.
-- Initial transfer: 400KB compressed maximum, excluding selected media.
+# Budgets
+- Initial HTML: ≤50 KB compressed.
+- Critical CSS: ≤30 KB compressed.
+- Initial route JavaScript: ≤170 KB compressed.
+- Initial transfer: ≤500 KB compressed, excluding requested media.
 - First Contentful Paint: ≤1.8s.
 - Largest Contentful Paint: ≤2.5s.
 - Interaction to Next Paint: ≤200ms.
 - Cumulative Layout Shift: ≤0.1.
-- Ready interaction: ≤3.5s.
-- Route transition: visible response ≤200ms; completion target ≤1s.
-- Media: responsive formats, lazy-load below fold, explicit dimensions.
-- Lists: virtualize more than 100 visible records; debounce search by 200ms.
-- Loading: show skeleton or progress after 150ms; preserve completed content during refresh.
-- Measure Core Web Vitals by surface and breakpoint.
+- Usable primary content: ≤3.0s.
+- No initial main-thread task over 200ms.
+- Reserve dimensions for media, fonts, icons, alerts, dialogs, and dynamic lists.
+- Defer non-critical scripts; lazy-load non-critical media; preserve functional loading, empty, and error states.
+- Test compact and wide layouts using production-like builds.
