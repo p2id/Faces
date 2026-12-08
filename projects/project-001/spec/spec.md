@@ -1,37 +1,33 @@
-# Product Experience Specification
-- Project: project-001
-- Date: 2026-12-07
-- Purpose: reusable product workspace for reviewing, filtering, creating, and inspecting structured items.
-- Tone: neutral, concise, predictable.
+# Product Experience
+- Date: 2026-12-08
+- Project ID: project-001
+- Scope: Generic, neutral, reusable interface.
 
 ## Surfaces
-1. Overview: summary, filters, results, notices.
-2. Create: labelled form, validation, cancel, save.
-3. Detail: title, metadata, status, description, edit, close.
-4. Feedback: loading, empty, error, success, confirmation.
+- Overview: summary metrics, activity list, primary actions.
+- Collection: search, filters, sorting, item results.
+- Detail: title, metadata, content, related actions.
+- Settings: appearance, notifications, preferences.
+- Feedback: loading, empty, validation, confirmation, and error messages.
 
 ## Sections
-- Global shell: product label, navigation, contextual actions.
-- Page header: title, supporting text, primary action.
-- Summary: labelled metrics and values.
-- Filters: search, selects, clear action, result count.
-- Results: table or cards, status, metadata, actions.
-- Side panel or dialog: detail and create content.
-- Feedback region: inline notices, toasts, validation, recovery actions.
+- Global shell: skip link, header, navigation, main region, footer.
+- Page header: title, supporting text, action group.
+- Summary: metric cards with labels, values, details, and status.
+- Content: toolbar, filters, list or grid, pagination.
+- Detail panel: metadata, content blocks, action group.
+- Forms: labels, descriptions, controls, validation, submit, cancel.
+- Notifications: inline alert, toast, confirmation dialog.
 
 ## Real Content Examples
-- Title: "Workspace overview"
-- Supporting text: "Review current items and recent changes."
-- Primary action: "Create item"
-- Metrics: "Total items", "Open items", "Completed items"
-- Search label: "Search items"
-- Placeholder: "Search by title or category"
-- Table headings: "Title", "Category", "Status", "Updated", "Actions"
-- Form labels: "Title", "Description", "Category", "Status"
-- Placeholders: "Enter a title", "Add a short description"
-- Empty title: "No items found"
-- Empty text: "Adjust the filters or create a new item."
-- Validation: "Title is required."
-- Success: "Item created."
-- Error: "Unable to load items. Try again."
-- Confirmation: "Discard unsaved changes?"
+- Title: “Overview”
+- Supporting text: “Review current activity and available actions.”
+- Metrics: “Open items — 24”; “Completed items — 18”; “Recent changes — 7”
+- Search placeholder: “Search items”
+- Filters: “Status”, “Category”, “Updated”
+- Item: “Quarterly planning notes”
+- Metadata: “Updated 08 Dec 2026 · Status: In progress”
+- Empty: “No items match these filters.”
+- Success: “Changes saved.”
+- Error: “Something went wrong. Try again.”
+- Actions: “Create item”, “View details”, “Cancel”
