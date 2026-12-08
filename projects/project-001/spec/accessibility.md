@@ -1,14 +1,15 @@
-# Accessibility Targets
-- Target WCAG 2.2 AA.
-- Keyboard: all interactive elements reachable, ordered, and operable without pointer input.
-- Focus: visible, minimum 3:1 contrast, and not obscured.
-- Semantics: native controls, landmarks, headings, labels, table headers, and dialog semantics.
-- Status: announce loading, validation, success, and error changes with suitable live regions.
-- Forms: persistent labels; programmatically associated hints and errors.
-- Dialogs: labelled; focus moves in, is contained while modal, and returns on close.
-- Contrast: text and essential graphics meet 4.5:1; large text meets 3:1; never rely on color alone.
-- Motion: honor reduced-motion preferences; no essential information depends on animation.
-- Touch: minimum 44×44px targets with separation.
-- Reflow: usable at 200% zoom and 320px CSS width without loss of content or function.
-- Content: plain language, concise labels, clear errors, and recovery actions.
-- Testing: keyboard, screen reader, contrast, forced colors, zoom, reflow, reduced motion.
+# Targets
+- Meet WCAG 2.2 AA.
+- Provide skip link and semantic header, navigation, main, complementary, and footer landmarks as applicable.
+- Provide 4.5:1 contrast for normal text, 3:1 for large text and meaningful boundaries, and 3:1 focus contrast.
+- Never use color as the only status or instruction signal.
+- Use one logical page heading and ordered subheadings.
+- Associate every control with a visible label, description, and programmatic error where applicable.
+- Expose names, roles, values, relationships, expanded state, selection, and position to assistive technology.
+- Support complete keyboard operation without pointer precision or hover dependence.
+- Manage dialog focus on open, within the dialog, and on close; support Escape.
+- Announce relevant asynchronous changes through suitable live regions.
+- Reflow at 320 CSS px and 200% text zoom without loss of content or function.
+- Respect prefers-reduced-motion; avoid flashing and automatic content advancement.
+- Provide accessible names for icon-only controls and appropriate alternatives for meaningful imagery.
+- Maintain minimum 44px targets and visible focus indicators.
