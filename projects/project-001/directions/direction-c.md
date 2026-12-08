@@ -1,6 +1,6 @@
-Positioning: High-density reference library for repeated lookup, comparison, and status review.
-Palette rationale: Cool neutral base, graphite text, and restrained green for confirmed states; every state also uses text or shape.
-Type rationale: Compact sans-serif with clear numerals, disciplined line height, and distinct heading-to-record scale steps.
-Layout rules: Wide-screen split view, compact-screen stacked records, sticky labels where useful, visible sort and filter controls, expandable secondary detail.
-Motion intent: Minimal feedback motion for loading and reversible expansion; no motion required to understand content.
-Avoided traps: Tiny targets, color-only status, clipped labels, unclear nested scrolling, dense ungrouped rows, and adjacent destructive actions.
+Positioning: Flexible information canvas for exploration and comparison.
+Palette rationale: White, graphite, and restrained violet support categorization while keeping content dominant.
+Type rationale: Geometric-neutral sans-serif with distinct weights and tabular numerals for comparison-heavy views.
+Layout rules: Search and filters remain discoverable; adaptive columns; aligned comparison surfaces; mobile prioritizes one item at a time.
+Motion intent: Gentle layout interpolation for filtering and sorting; preserve item continuity; respect reduced-motion preferences.
+Avoided traps: Unstable masonry, filter overload, infinite-scroll dependence, ornamental gradients, and unexplained icon-only controls.
