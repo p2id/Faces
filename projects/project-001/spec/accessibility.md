@@ -1,15 +1,18 @@
-# Targets
-- Meet WCAG 2.2 AA.
-- Provide skip link and semantic header, navigation, main, complementary, and footer landmarks as applicable.
-- Provide 4.5:1 contrast for normal text, 3:1 for large text and meaningful boundaries, and 3:1 focus contrast.
-- Never use color as the only status or instruction signal.
-- Use one logical page heading and ordered subheadings.
-- Associate every control with a visible label, description, and programmatic error where applicable.
-- Expose names, roles, values, relationships, expanded state, selection, and position to assistive technology.
-- Support complete keyboard operation without pointer precision or hover dependence.
-- Manage dialog focus on open, within the dialog, and on close; support Escape.
-- Announce relevant asynchronous changes through suitable live regions.
-- Reflow at 320 CSS px and 200% text zoom without loss of content or function.
-- Respect prefers-reduced-motion; avoid flashing and automatic content advancement.
-- Provide accessible names for icon-only controls and appropriate alternatives for meaningful imagery.
-- Maintain minimum 44px targets and visible focus indicators.
+Targets:
+- Conform to WCAG 2.2 AA.
+- Support complete keyboard operation.
+- Provide focus indicators with at least 3:1 contrast.
+- Provide text contrast of at least 4.5:1 normal and 3:1 large.
+- Provide non-text contrast of at least 3:1 for controls and meaningful graphics.
+- Use 24×24 CSS px minimum targets; prefer 44×44 for primary controls.
+- Use semantic landmarks, logical headings, native controls, labels, and descriptions.
+- Give every control an accessible name.
+- Announce relevant status, loading, error, and result-count changes.
+- Do not communicate meaning through color alone.
+- Trap dialog focus, support Escape, and restore focus on close.
+- Associate form errors with fields and provide a linked error summary.
+- Expose table headers, relationships, sort direction, and row actions.
+- Support 200% text resizing and reflow without loss of content or function.
+- Respect reduced-motion and avoid flashing content.
+- Support screen readers, high-contrast modes, zoom, and keyboard-only operation.
+- Provide clear localized date and number formats.
