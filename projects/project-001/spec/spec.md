@@ -1,33 +1,41 @@
-# Product Experience
-- Date: 2026-12-08
-- Project ID: project-001
-- Scope: Generic, neutral, reusable interface.
+Project: project-001
+Date: 2026-12-09
+Purpose: Generic product experience for reviewing information, applying filters, viewing details, and completing a primary action.
 
-## Surfaces
-- Overview: summary metrics, activity list, primary actions.
-- Collection: search, filters, sorting, item results.
-- Detail: title, metadata, content, related actions.
-- Settings: appearance, notifications, preferences.
-- Feedback: loading, empty, validation, confirmation, and error messages.
+Surfaces:
+- App shell: navigation, title, utility actions, main region.
+- Overview: summary metrics, recent activity, primary action.
+- Collection: search, filters, results, sorting, pagination.
+- Detail: summary, properties, related content, contextual actions.
+- Form: grouped fields, validation, save and cancel actions.
+- Feedback: notices, errors, confirmation dialog, completion status.
 
-## Sections
-- Global shell: skip link, header, navigation, main region, footer.
-- Page header: title, supporting text, action group.
-- Summary: metric cards with labels, values, details, and status.
-- Content: toolbar, filters, list or grid, pagination.
-- Detail panel: metadata, content blocks, action group.
-- Forms: labels, descriptions, controls, validation, submit, cancel.
-- Notifications: inline alert, toast, confirmation dialog.
+Sections:
+- Header: title, supporting text, primary and secondary actions.
+- Summary: 2–4 metric cards with label, value, and status.
+- Filters: search, status selector, date range, clear action.
+- Results: table or card list with loading, empty, error, and pagination states.
+- Detail content: grouped properties, description, timeline, related records.
+- Action area: save, cancel, edit, archive, retry.
+- Footer: pagination, metadata, optional policy links.
 
-## Real Content Examples
+Real content examples:
 - Title: “Overview”
 - Supporting text: “Review current activity and available actions.”
-- Metrics: “Open items — 24”; “Completed items — 18”; “Recent changes — 7”
-- Search placeholder: “Search items”
-- Filters: “Status”, “Category”, “Updated”
-- Item: “Quarterly planning notes”
-- Metadata: “Updated 08 Dec 2026 · Status: In progress”
-- Empty: “No items match these filters.”
-- Success: “Changes saved.”
-- Error: “Something went wrong. Try again.”
-- Actions: “Create item”, “View details”, “Cancel”
+- Metric labels: “Open items”, “Completed”, “Needs review”
+- Search placeholder: “Search records”
+- Filter label: “Status”
+- Filter values: “All”, “Active”, “Paused”, “Completed”
+- Empty message: “No records match the selected filters.”
+- Error message: “The information could not be loaded. Try again.”
+- Primary action: “Create record”
+- Confirmation title: “Archive this record?”
+- Confirmation action: “Archive”
+- Cancel action: “Cancel”
+
+Content rules:
+- Use concise, literal, sentence-case labels.
+- State outcomes before implementation details.
+- Confirm consequential or destructive actions.
+- Preserve entered values after validation or loading failure.
+- Do not expose internal identifiers or implementation details in visible copy.
