@@ -1,19 +1,19 @@
-# Breakpoints
-- Compact: 0–479px.
-- Narrow: 480–767px.
-- Medium: 768–1023px.
-- Wide: 1024–1439px.
-- Expansive: 1440px and above.
+Breakpoints:
+- compact: 0–639px
+- medium: 640–1023px
+- wide: 1024–1439px
+- expansive: 1440px and above
 
-# Rules
-- Horizontal padding: 16px compact, 24px narrow/medium, 32px wide/expansive.
-- Content max width: 1200px; text measure: approximately 65–75 characters.
-- Collapse navigation below 768px behind an accessible menu control.
-- Stack header actions below 480px; keep the primary action first.
-- Metric grid: one column compact, two columns narrow, four columns at 768px and above.
-- Move secondary row metadata below primary text below 768px.
-- Permit horizontal scrolling for dense tabular content; do not compress below readability.
-- Dialog width: viewport minus 32px on small screens; maximum 560px.
-- Interactive targets remain at least 44px in every layout.
-- Do not require hover on touch layouts; prevent horizontal page overflow.
-- Preserve content order, focus order, and function through reflow and orientation changes.
+Rules:
+- Use fluid widths with a maximum readable content width.
+- Compact: single column, stacked actions, card results, wrapped filters.
+- Medium: two columns where content permits; filters may wrap.
+- Wide: persistent navigation, multi-column summaries, table results.
+- Expansive: cap content width and increase whitespace without oversized controls.
+- Collapse navigation before content becomes constrained.
+- Move filters into a disclosure panel when wrapping harms clarity.
+- Never clip labels, values, controls, or status messages.
+- Use 16px page padding compact, 24px medium, 32px wide.
+- Dialogs fit the viewport and scroll internally when necessary.
+- Provide an accessible alternative for dense tables requiring horizontal scrolling.
+- Preserve task completion in portrait, landscape, zoom, and reflow modes.
