@@ -1,31 +1,17 @@
-Component inventory:
-- App shell: default, navigation-collapsed, narrow, focus-visible, unavailable.
-- Header: default, hover, pressed, disabled, focus-visible.
-- Navigation item: default, hover, active, pressed, disabled, focus-visible.
-- Metric card: default, loading, populated, unavailable, error, focus-visible.
-- Search field: empty, filled, focused, invalid, disabled, read-only.
-- Select filter: closed, open, selected, invalid, disabled, focus-visible.
-- Date-range control: empty, partial, complete, open, invalid, disabled, focus-visible.
-- Filter chip: default, removable, hover, pressed, disabled, focus-visible.
-- Button: default, hover, pressed, focus-visible, disabled, loading, destructive.
-- Table/list: loading, populated, empty, filtered-empty, error, unavailable.
-- Row/card item: default, hover, selected, expanded, disabled, focus-visible.
-- Sort control: unsorted, ascending, descending, disabled, focus-visible.
-- Pagination: default, first-page, last-page, disabled, loading, focus-visible.
-- Detail panel: loading, populated, empty, error, unavailable.
-- Form field: empty, filled, focused, invalid, valid, disabled, read-only.
-- Form: pristine, dirty, submitting, submitted, validation-error, submission-error, unavailable.
-- Inline notice: informational, success, warning, error, dismissible, persistent.
-- Modal/dialog: closed, opening, open, submitting, error, closing.
-- Tooltip: hidden, visible, delayed, unavailable.
-- Skeleton: active, reduced-motion, hidden.
-- Toast: entering, visible, dismissing, expired.
+# Component Inventory and States
 
-State rules:
-- Loading preserves structure and disables incomplete interaction.
-- Empty states explain the condition and provide one relevant next action.
-- Error states explain recovery without technical details.
-- Disabled states remain perceivable and explain unavailability when needed.
-- Focus-visible states use a persistent high-contrast indicator.
-- Destructive actions use explicit labels and confirmation.
-- Completion states identify the affected surface and next available action.
+- Global shell: default, compact, loading, offline, error, disabled navigation.
+- Header/navigation: default, hover, focus-visible, active, expanded, collapsed, disabled.
+- Button: default, hover, focus-visible, pressed, disabled, loading, destructive, icon-only.
+- Text input/search: empty, filled, hover, focus-visible, disabled, read-only, invalid, valid, loading, clearable, suggestions-open, suggestions-empty.
+- Select/filter/sort: default, hover, focus-visible, open, selected, multi-selected, disabled, invalid, loading, clearable.
+- Tabs/view switcher: default, hover, focus-visible, active, disabled, overflowed, loading.
+- Card/list row: default, hover, focus-visible, selected, pressed, disabled, loading, overflow-actions, status.
+- Table: loading, populated, empty, error, row-hover, row-selected, ascending, descending, pagination-available, pagination-exhausted, stacked.
+- Modal/drawer: closed, opening, open, closing, busy, validation-error, confirmation, destructive-confirmation, focus-trapped, dismissible, non-dismissible.
+- Alert/toast/inline feedback: info, success, warning, error, persistent, dismissible, actionable, loading, expired.
+- Pagination: first-page, middle-page, last-page, previous-disabled, next-disabled, loading, compact.
+- Tooltip/popover: hidden, hover-triggered, focus-triggered, open, dismissed, overflow-prevented.
+- Form section: pristine, edited, validating, invalid, saved, blocked.
+- Collection view: loading, populated, filtered-empty, globally-empty, error.
+- Detail view: loading, ready, editing, saving, saved, invalid, error.
