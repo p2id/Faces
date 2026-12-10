@@ -1,17 +1,6 @@
-Positioning
-Structured editorial workspace for presenting priorities, decisions, and next states in a readable sequence.
-
-Palette rationale
-Cool gray foundation, ink text, pale lavender panels, and deep violet accent provide tonal hierarchy without visual noise.
-
-Type rationale
-Open-form sans-serif with restrained display contrast, generous x-height, and clear weight steps improves small-size reading.
-
-Layout rules
-Use an asymmetric two-column layout on wide screens and ordered single-column flow on narrow screens; align metadata consistently.
-
-Motion intent
-Use gentle 160–220ms reveals for sections and filters; avoid movement that changes reading order; disable nonessential motion.
-
-Avoided traps
-No decorative asymmetry, low-contrast metadata, auto-advancing panels, ambiguous icons, or visual treatment that competes with task priority.
+Positioning: Focused monitoring surface optimized for thresholds, exceptions, and rapid status review.
+Palette rationale: Pale stone surfaces, charcoal text, and a restrained amber accent emphasize attention without alarm; all statuses include text.
+Type rationale: Compact sans-serif with strong numeric alignment, clear tabular spacing, and size contrast for hierarchy.
+Layout rules: Wide screens use a status rail beside a detail canvas; threshold summaries remain visible; mobile converts the rail into ordered sections.
+Motion intent: Subtle highlights for changed values and deliberate detail expansion; no pulsing or persistent movement.
+Avoided traps: Alert fatigue, red-green dependence, hidden threshold definitions, screen-consuming sticky panels, irreversible filter changes.
