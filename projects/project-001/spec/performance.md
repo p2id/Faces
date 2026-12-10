@@ -1,16 +1,15 @@
-Budgets:
-- First Contentful Paint: ≤1.5s on a representative mobile connection.
-- Largest Contentful Paint: ≤2.5s.
-- Interaction to Next Paint: ≤200ms for common interactions.
+# Performance Budgets
+- Initial HTML: ≤100KB compressed.
+- Critical CSS: ≤30KB compressed.
+- Initial route JavaScript: ≤170KB compressed.
+- Initial transfer: ≤500KB compressed, excluding selected media.
+- First Contentful Paint: ≤1.8s.
+- Largest Contentful Paint: ≤2.5s on a mid-tier mobile connection.
+- Interaction to Next Paint: ≤200ms.
 - Cumulative Layout Shift: ≤0.1.
-- Initial JavaScript: ≤170KB compressed.
-- Initial CSS: ≤40KB compressed.
-- Fonts: no more than 2 families and 4 weights.
-- Above-the-fold media: ≤150KB total.
-- Visible list baseline: ≤50 rows without interaction-frame drops.
-- Loading placeholders: visible within 100ms of a pending transition.
-- Reserve space for asynchronous content to prevent layout shift.
-- Defer noncritical media, analytics, and secondary sections.
-- Paginate or virtualize large collections.
-- Avoid input-blocking animation.
-- Define explicit unavailable and network-error states.
+- Interactive content readiness: ≤3.5s.
+- Route transition response: ≤300ms perceived; show progress beyond that.
+- Use responsive modern image formats, reserve media dimensions, and lazy-load below-fold media.
+- Virtualize collections exceeding 100 rows and avoid unnecessary re-rendering.
+- Preserve a useful shell and actionable error state when noncritical resources fail.
+- Measure Web Vitals by surface and breakpoint without collecting unnecessary content.
