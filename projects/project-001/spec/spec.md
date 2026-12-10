@@ -1,41 +1,36 @@
-Project: project-001
-Date: 2026-12-09
-Purpose: Generic product experience for reviewing information, applying filters, viewing details, and completing a primary action.
+# Product Experience Specification
+- Project: project-001
+- Date: 2026-12-10
+- Scope: generic, neutral, reusable product interface.
 
-Surfaces:
-- App shell: navigation, title, utility actions, main region.
-- Overview: summary metrics, recent activity, primary action.
-- Collection: search, filters, results, sorting, pagination.
-- Detail: summary, properties, related content, contextual actions.
-- Form: grouped fields, validation, save and cancel actions.
-- Feedback: notices, errors, confirmation dialog, completion status.
+## Surfaces
+- Overview: summary, search, filters, collection, and recent activity.
+- Detail: title, summary, metadata, content, related items, and actions.
+- Settings: display, notification, and preference controls.
+- Feedback: validation, confirmation, alert, empty, loading, and error messaging.
 
-Sections:
-- Header: title, supporting text, primary and secondary actions.
-- Summary: 2–4 metric cards with label, value, and status.
-- Filters: search, status selector, date range, clear action.
-- Results: table or card list with loading, empty, error, and pagination states.
-- Detail content: grouped properties, description, timeline, related records.
-- Action area: save, cancel, edit, archive, retry.
-- Footer: pagination, metadata, optional policy links.
+## Sections
+- Global header: product label, navigation, search, utility actions.
+- Page header: title, supporting text, primary action.
+- Control row: search, filters, sort, and view switcher.
+- Content region: cards, list rows, or table.
+- Secondary region: detail preview or related content.
+- Footer: support, legal, status, and version links.
 
-Real content examples:
+## Content Examples
 - Title: “Overview”
-- Supporting text: “Review current activity and available actions.”
-- Metric labels: “Open items”, “Completed”, “Needs review”
+- Supporting text: “Review current activity and recent changes.”
 - Search placeholder: “Search records”
-- Filter label: “Status”
-- Filter values: “All”, “Active”, “Paused”, “Completed”
-- Empty message: “No records match the selected filters.”
-- Error message: “The information could not be loaded. Try again.”
+- Filters: “Status”, “Category”, “Updated”
 - Primary action: “Create record”
-- Confirmation title: “Archive this record?”
-- Confirmation action: “Archive”
-- Cancel action: “Cancel”
+- Card: “Quarterly planning” / “Updated 10 Dec 2026 · 8 items”
+- Empty: “No records match these filters.”
+- Success: “Record saved.”
+- Error: “Unable to load records. Try again.”
+- Confirmation: “Delete this record?”
 
-Content rules:
-- Use concise, literal, sentence-case labels.
-- State outcomes before implementation details.
-- Confirm consequential or destructive actions.
-- Preserve entered values after validation or loading failure.
-- Do not expose internal identifiers or implementation details in visible copy.
+## Content Rules
+- Use sentence case, concise labels, explicit actions, and predictable metadata.
+- Keep one primary action per region.
+- Never communicate status through color alone.
+- Preserve entered values after validation, loading, or recoverable errors.
