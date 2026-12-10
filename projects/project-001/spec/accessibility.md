@@ -1,18 +1,14 @@
-Targets:
-- Conform to WCAG 2.2 AA.
-- Support complete keyboard operation.
-- Provide focus indicators with at least 3:1 contrast.
-- Provide text contrast of at least 4.5:1 normal and 3:1 large.
-- Provide non-text contrast of at least 3:1 for controls and meaningful graphics.
-- Use 24×24 CSS px minimum targets; prefer 44×44 for primary controls.
-- Use semantic landmarks, logical headings, native controls, labels, and descriptions.
-- Give every control an accessible name.
-- Announce relevant status, loading, error, and result-count changes.
-- Do not communicate meaning through color alone.
-- Trap dialog focus, support Escape, and restore focus on close.
-- Associate form errors with fields and provide a linked error summary.
-- Expose table headers, relationships, sort direction, and row actions.
-- Support 200% text resizing and reflow without loss of content or function.
-- Respect reduced-motion and avoid flashing content.
-- Support screen readers, high-contrast modes, zoom, and keyboard-only operation.
-- Provide clear localized date and number formats.
+# Accessibility Targets
+- Target WCAG 2.2 AA.
+- Provide native landmarks, one primary page heading, logical heading order, and a skip link.
+- Make all controls keyboard operable with a visible focus indicator; prevent unintended traps.
+- Use at least 4.5:1 contrast for normal text, 3:1 for large text and essential graphics.
+- Provide a programmatic name for every control, including icon-only controls.
+- Associate labels, instructions, required state, validation messages, and summaries with fields.
+- Announce meaningful loading, success, warning, and error updates with suitable live regions.
+- Do not rely on color, motion, hover, or sound alone.
+- Keep content usable at 320px CSS width, 200% zoom, portrait, and landscape.
+- Use minimum 44×44px touch targets with adequate separation.
+- Use semantic tables, captions, headers, sort direction, and selection state.
+- Dialogs have accessible names, controlled focus, inert background, and defined escape behavior.
+- Provide alternative text for meaningful imagery; mark decorative imagery appropriately.
