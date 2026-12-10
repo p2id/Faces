@@ -1,69 +1,22 @@
-Project: project-001
-Date: 2026-12-09
-Cycle: 01, locked
-
-Dominant patterns
-- Neutral surfaces, strong hierarchy, one restrained accent, compact cards, consistent spacing.
-- Persistent navigation, search, filter, sort, progressive disclosure, inline validation.
-- Visible status, reversible actions, explicit empty/loading/error states.
-- Keyboard access, clear focus, semantic labels, responsive priority stacking.
-
-Emerging patterns
-- Saved views, density controls, contextual command areas, adaptive summaries.
-- Tokenized color, spacing, radius, elevation, and motion.
-- Reduced-motion variants and status communication using text, icon, and color.
-
-Deprecated patterns
-- Decorative gradients, dashboard ornament, hidden navigation, unlabeled icon-only controls.
-- Long modal forms, excessive shadows, autoplay motion, color-only status, horizontal mobile scrolling.
-
-Outlier patterns
-- Monochrome interfaces with one high-salience state color.
-- Editorial grids for structured information.
-- Near-zero elevation using borders and spacing as structure.
-
-Visual DNA
-- Off-white or cool-neutral canvas, charcoal text, muted secondary text, single accent.
-- 8px spacing base, 10–12px radius, thin borders, limited elevation.
-- Compact icons, short labels, consistent status tokens.
-
-Interactional DNA
-- Direct manipulation, explicit confirmation for irreversible actions, reversible changes.
-- Persistent primary action, contextual detail, predictable search/filter/sort behavior.
-- Stable empty, loading, error, selected, disabled, and success states.
-
-Accessibility DNA
-- Semantic landmarks, logical tab order, visible focus, strong contrast.
-- Minimum 44px touch targets, text alternatives, reduced-motion support.
-- Status never communicated by color alone.
-
-Responsive DNA
-- Wide: persistent navigation, two-pane workspace, stable detail region.
-- Medium: collapsible navigation, reduced secondary density.
-- Narrow: single-column priority stack, bottom-safe actions, no horizontal scroll.
-
-Candidate product domains
-1. Project planning: Organizes work items, milestones, status, and progress.
-2. Inventory tracking: Presents stock, movement, thresholds, and exceptions.
-3. Content review: Coordinates drafts, revisions, approvals, and readiness.
-4. Booking calendar: Manages availability, reservations, conflicts, and schedules.
-5. Learning library: Organizes lessons, references, progress, and completion.
-6. Service monitoring: Summarizes conditions, incidents, trends, and acknowledgements.
-
-Weighted scoring matrix
-Weights: task clarity 25, responsive fit 20, accessibility leverage 20, reusable pattern depth 20, visual differentiation 15.
-Project planning: 24+18+19+19+12 = 92
-Inventory tracking: 21+17+18+18+11 = 85
-Content review: 22+18+18+18+12 = 88
-Booking calendar: 20+16+17+17+13 = 83
-Learning library: 21+18+19+18+13 = 89
-Service monitoring: 23+17+18+19+11 = 88
-
-Selected domain rationale
-Project planning scores highest and provides the broadest reusable combination of navigation, filtering, status, detail, responsive density, and progressive disclosure.
-
-Cycle lock
-Cycle 01 locks the selected domain, scoring weights, visual DNA, interactional DNA, accessibility DNA, and responsive DNA.
-
-Fallback rule
-If the selected domain becomes unsuitable, use the highest-scoring remaining domain and retain all locked DNA unless specific evidence invalidates a rule.
+Project: project-001 | Date: 2026-12-10
+Dominant: modular cards, clear hierarchy, neutral surfaces, one primary action, persistent navigation, progressive disclosure, explicit status and empty states.
+Emerging: command-style filtering, compact data visualization, density controls, inline validation, adaptive two-column layouts.
+Deprecated: ornamental gradients, hidden navigation, modal-heavy flows, low-contrast text, autoplay motion, decorative metrics without context.
+Outliers: oversized editorial metrics, asymmetric splits, monochrome accents, timeline-first navigation.
+Visual DNA: warm-neutral canvas, high-contrast ink, one functional accent, thin dividers, 8px spacing base, restrained elevation, 10–14px radius.
+Interactional DNA: predictable focus order, reversible changes, direct manipulation, persistent feedback, keyboard-complete controls, explicit loading and empty states.
+Accessibility DNA: WCAG 2.2 AA target, 4.5:1 body contrast, visible focus, non-color status cues, 44px touch targets, reduced-motion support.
+Responsive DNA: mobile-first stacking, fluid type, two-column desktop maximum, priority-based content order, no avoidable horizontal overflow, tables converted to labeled rows.
+Candidate domains:
+1. Resource monitor — Filters, summaries, thresholds, and trend views for measurable resources.
+2. Inventory planner — Item states, quantities, targets, exceptions, and review queues.
+3. Learning tracker — Progress, milestones, reference content, and completion states.
+4. Schedule organizer — Ordered activities, time ranges, changes, and compact calendar views.
+5. Budget planner — Categories, targets, summaries, and variance states.
+6. Maintenance planner — Assets, service intervals, issue states, and history records.
+Weights: clarity 25; reuse 20; visual range 15; responsive fit 15; accessibility fit 15; neutrality 10.
+Scores: Resource monitor 23+18+14+14+14+9=92; Inventory planner 22+18+13+14+13+9=89; Learning tracker 22+17+12+13+14+9=87; Schedule organizer 21+17+14+12+13+9=86; Budget planner 21+17+13+13+13+9=86; Maintenance planner 21+17+12+13+13+9=85.
+Selected domain: Resource monitor.
+Rationale: Highest score and broadest support for reusable filters, metrics, comparisons, timelines, responsive tables, and accessible status treatment.
+Cycle lock: Lock the selected domain, DNA, scoring weights, and Direction A for this cycle.
+Fallback rule: If the selected domain is unsuitable, use Inventory planner while preserving locked DNA; reassess at the next cycle boundary.
