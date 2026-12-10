@@ -1,17 +1,6 @@
-Positioning
-Calm command center for prioritizing work, resolving status, and moving from overview to detail.
-
-Palette rationale
-Warm off-white canvas, charcoal text, slate surfaces, and muted blue accent create calm hierarchy and clear action emphasis.
-
-Type rationale
-Neutral sans-serif with tabular numerals, medium-weight headings, and compact line height supports scanning.
-
-Layout rules
-Persistent navigation, summary strip, filter row, primary list, and optional detail pane; use an 8px grid and reserve accent for actions and selection.
-
-Motion intent
-Use 120–180ms transitions for selection, expansion, and status updates; provide equivalent reduced-motion states.
-
-Avoided traps
-No decorative dashboard elements, rainbow status colors, hidden filters, oversized cards, modal-first editing, or color-only meaning.
+Positioning: Calm analytical workspace for scanning measurable signals and comparing values quickly.
+Palette rationale: Off-white canvas, ink text, slate support tones, and one mineral accent create low-noise hierarchy; status colors are paired with labels.
+Type rationale: Neutral sans-serif with tabular numerals, moderate line height, and restrained weight variation for scanning.
+Layout rules: Wide screens use persistent navigation; summaries precede filters and visualizations; detail sits beside comparison; mobile order is title, filters, summary, visualization, detail.
+Motion intent: Short opacity and position transitions for state changes; initial visualization reveal only; reduced motion removes nonessential movement.
+Avoided traps: Decorative imagery, color-only scales, ungrouped controls, auto-rotating content, oversized metrics without context.
