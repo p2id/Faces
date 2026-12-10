@@ -1,11 +1,4 @@
-Selected direction
-Direction A
-
-Selection rationale
-Direction A provides the strongest balance of clarity, reuse, responsive behavior, accessibility, and visual restraint for project-001.
-
-Locked guidance
-Retain the warm neutral foundation, slate hierarchy, muted blue accent, 8px grid, persistent navigation, explicit state communication, and reduced-motion behavior.
-
-Exclusions
-Do not introduce editorial asymmetry from Direction B or operational density from Direction C without new supporting evidence.
+Selected direction: Direction A.
+Reason: Best balance of reuse, accessibility, responsive clarity, and neutral product fit.
+Fallback: Use Direction B when threshold scanning is more important than broad comparison; use Direction C only when contextual reading is primary.
+Decision date: 2026-12-10 | Project: project-001
