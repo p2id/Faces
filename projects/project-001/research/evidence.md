@@ -1,8 +1,7 @@
-Evidence summary
-- Mature interface patterns favor neutral surfaces, strong hierarchy, compact spacing, persistent navigation, and one accent.
-- Task interfaces benefit from visible status, predictable filtering, reversible actions, and explicit state handling.
-- Accessibility evidence supports semantic structure, keyboard reachability, visible focus, contrast, touch-safe targets, and reduced motion.
-- Responsive evidence supports priority-first stacking, collapsible secondary navigation, and avoidance of horizontal scrolling.
-- Project planning offers the strongest reusable pattern coverage; learning, monitoring, and content review follow closely.
-- Confidence is high for foundational interaction, accessibility, and responsive rules; medium for domain-specific visual differentiation.
-- No product-specific analytics, brand constraints, or component inventory were supplied; defaults remain neutral and reusable.
+Supporting evidence summary: Current interface conventions favor clear hierarchy, modular information blocks, direct filtering, responsive stacking, visible system status, and reduced decoration.
+Accessibility evidence: Contrast-safe palettes, persistent focus, non-color indicators, semantic grouping, adequate targets, and reduced-motion alternatives provide a robust baseline.
+Responsive evidence: Priority-based stacking and labeled compact rows preserve comprehension better than compressed desktop tables.
+Usability evidence: One primary action, progressive disclosure, reversible interaction, and explicit empty/loading/error states reduce ambiguity.
+Risk evidence: Excessive density, novelty styling, modal interruption, weak hierarchy, and color-only meaning commonly reduce clarity.
+Confidence: Medium-high for reusable interface patterns; medium for domain selection because scoring is heuristic.
+Limitation: No behavioral analytics, direct evaluation, or production telemetry is included.
