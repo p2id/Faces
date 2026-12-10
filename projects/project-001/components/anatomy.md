@@ -1,41 +1,33 @@
-# Interface Anatomy
+# Shared Anatomy and Composition
 
-## Global Shell
-- Anatomy: skip link, header, navigation, main, optional complementary region, footer.
-- Variants: expanded, collapsed, mobile.
-- States: default, navigation-open, navigation-closed, focus-visible.
-- Usage: keep navigation order stable; begin main with the page heading.
-- Anti-patterns: competing navigation systems, hidden focus targets, fixed regions obscuring content.
-- Accessibility: landmarks, skip link, logical tab order, keyboard operation, announced expanded state.
+## Page shell
+- Anatomy: header, navigation, page header, control row, content, secondary region, footer.
+- Variants: full-width, centered, split-pane, compact.
+- States: default, loading, empty, error, offline.
+- Usage: establish hierarchy and predictable navigation.
+- Anti-patterns: multiple page titles, hidden primary action, unbounded content.
+- Accessibility: landmarks, one primary heading, logical order, skip link.
 
-## Page Header
-- Anatomy: context, title, supporting text, action group.
-- Variants: standard, compact, detail.
-- States: default, loading, action-disabled.
-- Usage: state purpose first; place actions beside the title on wide layouts.
-- Anti-patterns: purposeless decoration, excessive primary actions, clipped labels.
-- Accessibility: one clear heading, descriptive actions, preserved responsive order.
+## Form section
+- Anatomy: heading, description, field groups, validation summary, action row.
+- Variants: single-column, two-column, progressive disclosure.
+- States: pristine, edited, validating, invalid, saved, blocked.
+- Usage: group related inputs and expose completion status.
+- Anti-patterns: unlabeled groups, unclear required indicators, submission-only errors.
+- Accessibility: fieldset and legend where appropriate, exposed required state, linked summary.
 
-## Summary Region
-- Anatomy: metric label, value, detail, trend or status.
-- Variants: one-column, two-column, grid.
-- States: loading, populated, unavailable, error.
-- Usage: show decision-relevant metrics and define units in text.
-- Anti-patterns: unexplained abbreviations, color-only trends, false precision, unnecessary animation.
-- Accessibility: readable labels and values, textual status, stable loading layout.
+## Collection view
+- Anatomy: title, count, search, filters, sort, view switcher, results, pagination.
+- Variants: card grid, list, table, compact mobile list.
+- States: loading, populated, filtered-empty, globally-empty, error.
+- Usage: scan, narrow, and open content.
+- Anti-patterns: uncleared filters, unannounced reorder, positionless pagination.
+- Accessibility: announce result changes, preserve focus, expose filters and sort.
 
-## Content Region
-- Anatomy: toolbar, filters, list or grid, pagination, feedback region.
-- Variants: list, grid, detail, split view.
-- States: loading, populated, empty, filtered-empty, error.
-- Usage: maintain a clear relationship between controls and affected content.
-- Anti-patterns: filters without reset, hidden sort order, unexplained empty space, inaccessible overflow.
-- Accessibility: grouped controls, announced result changes, visible focus, logical order, usable zoom and reflow.
-
-## Feedback Region
-- Anatomy: status icon, concise message, detail, recovery action.
-- Variants: inline, banner, toast, dialog.
-- States: informative, success, warning, error, dismissed.
-- Usage: explain condition, affected area, and available next action.
-- Anti-patterns: blame-oriented language, implementation details, color-only status, irreversible action without confirmation.
-- Accessibility: suitable live-region behavior, sufficient contrast, persistent important information, keyboard-operable recovery.
+## Detail view
+- Anatomy: breadcrumb, title, status, metadata, summary, sections, related items, actions.
+- Variants: read-only, editable, side-panel, full-page.
+- States: loading, ready, editing, saving, saved, invalid, error.
+- Usage: present one complete, scannable record.
+- Anti-patterns: actions detached from context, hover-only metadata, irreversible action without confirmation.
+- Accessibility: heading hierarchy, descriptive landmarks, contextual action names, explicit confirmation.
