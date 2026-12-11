@@ -1,6 +1,7 @@
-Positioning: Focused monitoring surface optimized for thresholds, exceptions, and rapid status review.
-Palette rationale: Pale stone surfaces, charcoal text, and a restrained amber accent emphasize attention without alarm; all statuses include text.
-Type rationale: Compact sans-serif with strong numeric alignment, clear tabular spacing, and size contrast for hierarchy.
-Layout rules: Wide screens use a status rail beside a detail canvas; threshold summaries remain visible; mobile converts the rail into ordered sections.
-Motion intent: Subtle highlights for changed values and deliberate detail expansion; no pulsing or persistent movement.
-Avoided traps: Alert fatigue, red-green dependence, hidden threshold definitions, screen-consuming sticky panels, irreversible filter changes.
+NAME: STRUCTURED FLOW
+POSITIONING: A guided setup path for complex configuration with explicit progress and checkpoints.
+PALETTE RATIONALE: Cool-neutral background, white panels, deep navy text, teal accent, and high-contrast status colors reinforce sequence and confidence.
+TYPE RATIONALE: Compact sans-serif optimized for labels, values, step indicators, and dense control groups.
+LAYOUT RULES: Progress rail on wide screens; one active task area; review before commit; compact progress header on narrow screens; persistent back and next actions.
+MOTION INTENT: Directional transitions indicate progress, with reduced-motion alternatives and no automatic advancement.
+AVOIDED TRAPS: Forced linearity for simple tasks, meaningless progress indicators, premature commitment, hidden recovery paths.
