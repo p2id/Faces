@@ -1,11 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-label="Generic interface state matrix">
-<rect width="900" height="360" fill="#fff"/><g font-family="Arial" font-size="16" fill="#101828">
-<text x="30" y="32">Surface</text><text x="220" y="32">Default</text><text x="380" y="32">Focus</text><text x="540" y="32">Busy</text><text x="700" y="32">Error</text>
-<text x="30" y="88">Navigation</text><text x="220" y="88">available</text><text x="380" y="88">outlined</text><text x="540" y="88">stable</text><text x="700" y="88">notice</text>
-<text x="30" y="144">Input</text><text x="220" y="144">empty</text><text x="380" y="144">caret</text><text x="540" y="144">locked</text><text x="700" y="144">message</text>
-<text x="30" y="200">Action</text><text x="220" y="200">enabled</text><text x="380" y="200">ring</text><text x="540" y="200">progress</text><text x="700" y="200">retry</text>
-<text x="30" y="256">Content</text><text x="220" y="256">loaded</text><text x="380" y="256">selected</text><text x="540" y="256">placeholder</text><text x="700" y="256">recovery</text>
-<text x="30" y="312">Feedback</text><text x="220" y="312">hidden</text><text x="380" y="312">announced</text><text x="540" y="312">progressive</text><text x="700" y="312">persistent</text>
-</g><path d="M20 48H880M20 104H880M20 160H880M20 216H880M20 272H880M20 328H880M190 16V340M350 16V340M510 16V340M670 16V340" stroke="#d0d5dd"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-label="Generic interface state matrix">
+<title>Interface State Matrix</title>
+<rect width="960" height="360" fill="#fff"/>
+<g font-family="Arial,sans-serif" font-size="16" fill="#26364a">
+<rect x="24" y="24" width="912" height="52" fill="#e8edf3"/>
+<text x="48" y="57">Element</text><text x="260" y="57">Default</text><text x="430" y="57">Focus</text><text x="600" y="57">Progress</text><text x="770" y="57">Exception</text>
+<text x="48" y="108">Action</text><text x="260" y="108">Ready</text><text x="430" y="108">Visible ring</text><text x="600" y="108">Inactive</text><text x="770" y="108">Inline message</text>
+<text x="48" y="156">Field</text><text x="260" y="156">Empty or filled</text><text x="430" y="156">Caret and ring</text><text x="600" y="156">Read-only</text><text x="770" y="156">Guidance</text>
+<text x="48" y="204">Content</text><text x="260" y="204">Available</text><text x="430" y="204">Outline</text><text x="600" y="204">Placeholder</text><text x="770" y="204">No content</text>
+<text x="48" y="252">Navigation</text><text x="260" y="252">Inactive</text><text x="430" y="252">Keyboard ring</text><text x="600" y="252">Preserved</text><text x="770" y="252">Unavailable</text>
+</g>
+<g stroke="#c8ced8" fill="none"><path d="M24 76h912M24 124h912M24 172h912M24 220h912M24 268h912"/><path d="M240 24v244M410 24v244M580 24v244M750 24v244"/></g>
 </svg>
-Coverage: default, focus, busy, error, empty, selected, recovery, and feedback states are defined for core surfaces. Acceptance requires visible state changes, keyboard access, non-color cues, status communication, and reversible recovery.
+Rationale: explicit states prevent default-only specifications and define progress, recovery, and accessibility behavior.
+Quality gates: each applicable element covers default, focus, inactive, progress, completion, exception, and no-content states.
