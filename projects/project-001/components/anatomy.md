@@ -1,33 +1,40 @@
-# Shared Anatomy and Composition
+Global anatomy:
+- App shell: header, navigation, main landmark, feedback region, footer.
+- Workspace: context bar, heading group, controls, content region, action region.
+- Content item: title, metadata, status, primary affordance, optional overflow control.
+- Feedback: semantic status, explanation, recovery action.
+- Overlay: scrim, container, heading, content, actions, close control.
 
-## Page shell
-- Anatomy: header, navigation, page header, control row, content, secondary region, footer.
-- Variants: full-width, centered, split-pane, compact.
-- States: default, loading, empty, error, offline.
-- Usage: establish hierarchy and predictable navigation.
-- Anti-patterns: multiple page titles, hidden primary action, unbounded content.
-- Accessibility: landmarks, one primary heading, logical order, skip link.
+Variants:
+- Density: comfortable, compact.
+- Layout: single-column, split-pane, data-grid.
+- Emphasis: neutral, informative, positive, caution, negative.
+- Action hierarchy: primary, secondary, tertiary, destructive.
+- Content mode: populated, loading, empty, error.
 
-## Form section
-- Anatomy: heading, description, field groups, validation summary, action row.
-- Variants: single-column, two-column, progressive disclosure.
-- States: pristine, edited, validating, invalid, saved, blocked.
-- Usage: group related inputs and expose completion status.
-- Anti-patterns: unlabeled groups, unclear required indicators, submission-only errors.
-- Accessibility: fieldset and legend where appropriate, exposed required state, linked summary.
+States:
+- default, hover, pressed, focus-visible, selected, expanded, collapsed, disabled, readonly, loading, success, invalid, error, unavailable.
+- State transitions preserve layout, context, labels, and action discoverability.
 
-## Collection view
-- Anatomy: title, count, search, filters, sort, view switcher, results, pagination.
-- Variants: card grid, list, table, compact mobile list.
-- States: loading, populated, filtered-empty, globally-empty, error.
-- Usage: scan, narrow, and open content.
-- Anti-patterns: uncleared filters, unannounced reorder, positionless pagination.
-- Accessibility: announce result changes, preserve focus, expose filters and sort.
+Usage:
+- Begin with the goal and one clear primary action.
+- Group related information visually and semantically.
+- Keep labels stable across states.
+- Use progressive disclosure for secondary detail.
+- Provide explicit loading, empty, error, and completion content.
 
-## Detail view
-- Anatomy: breadcrumb, title, status, metadata, summary, sections, related items, actions.
-- Variants: read-only, editable, side-panel, full-page.
-- States: loading, ready, editing, saving, saved, invalid, error.
-- Usage: present one complete, scannable record.
-- Anti-patterns: actions detached from context, hover-only metadata, irreversible action without confirmation.
-- Accessibility: heading hierarchy, descriptive landmarks, contextual action names, explicit confirmation.
+Anti-patterns:
+- Ambiguous hierarchy or duplicate primary actions.
+- Dense ungrouped content without responsive behavior.
+- Placeholder-only labels or unexplained icons.
+- Color-only status communication.
+- Automatic motion, surprise navigation, or irreversible action without confirmation.
+- Clipped, overlapping, or unnecessarily horizontally scrolling content.
+
+Accessibility:
+- Use semantic landmarks, headings, lists, tables, and native controls.
+- Maintain WCAG 2.2 AA contrast and visible focus.
+- Support keyboard, touch, zoom, reflow, reduced motion, and assistive technology.
+- Associate labels, hints, errors, and status updates programmatically.
+- Keep focus order logical and restore focus after overlays close.
+- Provide text alternatives and avoid anthropomorphic or human-like imagery.
