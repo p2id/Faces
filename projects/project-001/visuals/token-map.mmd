@@ -1,28 +1,31 @@
 mindmap
-  root((Generic Product Tokens))
+  root((Interface Tokens))
     Color
-      Canvas #FFFFFF
-      Surface #F8FAFC
-      Text #101828
-      Muted #667085
-      Border #D0D5DD
-      Accent #344054
-      Danger #B42318
+      canvas: #F7F8FA
+      surface: #FFFFFF
+      text: #26364A
+      muted: #667085
+      accent: #2F6FED
+      exception: #B42318
+      border: #C8CED8
     Type
-      Family system sans
-      Body 16px/24px
-      Label 14px/20px
-      Title 28px/36px
+      family: system sans
+      body: 16px/1.5
+      heading: 24px/1.2
+      label: 14px/1.4
     Space
-      Unit 4px
-      Section 24px
-      Container 32px
+      base: 4px
+      compact: 8px
+      standard: 16px
+      section: 24px
+      layout: 32px
     Shape
-      Radius 8px
-      Control height 40px
-      Focus ring 2px
+      small: 4px
+      medium: 8px
+      control-height: 40px
     Motion
-      Duration 160ms
-      Easing ease-out
-Rationale: semantic tokens separate visual intent from component values and support reuse across surfaces.
-Publishing rule: retain stable names; change values only with documented contrast, density, or compatibility evidence.
+      fast: 120ms
+      standard: 200ms
+      reduced: preserve
+Rationale: semantic tokens enable consistency, controlled variation, and maintainable visual decisions.
+Quality gates: role-based contrast, scalable type, visible focus, naming consistency, and reduced-motion support.
