@@ -1,6 +1,7 @@
-Positioning: Calm analytical workspace for scanning measurable signals and comparing values quickly.
-Palette rationale: Off-white canvas, ink text, slate support tones, and one mineral accent create low-noise hierarchy; status colors are paired with labels.
-Type rationale: Neutral sans-serif with tabular numerals, moderate line height, and restrained weight variation for scanning.
-Layout rules: Wide screens use persistent navigation; summaries precede filters and visualizations; detail sits beside comparison; mobile order is title, filters, summary, visualization, detail.
-Motion intent: Short opacity and position transitions for state changes; initial visualization reveal only; reduced motion removes nonessential movement.
-Avoided traps: Decorative imagery, color-only scales, ungrouped controls, auto-rotating content, oversized metrics without context.
+NAME: CALM CONTROL
+POSITIONING: A focused configuration workspace that makes setup orderly, legible, and reversible.
+PALETTE RATIONALE: Warm-neutral canvas, light surfaces, charcoal text, muted blue accent, and semantic status colors create calm contrast without noise.
+TYPE RATIONALE: Neutral sans-serif, clear numerals, moderate line height, and three-level hierarchy support scanning.
+LAYOUT RULES: Centered max-width shell; grouped sections; one primary action per region; optional review summary; stack regions on narrow screens.
+MOTION INTENT: Subtle expansion, state, and completion transitions; motion never carries essential meaning.
+AVOIDED TRAPS: Hidden defaults, competing primary actions, unclear save state, excessive steps, decorative motion.
