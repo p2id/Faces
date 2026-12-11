@@ -1,22 +1,55 @@
-Project: project-001 | Date: 2026-12-10
-Dominant: modular cards, clear hierarchy, neutral surfaces, one primary action, persistent navigation, progressive disclosure, explicit status and empty states.
-Emerging: command-style filtering, compact data visualization, density controls, inline validation, adaptive two-column layouts.
-Deprecated: ornamental gradients, hidden navigation, modal-heavy flows, low-contrast text, autoplay motion, decorative metrics without context.
-Outliers: oversized editorial metrics, asymmetric splits, monochrome accents, timeline-first navigation.
-Visual DNA: warm-neutral canvas, high-contrast ink, one functional accent, thin dividers, 8px spacing base, restrained elevation, 10–14px radius.
-Interactional DNA: predictable focus order, reversible changes, direct manipulation, persistent feedback, keyboard-complete controls, explicit loading and empty states.
-Accessibility DNA: WCAG 2.2 AA target, 4.5:1 body contrast, visible focus, non-color status cues, 44px touch targets, reduced-motion support.
-Responsive DNA: mobile-first stacking, fluid type, two-column desktop maximum, priority-based content order, no avoidable horizontal overflow, tables converted to labeled rows.
-Candidate domains:
-1. Resource monitor — Filters, summaries, thresholds, and trend views for measurable resources.
-2. Inventory planner — Item states, quantities, targets, exceptions, and review queues.
-3. Learning tracker — Progress, milestones, reference content, and completion states.
-4. Schedule organizer — Ordered activities, time ranges, changes, and compact calendar views.
-5. Budget planner — Categories, targets, summaries, and variance states.
-6. Maintenance planner — Assets, service intervals, issue states, and history records.
-Weights: clarity 25; reuse 20; visual range 15; responsive fit 15; accessibility fit 15; neutrality 10.
-Scores: Resource monitor 23+18+14+14+14+9=92; Inventory planner 22+18+13+14+13+9=89; Learning tracker 22+17+12+13+14+9=87; Schedule organizer 21+17+14+12+13+9=86; Budget planner 21+17+13+13+13+9=86; Maintenance planner 21+17+12+13+13+9=85.
-Selected domain: Resource monitor.
-Rationale: Highest score and broadest support for reusable filters, metrics, comparisons, timelines, responsive tables, and accessible status treatment.
-Cycle lock: Lock the selected domain, DNA, scoring weights, and Direction A for this cycle.
-Fallback rule: If the selected domain is unsuitable, use Inventory planner while preserving locked DNA; reassess at the next cycle boundary.
+DATE: 2026-12-11
+PROJECT_ID: project-001
+SCOPE: Generic, neutral, reusable product experience.
+
+DOMINANT_PATTERNS:
+- Strong hierarchy with one primary action per region.
+- Modular cards, panels, tabs, filters, and progressive disclosure.
+- Calm density, consistent spacing, restrained borders and elevation.
+- Responsive layouts that preserve content priority and action order.
+
+EMERGING_PATTERNS:
+- Summary-first views with optional detail.
+- Design tokens for adaptable color, spacing, and density.
+- Inline validation, reversible actions, and contextual guidance.
+- User-controlled density and reduced-motion presentation.
+
+DEPRECATED_PATTERNS:
+- Deep navigation without location context.
+- Low-contrast supporting text.
+- Stacked modals for routine actions.
+- Decorative motion, excessive gradients, and heavy shadows.
+
+OUTLIER_PATTERNS:
+- Command-style quick actions for expert use.
+- Dense comparison views with persistent filters.
+- Timeline or board layouts for sequence-driven content.
+- Monochrome systems with one high-salience accent.
+
+EXTRACTED_DNA:
+VISUAL: Neutral canvas, one controlled accent, clear borders, modest elevation, consistent radii, strong type scale.
+INTERACTIONAL: Predictable controls, immediate feedback, progressive disclosure, reversible changes, complete keyboard paths.
+ACCESSIBILITY: WCAG 2.2 AA target, visible focus, semantic structure, non-color status cues, reduced-motion support, minimum 44px targets.
+RESPONSIVE: Fluid content-first breakpoints, stacked narrow layouts, preserved priority, limited horizontal overflow, no fixed-width dependency.
+
+CANDIDATE_DOMAINS:
+PLANNING: Organizes goals, tasks, milestones, and status.
+ANALYTICS: Presents metrics, trends, comparisons, and explanations.
+KNOWLEDGE: Supports browsing, finding, reading, and organizing information.
+OPERATIONS: Coordinates repeatable requests, queues, statuses, and exceptions.
+CONFIGURATION: Guides setup, preferences, rules, and reversible changes.
+CATALOG: Supports discovery, filtering, comparison, and selection.
+
+WEIGHTED_SCORING_MATRIX:
+Weights: Reusability 25, clarity 20, accessibility 15, responsive fit 15, interaction breadth 15, neutrality 10. Scores are 1-5; totals normalized to 100.
+PLANNING: 84
+ANALYTICS: 82
+KNOWLEDGE: 86
+OPERATIONS: 82
+CONFIGURATION: 88
+CATALOG: 82
+
+SELECTED_DOMAIN: CONFIGURATION.
+SELECTED_DOMAIN_RATIONALE: Highest balanced score; supports hierarchy, disclosure, validation, review, responsive structure, and reusable neutral patterns.
+CYCLE_LOCK: Lock CONFIGURATION and the extracted DNA for this cycle; allow only evidence-backed refinement.
+FALLBACK_RULE: If evidence invalidates CONFIGURATION or lowers its score below 80, switch to KNOWLEDGE; retain shared DNA unless accessibility or responsive evidence requires revision.
