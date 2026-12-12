@@ -1,38 +1,31 @@
-Project: project-001
-Date: 2026-12-11
-Purpose: Generic product surface for reviewing information and completing a primary action.
+# Product Experience Specification
+- Project: project-001
+- Date: 2026-12-12
+- Scope: generic, neutral, reusable product interface.
 
-Surfaces:
-- Desktop web: persistent navigation, workspace, utility actions.
-- Tablet web: compact navigation, stacked workspace, persistent action area.
-- Mobile web: single-column content, condensed header, bottom action area.
+## Surfaces
+- Workspace: overview, search, filters, results, detail preview.
+- Configuration: preferences and display settings.
+- Overlay: dialog, menu, tooltip, alert, toast.
+- Compact: stacked content, collapsed navigation, touch controls.
 
-Sections:
-1. Header: product mark, page title, navigation, utility controls.
-2. Context bar: breadcrumb, status, secondary actions.
-3. Workspace: heading, description, search, filters, content region.
-4. Feedback: validation, status, empty, loading, and error messaging.
-5. Action area: primary, secondary, and optional destructive actions.
-6. Footer: support, legal, and version links.
+## Sections
+1. Shell: header, navigation, breadcrumb, title.
+2. Controls: search, filters, sort, primary action.
+3. Content: cards or table/list, status, pagination.
+4. Detail: summary, metadata, related content, actions.
+5. Feedback: loading, empty, error, success, confirmation.
 
-Real content examples:
-- Title: “Review workspace”
-- Description: “Check the details below before continuing.”
-- Search placeholder: “Search items”
-- Filter: “Status”
-- Options: “All”, “Available”, “Archived”
+## Real content examples
+- Title: “Workspace overview”
+- Search: “Search items”
+- Filters: “Status”, “Category”, “Updated”
+- Values: “Active”, “Paused”, “Archived”
+- Actions: “Create item”, “Export”, “Archive”
 - Empty: “No items match these filters.”
-- Success: “Changes saved.”
-- Error: “Changes could not be saved. Try again.”
-- Primary: “Continue”
-- Secondary: “Cancel”
-- Destructive: “Remove”
-- Loading: “Loading content”
-- Confirmation: “Remove this item?”
-- Confirmation detail: “This action cannot be undone.”
-
-Content rules:
-- Use concise, specific, sentence-case labels.
-- Provide one primary action per region.
-- Preserve entered values after validation or operational errors.
-- Do not imply completion before visible confirmation.
+- Error: “Content could not be loaded. Try again.”
+- Confirmation: “Archive this item?”
+- Confirmation detail: “Archived items remain available in the archive.”
+- Columns: “Name”, “Status”, “Category”, “Updated”
+- Pagination: “Showing 1–20 of 86”
+- Success: “Item archived.”
