@@ -1,10 +1,7 @@
-SUPPORTING_EVIDENCE_SUMMARY:
-- Reusable interfaces consistently favor visible hierarchy, modular grouping, restrained decoration, and predictable states.
-- Configuration experiences benefit from ordered sections, explicit defaults, contextual guidance, validation, review, and reversible changes.
-- Accessible systems require contrast-safe colors, visible focus, semantic structure, keyboard access, non-color status, and reduced-motion alternatives.
-- Responsive systems benefit from fluid grids, stacked narrow layouts, touch-safe controls, and preserved action priority.
-- Progressive disclosure and inline feedback reduce unnecessary modal use and support completion confidence.
-- Neutral surfaces, one controlled accent, consistent spacing, and modest elevation support adaptable product styling.
-EVIDENCE_CONFIDENCE: Medium-high for reusable conventions; medium for configuration-specific assumptions.
-GAPS: Content hierarchy, density preference, complexity, localization, and domain-specific error states remain unvalidated.
-IMPLICATION: Begin with a neutral configuration workspace and validate discoverability, action clarity, review confidence, recovery, keyboard completion, and narrow-screen behavior.
+SUPPORTING EVIDENCE SUMMARY
+- Common product patterns favor clear hierarchy, modular content, restrained palettes, progressive disclosure, and responsive reflow.
+- Accessibility guidance favors persistent focus, semantic structure, non-color status cues, adequate targets, reduced motion, and readable contrast.
+- Interaction guidance favors immediate feedback, reversible decisions, visible state, and controls adjacent to affected content.
+- Responsive guidance favors content-led breakpoints, narrow-layout prioritization, flexible density, and avoidance of clipping or hover dependence.
+- Comparative scoring places Planning workspace first across clarity, accessibility, responsive fit, reuse potential, and distinctiveness.
+- Evidence is directional design guidance for this cycle and does not assert facts about any specific product or context.
