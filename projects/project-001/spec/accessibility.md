@@ -1,15 +1,15 @@
-Targets:
-- WCAG 2.2 AA for supported flows.
-- Text contrast: at least 4.5:1; large text: at least 3:1.
-- UI boundaries and focus indicators: at least 3:1 contrast.
-- Every interactive element is keyboard accessible with logical focus order.
-- No unintended keyboard traps; modal containment supports escape recovery.
-- Minimum target size: 44×44px.
-- Semantic landmarks and logically ordered headings.
-- Every field has an accessible name, instructions when needed, and associated errors.
-- Status, loading, validation, and alert updates use suitable live-region behavior.
-- Never communicate meaning through color alone.
-- Respect reduced-motion preferences.
-- Support 200% text enlargement and 320px reflow without loss of function.
-- Provide text alternatives for meaningful non-text content.
-- Use plain, concise, localization-ready language.
+# Accessibility Targets
+- Meet WCAG 2.2 AA.
+- Make all controls keyboard reachable and operable with logical order.
+- Provide visible focus with at least 3:1 contrast and no focus loss.
+- Meet contrast of 4.5:1 for normal text, 3:1 for large text and controls.
+- Give every control a programmatic name, role, value, and state.
+- Prefer native semantic elements; maintain one logical heading hierarchy.
+- Provide persistent labels, linked instructions, and linked validation messages.
+- Announce meaningful loading, success, error, and result-count changes.
+- Dialogs require a label, focus containment, escape handling, and focus restoration.
+- Expose table headers, row relationships, sorting, and selection programmatically.
+- Support reduced motion; never communicate meaning by animation alone.
+- Support 200% zoom and 320px reflow without loss of content or function.
+- Maintain 44×44px touch targets and sufficient separation.
+- Do not rely on color, position, shape, or sound alone.
