@@ -1,16 +1,14 @@
-Budgets:
-- Critical CSS: ≤50 KB compressed.
+# Performance Budgets
 - Initial JavaScript: ≤170 KB compressed.
-- Above-the-fold media: ≤200 KB total.
-- Largest Contentful Paint: ≤2.5s on target mobile conditions.
-- Interaction to Next Paint: ≤200ms.
+- Initial CSS: ≤45 KB compressed.
+- First Contentful Paint: ≤1.8s on representative mobile.
+- Largest Contentful Paint: ≤2.5s.
+- Interaction to Next Paint: ≤200ms for common actions.
 - Cumulative Layout Shift: ≤0.1.
-- First Contentful Paint: ≤1.8s.
-- Initial requests: ≤40 before deferred content.
-- Long main-thread task: ≤50ms.
-- Cached route transition: visible response ≤100ms; usable content ≤1.5s.
-- Reserve dimensions for media and dynamic regions.
-- Defer non-critical media and secondary content.
-- Limit font families to two and prefer system fonts.
-- Use skeletons only for material waits and preserve geometry.
-- Check budgets at xs, md, and xl viewport profiles.
+- Time to interactive: ≤3.5s on representative mobile.
+- Initial requests: ≤40, excluding monitoring.
+- Critical image payload: ≤100 KB; lazy-load below-fold media.
+- Fonts: maximum 2 families and 4 weights; use swap behavior.
+- Paginate or virtualize collections above 100 visible records.
+- Reserve async layout space; avoid blocking noncritical content.
+- Preserve entered values during errors and retries.
