@@ -1,5 +1,11 @@
-SELECTED_DIRECTION: DIRECTION_A — CALM CONTROL.
-RATIONALE: Best fit for CONFIGURATION and strongest alignment with neutrality, accessibility, responsive clarity, and reusable interaction patterns.
-SECONDARY_INFLUENCE: Use STRUCTURED FLOW checkpoints for complex sequences and FLEXIBLE GRID grouping for evidence-supported comparisons.
-DECISION_RULE: Preserve calm hierarchy by default; add flow or grid behavior only when task complexity or comparison evidence requires it.
-VALIDATION_FOCUS: Primary-action clarity, default discoverability, review confidence, error recovery, keyboard completion, narrow-screen stacking, and reduced-motion equivalence.
+SELECTED DIRECTION
+Direction A: Planning workspace.
+
+SELECTION BASIS
+Direction A matches the locked domain, offers the most reusable structure, demonstrates the clearest responsive transformation, and supports accessible prioritization without specialized claims.
+
+IMPLEMENTATION PRIORITY
+1. Define hierarchy, spacing, type, and semantic color tokens.
+2. Cover overview, prioritized list, detail, empty, loading, and error states.
+3. Validate keyboard flow, focus visibility, contrast, zoom, reflow, target size, and reduced motion.
+4. Confirm narrow-to-wide composition before adding secondary features.
