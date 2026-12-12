@@ -1,7 +1,17 @@
-NAME: FLEXIBLE GRID
-POSITIONING: A configurable workspace for comparing options, adjusting settings, and viewing impacts in parallel.
-PALETTE RATIONALE: Light gray canvas, white tiles, near-black text, violet-blue accent, and restrained status colors support dense comparison neutrally.
-TYPE RATIONALE: Legible sans-serif with aligned numerals, compact labels, and strong baseline consistency.
-LAYOUT RULES: Responsive grid with explicit groups; adjustable density; persistent scope controls; priority-based stacking on narrow screens; horizontal overflow only for essential comparison.
-MOTION INTENT: Lightweight selection emphasis, reflow, and inline update cues; avoid shifts that obscure content.
-AVOIDED TRAPS: Dashboard clutter, equal emphasis everywhere, tiny controls, color-only comparison, premature customization.
+POSITIONING
+A transparent resource marketplace that supports confident comparison and selection.
+
+PALETTE RATIONALE
+Neutral surfaces with a measured violet accent and explicit semantic colors separate exploration, comparison, and confirmation without urgency.
+
+TYPE RATIONALE
+Compact, table-friendly numerals and strong labels support comparison while regular body text keeps explanations readable.
+
+LAYOUT RULES
+Provide search, filters, comparison cues, and concise item summaries. Preserve filter state, allow density adjustment, and stack result summaries on narrow layouts.
+
+MOTION INTENT
+Use restrained transitions for filtering, selection, and comparison changes while keeping result position stable where possible.
+
+AVOIDED TRAPS
+Avoid hidden conditions, false scarcity, unstable ordering, ambiguous confirmation, comparison by color alone, and persuasive interface pressure.
