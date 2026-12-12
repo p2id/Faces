@@ -1,55 +1,77 @@
-DATE: 2026-12-11
-PROJECT_ID: project-001
-SCOPE: Generic, neutral, reusable product experience.
+Cycle date: 2026-12-12
+Stable project id: project-001
 
-DOMINANT_PATTERNS:
-- Strong hierarchy with one primary action per region.
-- Modular cards, panels, tabs, filters, and progressive disclosure.
-- Calm density, consistent spacing, restrained borders and elevation.
-- Responsive layouts that preserve content priority and action order.
+DOMINANT PATTERNS
+- Clear hierarchy with one primary action per surface.
+- Modular cards, lists, tabs, filters, summaries, and status indicators.
+- Restrained color, strong contrast, generous spacing, and low visual noise.
+- Responsive reflow from focused single-column layouts to contextual multi-column layouts.
 
-EMERGING_PATTERNS:
-- Summary-first views with optional detail.
-- Design tokens for adaptable color, spacing, and density.
-- Inline validation, reversible actions, and contextual guidance.
-- User-controlled density and reduced-motion presentation.
+EMERGING PATTERNS
+- Contextual controls positioned beside affected content.
+- Compact filter and command surfaces with complete keyboard access.
+- Inline validation, reversible actions, and persistent settings.
+- Tokenized light, dark, and high-contrast themes.
 
-DEPRECATED_PATTERNS:
-- Deep navigation without location context.
-- Low-contrast supporting text.
-- Stacked modals for routine actions.
-- Decorative motion, excessive gradients, and heavy shadows.
+DEPRECATED PATTERNS
+- Dense dashboards with competing priorities.
+- Decorative effects that weaken hierarchy or contrast.
+- Modal-first flows for routine actions.
+- Hover-only discovery and unlabeled icon controls.
 
-OUTLIER_PATTERNS:
-- Command-style quick actions for expert use.
-- Dense comparison views with persistent filters.
-- Timeline or board layouts for sequence-driven content.
-- Monochrome systems with one high-salience accent.
+OUTLIER PATTERNS
+- Editorial layouts centered on long-form reading.
+- Spatial canvases for relationships or exploration.
+- Highly configurable data views with adjustable density and columns.
 
-EXTRACTED_DNA:
-VISUAL: Neutral canvas, one controlled accent, clear borders, modest elevation, consistent radii, strong type scale.
-INTERACTIONAL: Predictable controls, immediate feedback, progressive disclosure, reversible changes, complete keyboard paths.
-ACCESSIBILITY: WCAG 2.2 AA target, visible focus, semantic structure, non-color status cues, reduced-motion support, minimum 44px targets.
-RESPONSIVE: Fluid content-first breakpoints, stacked narrow layouts, preserved priority, limited horizontal overflow, no fixed-width dependency.
+EXTRACTED VISUAL DNA
+- Neutral foundation, one restrained accent, and explicit semantic colors.
+- 8px spacing logic, medium corner radius, subtle borders, and low elevation.
+- Consistent icon geometry, predictable control heights, and readable density.
+- Hierarchy expressed through scale, weight, whitespace, and position.
 
-CANDIDATE_DOMAINS:
-PLANNING: Organizes goals, tasks, milestones, and status.
-ANALYTICS: Presents metrics, trends, comparisons, and explanations.
-KNOWLEDGE: Supports browsing, finding, reading, and organizing information.
-OPERATIONS: Coordinates repeatable requests, queues, statuses, and exceptions.
-CONFIGURATION: Guides setup, preferences, rules, and reversible changes.
-CATALOG: Supports discovery, filtering, comparison, and selection.
+EXTRACTED INTERACTIONAL DNA
+- One obvious primary action per surface.
+- Safe defaults, reversible changes, and local explanations.
+- Immediate feedback with persistent messaging for consequential states.
+- Selection, filtering, sorting, and navigation retain state predictably.
 
-WEIGHTED_SCORING_MATRIX:
-Weights: Reusability 25, clarity 20, accessibility 15, responsive fit 15, interaction breadth 15, neutrality 10. Scores are 1-5; totals normalized to 100.
-PLANNING: 84
-ANALYTICS: 82
-KNOWLEDGE: 86
-OPERATIONS: 82
-CONFIGURATION: 88
-CATALOG: 82
+EXTRACTED ACCESSIBILITY DNA
+- Strong contrast, semantic structure, visible focus, and full keyboard operation.
+- Status never depends on color alone; pair color with text, icon, or structure.
+- Touch targets are at least 44px where practical.
+- Reduced-motion behavior, descriptive errors, logical reading order, zoom support, and reflow.
 
-SELECTED_DOMAIN: CONFIGURATION.
-SELECTED_DOMAIN_RATIONALE: Highest balanced score; supports hierarchy, disclosure, validation, review, responsive structure, and reusable neutral patterns.
-CYCLE_LOCK: Lock CONFIGURATION and the extracted DNA for this cycle; allow only evidence-backed refinement.
-FALLBACK_RULE: If evidence invalidates CONFIGURATION or lowers its score below 80, switch to KNOWLEDGE; retain shared DNA unless accessibility or responsive evidence requires revision.
+EXTRACTED RESPONSIVE DNA
+- Narrow layouts prioritize one task, one column, and reachable primary actions.
+- Medium layouts introduce split regions only when comprehension improves.
+- Wide layouts support context panels and denser comparison.
+- Content reflows before clipping; tables use horizontal scrolling only when necessary.
+- Breakpoints follow content pressure rather than device labels.
+
+CANDIDATE PRODUCT DOMAINS
+1. Planning workspace — Organizes priorities, sequences, milestones, and progress in one focused surface.
+2. Learning library — Supports discovery, reading, saving, and structured progress across content.
+3. Resource marketplace — Enables browsing, comparison, selection, and management of reusable resources.
+4. Wellness tracker — Presents routines, trends, reminders, and reflective progress without clinical claims.
+5. Finance organizer — Clarifies budgets, records, categories, and trends through transparent summaries.
+6. Operations console — Coordinates queues, statuses, filters, and exception handling across recurring processes.
+
+WEIGHTED SCORING MATRIX
+Weights: clarity 25%, accessibility 20%, responsive fit 20%, reuse potential 20%, distinctiveness 15%; scores 1–5.
+Domain                  Clarity  Access  Responsive  Reuse  Distinct  Weighted
+Planning workspace      5        5       5           5      4         4.80
+Learning library        5        5       4           5      4         4.60
+Resource marketplace    4        4       5           5      4         4.40
+Wellness tracker        4        5       4           4      4         4.20
+Finance organizer       4        5       4           4      3         4.00
+Operations console      4        4       4           5      3         4.00
+
+SELECTED DOMAIN RATIONALE
+Planning workspace ranks highest because it supports reusable information architecture, balances overview with detail, demonstrates responsive behavior, and permits broad accessibility validation without specialized claims.
+
+CYCLE LOCK
+Locked date: 2026-12-12. Locked project id: project-001. Domain and scores remain fixed for this cycle unless new evidence changes the top score by at least 0.30.
+
+FALLBACK RULE
+If the selected domain cannot support a complete, accessible, responsive concept, use Learning library, then Resource marketplace, while preserving the extracted visual and interaction DNA.
