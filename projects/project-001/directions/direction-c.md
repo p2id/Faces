@@ -1,17 +1,17 @@
-POSITIONING
-A transparent resource marketplace that supports confident comparison and selection.
+Positioning:
+Quiet data utility for fast scanning, comparison, and repeatable routines.
 
-PALETTE RATIONALE
-Neutral surfaces with a measured violet accent and explicit semantic colors separate exploration, comparison, and confirmation without urgency.
+Palette rationale:
+White and graphite foundation, cool neutral dividers, and a violet accent reserved for selection and progress; maximizes scanability.
 
-TYPE RATIONALE
-Compact, table-friendly numerals and strong labels support comparison while regular body text keeps explanations readable.
+Type rationale:
+Highly legible sans serif with tabular numerals, compact metadata, and clear weight-based hierarchy.
 
-LAYOUT RULES
-Provide search, filters, comparison cues, and concise item summaries. Preserve filter state, allow density adjustment, and stack result summaries on narrow layouts.
+Layout rules:
+Dense but breathable rows; aligned columns; fixed utility region on wide screens; stacked rows on narrow screens; summaries precede detail.
 
-MOTION INTENT
-Use restrained transitions for filtering, selection, and comparison changes while keeping result position stable where possible.
+Motion intent:
+Minimal movement limited to selection, expansion, and confirmation; prioritize instant feedback and reduced motion.
 
-AVOIDED TRAPS
-Avoid hidden conditions, false scarcity, unstable ordering, ambiguous confirmation, comparison by color alone, and persuasive interface pressure.
+Avoided traps:
+Spreadsheet rigidity, tiny targets, unexplained abbreviations, hidden overflow, and excessive density on small screens.
