@@ -1,28 +1,28 @@
 # Component Inventory and States
-- Shell: default, compact, navigation-collapsed, resized.
-- Header: default, scrolled, focused, overflow-open.
-- Navigation: default, hover, focus, selected, collapsed, disabled.
-- Breadcrumb: default, current, truncated, overflow-expanded.
-- Title: default, with-description, with-actions, loading.
-- Tabs: default, hover, focus, selected, disabled, overflow.
-- Button: default, hover, focus-visible, pressed, disabled, loading, destructive.
-- Icon button: default, hover, focus-visible, pressed, disabled, loading.
-- Text field: empty, filled, hover, focus, invalid, valid, disabled, read-only.
-- Search: empty, filled, focused, loading, no-results, invalid, disabled.
-- Select: closed, hover, focus, open, selected, invalid, disabled.
-- Checkbox: unchecked, checked, indeterminate, focus, disabled, invalid.
-- Radio: unselected, selected, focus, disabled, invalid.
-- Switch: off, on, focus, disabled, pending.
-- Filter chip: default, selected, removable, hover, focus, disabled.
-- Card: default, hover, focus, selected, disabled, loading.
-- Table/list: loading, empty, populated, row-hover, row-focus, row-selected, error.
-- Pagination: default, selected, hover, focus, disabled, compact.
-- Badge: neutral, informative, positive, caution, negative, disabled.
-- Alert: informative, positive, caution, negative, dismissible.
-- Toast: entering, visible, dismissing, positive, caution, negative.
-- Dialog: closed, opening, open, submitting, validation-error, closing.
-- Tooltip: hidden, visible, delayed, dismissed.
-- Skeleton: loading, resolved, failed.
-- Empty state: default, filtered, restricted, action-enabled.
-- Error state: recoverable, persistent, retrying.
-- Divider: horizontal, vertical, compact, expanded.
+| Component | States |
+|---|---|
+| App shell | default, compact navigation, narrow viewport, loading, error |
+| Header | default, active section, action focused, collapsed |
+| Breadcrumb | default, current item, truncated, overflow menu |
+| Page header | default, with actions, loading, error |
+| Button | default, hover, focus-visible, pressed, disabled, loading, destructive |
+| Icon button | default, hover, focus-visible, pressed, disabled, loading |
+| Input | empty, filled, hover, focus, invalid, disabled, read-only |
+| Select | closed, open, selected, hover option, focused option, invalid, disabled |
+| Date control | empty, filled, open, invalid, disabled |
+| Checkbox | unchecked, checked, indeterminate, focus-visible, disabled |
+| Radio group | unselected, selected, focus-visible, disabled, invalid |
+| Tabs | default, active, hover, focus-visible, disabled |
+| Filter bar | default, active filters, expanded, loading, no results |
+| Badge | neutral, positive, caution, negative, informational |
+| Card | default, hover, selected, loading, disabled |
+| Table | loading, populated, sorted, filtered, empty, error, selected row |
+| Pagination | default, first page, last page, disabled control, loading |
+| List row | default, hover, focus-visible, selected, disabled |
+| Modal/dialog | closed, opening, open, submitting, validation error, success, close-confirmation |
+| Toast/banner | informational, success, caution, error, dismissed |
+| Tooltip | hidden, visible, delayed, unavailable |
+| Skeleton | loading, resolved, error fallback |
+| Empty state | default, filtered-empty, first-use, error-recovery |
+
+All components must preserve readable labels, focus visibility, status meaning, and action recovery in every applicable state.
