@@ -1,77 +1,56 @@
-Cycle date: 2026-12-12
-Stable project id: project-001
+Date: 2026-12-14
+Project: project-001
 
-DOMINANT PATTERNS
-- Clear hierarchy with one primary action per surface.
-- Modular cards, lists, tabs, filters, summaries, and status indicators.
-- Restrained color, strong contrast, generous spacing, and low visual noise.
-- Responsive reflow from focused single-column layouts to contextual multi-column layouts.
+Dominant patterns:
+- Clear hierarchy, restrained surfaces, compact cards, persistent primary action, and progressive disclosure.
+- Neutral base palette with one controlled accent and high-contrast states.
+- Responsive single-column flow expanding to structured multi-column layouts.
 
-EMERGING PATTERNS
-- Contextual controls positioned beside affected content.
-- Compact filter and command surfaces with complete keyboard access.
-- Inline validation, reversible actions, and persistent settings.
-- Tokenized light, dark, and high-contrast themes.
+Emerging patterns:
+- Contextual panels that reveal detail without full navigation.
+- Tokenized spacing, type, color, radius, and motion for consistent adaptation.
+- Preference-aware density, contrast, and reduced-motion presentation.
 
-DEPRECATED PATTERNS
-- Dense dashboards with competing priorities.
-- Decorative effects that weaken hierarchy or contrast.
-- Modal-first flows for routine actions.
-- Hover-only discovery and unlabeled icon controls.
+Deprecated patterns:
+- Dense undifferentiated dashboards, ornamental gradients, excessive modal stacking, ambiguous icon-only actions, and hover-only critical information.
 
-OUTLIER PATTERNS
-- Editorial layouts centered on long-form reading.
-- Spatial canvases for relationships or exploration.
-- Highly configurable data views with adjustable density and columns.
+Outlier patterns:
+- Editorial asymmetry, oversized numeric emphasis, monochrome interfaces with one vivid state color, and timeline-based navigation.
 
-EXTRACTED VISUAL DNA
-- Neutral foundation, one restrained accent, and explicit semantic colors.
-- 8px spacing logic, medium corner radius, subtle borders, and low elevation.
-- Consistent icon geometry, predictable control heights, and readable density.
-- Hierarchy expressed through scale, weight, whitespace, and position.
+Visual DNA:
+- Calm neutral surfaces; one semantic accent; moderate radius; thin borders; shallow elevation; compact iconography; strong typographic scale; generous grouping space.
 
-EXTRACTED INTERACTIONAL DNA
-- One obvious primary action per surface.
-- Safe defaults, reversible changes, and local explanations.
-- Immediate feedback with persistent messaging for consequential states.
-- Selection, filtering, sorting, and navigation retain state predictably.
+Interactional DNA:
+- Predictable primary action placement; visible state feedback; reversible changes; inline validation; progressive disclosure; keyboard-complete controls; no essential hover dependency.
 
-EXTRACTED ACCESSIBILITY DNA
-- Strong contrast, semantic structure, visible focus, and full keyboard operation.
-- Status never depends on color alone; pair color with text, icon, or structure.
-- Touch targets are at least 44px where practical.
-- Reduced-motion behavior, descriptive errors, logical reading order, zoom support, and reflow.
+Accessibility DNA:
+- WCAG-aligned contrast; visible focus; semantic headings and labels; logical tab order; target sizes of at least 44px; non-color state cues; reduced-motion option; readable default density.
 
-EXTRACTED RESPONSIVE DNA
-- Narrow layouts prioritize one task, one column, and reachable primary actions.
-- Medium layouts introduce split regions only when comprehension improves.
-- Wide layouts support context panels and denser comparison.
-- Content reflows before clipping; tables use horizontal scrolling only when necessary.
-- Breakpoints follow content pressure rather than device labels.
+Responsive DNA:
+- Content-first reflow; fluid spacing; breakpoint-based column changes; persistent essentials; stacked controls on narrow widths; minimum readable line length; no horizontal scrolling for core content.
 
-CANDIDATE PRODUCT DOMAINS
-1. Planning workspace — Organizes priorities, sequences, milestones, and progress in one focused surface.
-2. Learning library — Supports discovery, reading, saving, and structured progress across content.
-3. Resource marketplace — Enables browsing, comparison, selection, and management of reusable resources.
-4. Wellness tracker — Presents routines, trends, reminders, and reflective progress without clinical claims.
-5. Finance organizer — Clarifies budgets, records, categories, and trends through transparent summaries.
-6. Operations console — Coordinates queues, statuses, filters, and exception handling across recurring processes.
+Candidate product domains:
+1. Planning workspace — organizes schedules, priorities, and structured work items.
+2. Learning library — supports discovery, progression, and reference of educational content.
+3. Wellness tracker — presents routines, measurements, and trend summaries without clinical claims.
+4. Finance organizer — structures budgets, transactions, and planning views without advisory claims.
+5. Travel planner — consolidates itineraries, reservations, and location-based planning.
+6. Media catalog — supports browsing, saving, filtering, and collection management.
 
-WEIGHTED SCORING MATRIX
-Weights: clarity 25%, accessibility 20%, responsive fit 20%, reuse potential 20%, distinctiveness 15%; scores 1–5.
-Domain                  Clarity  Access  Responsive  Reuse  Distinct  Weighted
-Planning workspace      5        5       5           5      4         4.80
-Learning library        5        5       4           5      4         4.60
-Resource marketplace    4        4       5           5      4         4.40
-Wellness tracker        4        5       4           4      4         4.20
-Finance organizer       4        5       4           4      3         4.00
-Operations console      4        4       4           5      3         4.00
+Weighted scoring matrix (0–5; weights total 100):
+Criteria: Clarity 25, Reusability 20, Accessibility 20, Responsive fit 15, Visual distinctiveness 10, Content neutrality 10.
+Planning workspace: 5,5,5,5,4,5 = 4.85
+Learning library: 5,5,5,5,4,5 = 4.85
+Wellness tracker: 4,4,5,5,4,3 = 4.20
+Finance organizer: 4,4,4,4,4,4 = 4.00
+Travel planner: 4,4,4,5,5,4 = 4.20
+Media catalog: 4,5,4,5,5,5 = 4.55
 
-SELECTED DOMAIN RATIONALE
-Planning workspace ranks highest because it supports reusable information architecture, balances overview with detail, demonstrates responsive behavior, and permits broad accessibility validation without specialized claims.
+Selected domain rationale:
+Planning workspace is selected because it best exposes reusable hierarchy, status, filtering, responsive composition, and accessibility patterns while remaining neutral across contexts.
 
-CYCLE LOCK
-Locked date: 2026-12-12. Locked project id: project-001. Domain and scores remain fixed for this cycle unless new evidence changes the top score by at least 0.30.
+Cycle lock:
+Date 2026-12-14; project-001; selected domain: Planning workspace; visual system: restrained neutral surfaces plus one semantic accent.
 
-FALLBACK RULE
-If the selected domain cannot support a complete, accessible, responsive concept, use Learning library, then Resource marketplace, while preserving the extracted visual and interaction DNA.
+Fallback rule:
+If planning content cannot support the required hierarchy or responsive states, use Media catalog while retaining the same tokens, accessibility rules, and interaction principles.
