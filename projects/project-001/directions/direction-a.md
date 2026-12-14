@@ -1,17 +1,17 @@
-POSITIONING
-A focused planning workspace that converts complex priorities into clear, actionable sequences.
+Positioning:
+Calm operational clarity for structured planning with low cognitive load.
 
-PALETTE RATIONALE
-Warm neutral surfaces, charcoal text, muted blue accent, and restrained semantic colors create focus without urgency or noise.
+Palette rationale:
+Warm off-white base, charcoal text, cool gray surfaces, and a muted blue accent; supports focus, hierarchy, and non-alarming state emphasis.
 
-TYPE RATIONALE
-A legible sans-serif system with clear numerals, compact headings, and comfortable body leading supports scanning and sustained reading.
+Type rationale:
+Neutral sans serif with strong numeral clarity, compact labels, and a moderate display-to-body contrast.
 
-LAYOUT RULES
-Use a clear title, one primary action, summary information, then prioritized work. Use a responsive grid; move secondary panels below primary content on narrow layouts.
+Layout rules:
+Persistent top context; two-column desktop frame; single-column narrow frame; summary strip above content; cards grouped by priority; primary action remains visually dominant.
 
-MOTION INTENT
-Use short fades and positional transitions to confirm state, reveal context, and preserve spatial continuity. Respect reduced-motion settings.
+Motion intent:
+Short opacity and position transitions for state changes; no decorative loops; respect reduced-motion settings.
 
-AVOIDED TRAPS
-Avoid dashboard overload, ambiguous priority, excessive badges, modal-heavy editing, color-only status, and decorative motion.
+Avoided traps:
+Dashboard clutter, excessive badges, competing primary actions, low-contrast secondary text, and modal-first flows.
