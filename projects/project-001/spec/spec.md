@@ -1,31 +1,35 @@
 # Product Experience Specification
 - Project: project-001
-- Date: 2026-12-12
-- Scope: generic, neutral, reusable product interface.
+- Date: 2026-12-14
+- Purpose: Neutral, reusable interface for viewing, filtering, editing, and confirming structured product data.
 
 ## Surfaces
-- Workspace: overview, search, filters, results, detail preview.
-- Configuration: preferences and display settings.
-- Overlay: dialog, menu, tooltip, alert, toast.
-- Compact: stacked content, collapsed navigation, touch controls.
+1. Overview surface: summary metrics, recent status changes, primary actions.
+2. Collection surface: searchable and filterable records with sorting and pagination.
+3. Detail surface: record summary, attributes, activity, and related actions.
+4. Edit surface: validated form for updating structured values.
+5. Feedback surface: confirmation, warning, error, empty, loading, and offline states.
 
 ## Sections
-1. Shell: header, navigation, breadcrumb, title.
-2. Controls: search, filters, sort, primary action.
-3. Content: cards or table/list, status, pagination.
-4. Detail: summary, metadata, related content, actions.
-5. Feedback: loading, empty, error, success, confirmation.
+- Global header: product label, section navigation, contextual actions.
+- Page header: title, description, breadcrumb, primary and secondary actions.
+- Summary: metric cards such as “12 active items”, “3 pending reviews”.
+- Filters: search field, status selector, date range, clear-all action.
+- Content: table or card list with labels, values, status, and row actions.
+- Detail: key-value groups, status badge, metadata, action bar.
+- Form: labeled controls, helper text, validation messages, save and cancel actions.
+- Feedback: inline messages, banners, dialogs, toast confirmations.
+- Footer: pagination, result count, legal or help links where applicable.
 
 ## Real content examples
-- Title: “Workspace overview”
-- Search: “Search items”
-- Filters: “Status”, “Category”, “Updated”
-- Values: “Active”, “Paused”, “Archived”
-- Actions: “Create item”, “Export”, “Archive”
-- Empty: “No items match these filters.”
-- Error: “Content could not be loaded. Try again.”
-- Confirmation: “Archive this item?”
-- Confirmation detail: “Archived items remain available in the archive.”
-- Columns: “Name”, “Status”, “Category”, “Updated”
-- Pagination: “Showing 1–20 of 86”
-- Success: “Item archived.”
+- Page title: “Items”
+- Description: “Review current items and update their status.”
+- Search placeholder: “Search items”
+- Filter label: “Status”
+- Status options: “All”, “Active”, “Pending”, “Archived”
+- Empty message: “No items match the selected filters.”
+- Error message: “Items could not be loaded. Try again.”
+- Confirmation dialog: “Archive this item? Archived items remain available in history.”
+- Success message: “Item updated.”
+- Table columns: “Name”, “Status”, “Updated”, “Actions”
+- Action labels: “View details”, “Edit”, “Archive”, “Save”, “Cancel”
