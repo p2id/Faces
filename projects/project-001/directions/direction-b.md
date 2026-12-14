@@ -1,17 +1,17 @@
-POSITIONING
-A structured learning library that makes discovery, progress, and return visits simple and dependable.
+Positioning:
+Editorial organization for discovery, comparison, and deliberate selection.
 
-PALETTE RATIONALE
-Cool off-white surfaces, deep ink, muted teal, and soft semantic accents support concentration and distinguish progress without pressure.
+Palette rationale:
+Soft stone background, near-black type, pale tinted panels, and a restrained amber accent; creates warmth without visual noise.
 
-TYPE RATIONALE
-Readable proportions, generous line height, and clear hierarchy support long-form comprehension while compact labels preserve navigational clarity.
+Type rationale:
+Readable grotesk body text with a slightly expressive display weight for section landmarks; maintain stable line lengths.
 
-LAYOUT RULES
-Lead with search or browse intent, followed by categories, saved items, and progress. Use consistent metadata; collapse to one readable column on narrow layouts.
+Layout rules:
+Asymmetric lead panel; flexible card grid; filter controls grouped near content; detail view preserves navigation context; narrow layouts stack by priority.
 
-MOTION INTENT
-Use subtle loading placeholders, gentle expand-and-collapse transitions, and quiet progress updates that do not interrupt reading.
+Motion intent:
+Gentle shared transitions between list and detail states; subtle reveal for secondary information; all motion optional.
 
-AVOIDED TRAPS
-Avoid autoplay, engagement pressure, cluttered recommendation walls, tiny metadata, low-contrast secondary text, and progress shown only through color.
+Avoided traps:
+Magazine-like ambiguity, oversized decorative type, hidden filters, unpredictable card heights, and color-only categorization.
