@@ -1,7 +1,7 @@
-SUPPORTING EVIDENCE SUMMARY
-- Common product patterns favor clear hierarchy, modular content, restrained palettes, progressive disclosure, and responsive reflow.
-- Accessibility guidance favors persistent focus, semantic structure, non-color status cues, adequate targets, reduced motion, and readable contrast.
-- Interaction guidance favors immediate feedback, reversible decisions, visible state, and controls adjacent to affected content.
-- Responsive guidance favors content-led breakpoints, narrow-layout prioritization, flexible density, and avoidance of clipping or hover dependence.
-- Comparative scoring places Planning workspace first across clarity, accessibility, responsive fit, reuse potential, and distinctiveness.
-- Evidence is directional design guidance for this cycle and does not assert facts about any specific product or context.
+Supporting evidence summary:
+- Common interface practice favors visible hierarchy, restrained decoration, progressive disclosure, and explicit state feedback.
+- Reusable systems benefit from tokenized values, semantic colors, responsive reflow, and consistent control placement.
+- Accessibility quality is strengthened by contrast, focus visibility, semantic structure, non-color cues, adequate targets, and reduced-motion support.
+- Planning workspace scores highest for cross-domain reuse and demonstrates list, card, filter, status, summary, and detail compositions without specialized assumptions.
+- Media catalog is the validated fallback because it preserves browsing, grouping, filtering, and responsive collection patterns.
+- No backend, identity, entity, tool, or human-imagery assumptions are required.
