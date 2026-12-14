@@ -1,11 +1,11 @@
-SELECTED DIRECTION
-Direction A: Planning workspace.
+Selected direction:
+Direction A — Calm operational clarity.
 
-SELECTION BASIS
-Direction A matches the locked domain, offers the most reusable structure, demonstrates the clearest responsive transformation, and supports accessible prioritization without specialized claims.
+Selection rationale:
+Best balance of neutrality, accessibility, responsive adaptability, and reusable planning structures. It supports compact and complete product surfaces without relying on specialized imagery, decorative complexity, or domain-specific assumptions.
 
-IMPLEMENTATION PRIORITY
-1. Define hierarchy, spacing, type, and semantic color tokens.
-2. Cover overview, prioritized list, detail, empty, loading, and error states.
-3. Validate keyboard flow, focus visibility, contrast, zoom, reflow, target size, and reduced motion.
-4. Confirm narrow-to-wide composition before adding secondary features.
+Implementation lock:
+Use Direction A palette, type hierarchy, layout rules, and motion limits. Borrow Direction B’s flexible card grouping only where it improves discovery. Preserve Direction C’s numeric alignment for summaries.
+
+Acceptance checks:
+Clear primary action; visible focus; non-color state cues; readable narrow layout; reduced-motion behavior; no essential hidden interaction; no ornamental content required.
