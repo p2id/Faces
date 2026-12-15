@@ -1,35 +1,36 @@
-# Product Experience Specification
-- Project: project-001
-- Date: 2026-12-14
-- Purpose: Neutral, reusable interface for viewing, filtering, editing, and confirming structured product data.
+# Product experience specification
+Date: 2026-12-15
+Project: project-001
 
 ## Surfaces
-1. Overview surface: summary metrics, recent status changes, primary actions.
-2. Collection surface: searchable and filterable records with sorting and pagination.
-3. Detail surface: record summary, attributes, activity, and related actions.
-4. Edit surface: validated form for updating structured values.
-5. Feedback surface: confirmation, warning, error, empty, loading, and offline states.
+- Workspace: overview, controls, results, detail.
+- Dialog: create, edit, archive confirmation.
+- Feedback: inline messages, banners, toasts, empty and error states.
+- Narrow layout: stacked content with persistent primary action.
 
 ## Sections
-- Global header: product label, section navigation, contextual actions.
-- Page header: title, description, breadcrumb, primary and secondary actions.
-- Summary: metric cards such as “12 active items”, “3 pending reviews”.
-- Filters: search field, status selector, date range, clear-all action.
-- Content: table or card list with labels, values, status, and row actions.
-- Detail: key-value groups, status badge, metadata, action bar.
-- Form: labeled controls, helper text, validation messages, save and cancel actions.
-- Feedback: inline messages, banners, dialogs, toast confirmations.
-- Footer: pagination, result count, legal or help links where applicable.
+1. Header: product label, page title, utility actions.
+2. Summary: heading, description, metrics.
+3. Controls: search, filters, sort, view switcher.
+4. Results: cards or table with status and actions.
+5. Detail: selected item summary and attributes.
+6. Actions: primary, secondary, destructive.
+7. Feedback: loading, empty, success, warning, error.
 
 ## Real content examples
-- Page title: “Items”
-- Description: “Review current items and update their status.”
-- Search placeholder: “Search items”
-- Filter label: “Status”
-- Status options: “All”, “Active”, “Pending”, “Archived”
-- Empty message: “No items match the selected filters.”
-- Error message: “Items could not be loaded. Try again.”
-- Confirmation dialog: “Archive this item? Archived items remain available in history.”
-- Success message: “Item updated.”
-- Table columns: “Name”, “Status”, “Updated”, “Actions”
-- Action labels: “View details”, “Edit”, “Archive”, “Save”, “Cancel”
+- Title: “Overview”
+- Description: “Review current items and update their details.”
+- Search: “Search items”
+- Filter: “Status”; values “All”, “Active”, “Paused”, “Archived”
+- Metrics: “Total items”, “Active items”, “Updated today”
+- Items: “Quarterly planning”, “Release checklist”, “Content review”
+- Actions: “Create item”, “Export view”, “Archive item”
+- Empty: “No items match these filters.”
+- Error: “We couldn’t load this view. Try again.”
+- Confirmation: “Archive this item? Archived items remain available in the archive.”
+
+## Content rules
+- Use concise sentence case and explicit labels.
+- Preserve entered values after validation errors.
+- Explain destructive consequences before confirmation.
+- Use neutral, factual feedback without urgency or blame.
