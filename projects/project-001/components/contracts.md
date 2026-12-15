@@ -1,48 +1,57 @@
-# Component Contracts
-- Button
-  - Anatomy: label, optional icon, optional loading indicator.
-  - Variants: primary, secondary, quiet, destructive, icon-only.
-  - States: default, hover, focus-visible, pressed, disabled, loading.
-  - Usage: one primary action per region; label states the result.
-  - Anti-patterns: vague labels, unnamed icon-only controls, low-contrast disabled text.
-  - Accessibility: native button, visible focus, busy state, 44px target.
+# Component contracts
 
-- Field
-  - Anatomy: label, control, hint, validation message.
-  - Variants: text, search, select, checkbox, radio, switch.
-  - States: empty, filled, focused, invalid, valid, disabled, read-only.
-  - Usage: persistent label; link hint and error to the control.
-  - Anti-patterns: placeholder-only labels, color-only validation, unexpected changes.
-  - Accessibility: programmatic name, descriptions, keyboard operation, clear errors.
+## Button
+Anatomy: label, optional icon, focus ring, optional progress indicator.
+Variants: primary, secondary, tertiary, destructive, icon-with-label.
+States: default, hover, pressed, focus-visible, disabled, loading, success, destructive.
+Usage: use one primary action per region; use clear verbs.
+Anti-patterns: unnamed icon-only controls, vague labels, competing primary actions.
+Accessibility: native button semantics, 44px target, visible focus, announced loading status.
 
-- Card
-  - Anatomy: container, heading, supporting content, optional action.
-  - Variants: plain, interactive, selected, outlined.
-  - States: default, hover, focus, selected, disabled, loading.
-  - Usage: group related information; make the whole card interactive only when useful.
-  - Anti-patterns: competing nested links, decorative overload, hidden critical content.
-  - Accessibility: meaningful heading, logical order, visible focus.
+## Form field
+Anatomy: label, control, hint, error, required indicator.
+Variants: text, search, number, textarea, select.
+States: empty, focused, filled, invalid, valid, disabled, read-only.
+Usage: place labels above controls; keep errors near their fields.
+Anti-patterns: placeholder-only labels, color-only errors, unexpected value clearing.
+Accessibility: programmatic label and description, error association, keyboard operation.
 
-- Table/List
-  - Anatomy: caption, controls, headers, rows/items, status, pagination.
-  - Variants: table, compact table, list, stacked mobile list.
-  - States: loading, empty, populated, selected, error, no-results.
-  - Usage: tables for comparison; lists for independent records.
-  - Anti-patterns: layout tables, truncated essential values, inaccessible row actions.
-  - Accessibility: headers and relationships, keyboard actions, announced result count.
+## Card
+Anatomy: heading, metadata, content, status, action area.
+Variants: standard, selectable, compact, loading.
+States: default, hover, selected, focus-visible, disabled, loading.
+Usage: make selectable cards one coherent target.
+Anti-patterns: conflicting nested targets, decoration-heavy layouts, hidden essential content.
+Accessibility: semantic heading, accessible name, keyboard selection, non-color selection cue.
 
-- Dialog
-  - Anatomy: backdrop, title, content, actions, close control.
-  - Variants: confirmation, form, informational.
-  - States: closed, opening, open, submitting, validation-error, closing.
-  - Usage: interrupt only for focused decisions or tasks.
-  - Anti-patterns: nested dialogs, destructive default action, lost entered data.
-  - Accessibility: labelled dialog, focus trap, escape support, focus restoration.
+## Table
+Anatomy: caption or heading, column headers, rows, cells, status, pagination.
+Variants: compact, standard, responsive-card.
+States: loading, populated, empty, error, row-hover, row-selected, sortable.
+Usage: use for comparable structured values.
+Anti-patterns: layout tables, unlabeled icon columns, hidden critical narrow-screen values.
+Accessibility: table semantics, sort state, selection announcement, labeled responsive alternative.
 
-- Feedback
-  - Anatomy: status indicator or text, message, optional action, dismiss control.
-  - Variants: inline, alert, toast, empty, error, loading.
-  - States: entering, visible, retrying, dismissed, resolved.
-  - Usage: explain status and next step; preserve context.
-  - Anti-patterns: unexplained spinners, auto-dismissed errors, color-only meaning.
-  - Accessibility: suitable live-region priority and text equivalents.
+## Dialog
+Anatomy: title, description, content, actions, close control.
+Variants: confirmation, form, informational.
+States: closed, opening, open, submitting, success, error.
+Usage: use for focused decisions or short tasks.
+Anti-patterns: dialogs for simple navigation, stacked dialogs, unexplained destructive actions.
+Accessibility: named dialog, focus containment and restoration, Escape support, clear actions.
+
+## Toast
+Anatomy: status icon, message, optional action, dismiss control.
+Variants: success, info, warning, error.
+States: entering, visible, dismissing, action-available.
+Usage: provide concise supplemental feedback; duplicate durable status in-page.
+Anti-patterns: auto-dismissed critical errors, toast-only validation, excessive stacking.
+Accessibility: suitable status or alert semantics, readable duration, dismissible content.
+
+## Tabs
+Anatomy: tab list, tab, selected indicator, tab panel.
+Variants: standard, compact.
+States: default, selected, hover, focus-visible, disabled.
+Usage: use for peer views with stable labels.
+Anti-patterns: using tabs as a stepper, unexplained icons, contextless panels.
+Accessibility: tablist, tab, tabpanel semantics; selected state; arrow-key navigation.
