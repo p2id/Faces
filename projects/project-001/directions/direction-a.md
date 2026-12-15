@@ -1,17 +1,6 @@
-Positioning:
-Calm operational clarity for structured planning with low cognitive load.
-
-Palette rationale:
-Warm off-white base, charcoal text, cool gray surfaces, and a muted blue accent; supports focus, hierarchy, and non-alarming state emphasis.
-
-Type rationale:
-Neutral sans serif with strong numeral clarity, compact labels, and a moderate display-to-body contrast.
-
-Layout rules:
-Persistent top context; two-column desktop frame; single-column narrow frame; summary strip above content; cards grouped by priority; primary action remains visually dominant.
-
-Motion intent:
-Short opacity and position transitions for state changes; no decorative loops; respect reduced-motion settings.
-
-Avoided traps:
-Dashboard clutter, excessive badges, competing primary actions, low-contrast secondary text, and modal-first flows.
+Positioning: Calm, precise, and information-first; optimized for scanning, comparison, and confident next actions.
+Palette rationale: Warm-neutral background, near-white surfaces, charcoal text, slate secondary text, and one restrained blue accent; semantic colors pair with labels or icons.
+Type rationale: Neutral sans-serif with strong numeral clarity, moderate x-height, tabular-number support, and three clear size tiers.
+Layout rules: Persistent top context, optional navigation rail, 12-column desktop grid, 8-point spacing, compact cards, aligned metric baselines, stacked mobile sections.
+Motion intent: Short opacity and position transitions for state changes; no decorative motion; reduced-motion mode removes travel.
+Avoided traps: Dashboard clutter, excessive color, meaningless chart decoration, hidden filters, ambiguous icon actions, and irreversible actions without review.
