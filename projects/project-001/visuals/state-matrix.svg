@@ -1,15 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-label="Generic interface state matrix">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-label="Generic interface state matrix">
 <title>Generic interface state matrix</title>
-<g font-family="system-ui,sans-serif" font-size="14" fill="#0f172a" stroke="#334155" stroke-width="1">
-<rect x="20" y="20" width="860" height="320" fill="#fff"/><rect x="20" y="20" width="860" height="42" fill="#e2e8f0"/>
-<path d="M190 20v320M328 20v320M490 20v320M670 20v320M20 62h860M20 118h860M20 174h860M20 230h860M20 286h860"/>
-<text x="36" y="47">Surface</text><text x="208" y="47">Loading</text><text x="346" y="47">Empty</text><text x="508" y="47">Ready</text><text x="688" y="47">Recovery</text>
-<text x="36" y="98">Overview</text><text x="208" y="98">Placeholder</text><text x="346" y="98">Guidance</text><text x="508" y="98">Summary</text><text x="688" y="98">Retry</text>
-<text x="36" y="154">Collection</text><text x="208" y="154">Reserved rows</text><text x="346" y="154">No results</text><text x="508" y="154">Grouped rows</text><text x="688" y="154">Inline repair</text>
-<text x="36" y="210">Detail</text><text x="208" y="210">Reserved frame</text><text x="346" y="210">Unavailable</text><text x="508" y="210">Content</text><text x="688" y="210">Next action</text>
-<text x="36" y="266">Form</text><text x="208" y="266">Disabled action</text><text x="346" y="266">Prompt</text><text x="508" y="266">Validated</text><text x="688" y="266">Field repair</text>
-<text x="36" y="322">Feedback</text><text x="208" y="322">Pending cue</text><text x="346" y="322">Not applicable</text><text x="508" y="322">Confirmation</text><text x="688" y="322">Specific guidance</text>
+<rect width="900" height="430" fill="#fff"/>
+<g stroke="#9da8b5" fill="none"><path d="M30 30H870M30 90H870M30 170H870M30 250H870M30 330H870M30 410H870"/><path d="M30 30V410M210 30V410M390 30V410M570 30V410M750 30V410M870 30V410"/></g>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#263241">
+<text x="48" y="66">State</text><text x="230" y="66">Cue</text><text x="410" y="66">Response</text><text x="590" y="66">Exit</text><text x="770" y="66">Gate</text>
+<text x="48" y="126">Initial</text><text x="230" y="126">Stable shell</text><text x="410" y="126">Show next action</text><text x="590" y="126">Action selected</text><text x="770" y="126">A</text>
+<text x="48" y="206">Loading</text><text x="230" y="206">Reserved space</text><text x="410" y="206">Preserve context</text><text x="590" y="206">Content available</text><text x="770" y="206">B</text>
+<text x="48" y="286">Empty</text><text x="230" y="286">Useful explanation</text><text x="410" y="286">Offer recovery</text><text x="590" y="286">Input or retry</text><text x="770" y="286">C</text>
+<text x="48" y="366">Error</text><text x="230" y="366">Specific message</text><text x="410" y="366">Protect progress</text><text x="590" y="366">Recovery succeeds</text><text x="770" y="366">D</text>
 </g></svg>
-Representation rationale: A shared state vocabulary prevents success-only specifications and makes behavior consistent across surfaces.
-Quality gates: Every surface has loading, empty, ready, and recovery treatment; messages are concise, specific, non-blaming, and actionable.
-Repository path intent: /projects/project-001/sections/e/state-matrix.svg
+Rationale: Explicit non-default states make behavior testable and prevent dead ends. Gates: cue, response, exit condition, readable status, recovery path, and consistent naming for every state. Path intent: /projects/project-001/sections/e/state-matrix.svg. Publishing: update with each interaction or validation change.
