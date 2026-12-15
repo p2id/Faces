@@ -1,44 +1,41 @@
-# Anatomy and Composition
-- Shell: header, navigation, main landmark; navigation collapses at xs/sm.
-- Header: product label, page context, utility actions; keep the primary task visible.
-- Navigation: grouped links, selected indicator, collapse control; preserve context.
-- Toolbar: search, filters, sort, primary action; wrap before clipping.
-- Field: label, control, hint, validation message.
-- Button: label first; icon supports meaning; loading does not replace the label.
-- Card: heading, summary, metadata, action; consistent padding and hierarchy.
-- Table: caption, headers, rows, status, pagination; stack records below md.
-- Badge: short status label; add text when meaning is not obvious.
-- Alert/Toast: status, message, optional action, dismiss control.
-- Dialog: title, concise explanation, focused controls, explicit actions.
-- Empty/Error: condition, explanation, safe next action; avoid ambiguity.
+# Interface anatomy and usage
 
-## Variants
-- Density: comfortable, compact.
-- Content: short, standard, expanded.
-- Surface: flat, outlined, raised.
-- Interaction: static, interactive, selected, disabled.
-- Feedback: inline, persistent, transient.
+## Shell
+Anatomy: page frame, header, navigation, main, optional complementary panel, feedback layer.
+Variants: full navigation, compact navigation, narrow layout.
+States: default, loading, offline, error.
+Usage: establish hierarchy and preserve the primary task.
+Anti-patterns: competing titles, hidden primary actions, loading layout shifts.
+Accessibility: landmarks, skip link, logical order, persistent focus.
 
-## States
-- Rest, hover, focus-visible, pressed, selected, loading, valid, invalid, disabled, empty, error, resolved.
+## Workspace
+Anatomy: heading, description, metrics, controls, results, detail.
+Variants: list, grid, split, single-column.
+States: populated, filtered, empty, loading, error.
+Usage: group related information and expose the next useful action.
+Anti-patterns: unexplained abbreviations, silent updates, excessive density.
+Accessibility: heading hierarchy, labeled regions, status announcements, keyboard-complete operation.
 
-## Usage
-- Use spacing, typography, and contrast to establish hierarchy.
-- Keep one dominant action per region.
-- Progressively disclose advanced filters and low-frequency details.
-- Preserve content order across responsive layouts.
-- Prefer text labels over symbol-only controls.
+## Controls
+Anatomy: search, filters, sort, view switcher, reset.
+Variants: inline, stacked, compact.
+States: empty, active, open, disabled, loading, invalid.
+Usage: place controls near the results they affect.
+Anti-patterns: hidden active filters, silent content changes, ambiguous reset scope.
+Accessibility: visible labels, expanded and selected states, clear keyboard order, non-color activity cues.
 
-## Anti-patterns
-- Do not rely on color, position, animation, or shape alone.
-- Do not combine unrelated actions into one control.
-- Do not truncate essential labels, statuses, errors, or values.
-- Do not use placeholder text as the only instruction.
-- Do not use decorative motion, auto-advancing content, or inaccessible overlays.
+## Results
+Anatomy: result count, cards or table, selection cue, pagination or load control.
+Variants: card collection, table, responsive list.
+States: loading, populated, empty, filtered-empty, error, selected.
+Usage: preserve stable ordering and concise metadata.
+Anti-patterns: unrecoverable infinite loading, duplicated actions, ambiguous selection.
+Accessibility: semantic collection/table structure, result announcements, descriptive names, preserved focus.
 
-## Accessibility
-- Give each landmark, heading, control, status, and dialog a meaningful name or relationship.
-- Keep keyboard focus visible and predictable.
-- Expose state changes programmatically and announce material updates.
-- Support 320px width, 200% zoom, and reduced-motion settings.
-- Maintain 44×44px touch targets with adequate separation.
+## Feedback
+Anatomy: message, severity, recovery action, optional dismiss control.
+Variants: inline, page-level, toast, dialog.
+States: informational, warning, error, success, retrying, resolved.
+Usage: state what happened, affected scope, and next action.
+Anti-patterns: blame-oriented language, unexplained codes, disappearing recovery actions.
+Accessibility: suitable live-region priority, sufficient contrast, text alternatives, persistent critical information.
