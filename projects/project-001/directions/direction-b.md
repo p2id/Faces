@@ -1,17 +1,6 @@
-Positioning:
-Editorial organization for discovery, comparison, and deliberate selection.
-
-Palette rationale:
-Soft stone background, near-black type, pale tinted panels, and a restrained amber accent; creates warmth without visual noise.
-
-Type rationale:
-Readable grotesk body text with a slightly expressive display weight for section landmarks; maintain stable line lengths.
-
-Layout rules:
-Asymmetric lead panel; flexible card grid; filter controls grouped near content; detail view preserves navigation context; narrow layouts stack by priority.
-
-Motion intent:
-Gentle shared transitions between list and detail states; subtle reveal for secondary information; all motion optional.
-
-Avoided traps:
-Magazine-like ambiguity, oversized decorative type, hidden filters, unpredictable card heights, and color-only categorization.
+Positioning: Flexible and structured; optimized for organizing related information across views and detail levels.
+Palette rationale: Cool-neutral base with one muted teal or violet accent; borders and surface shifts establish grouping; semantic colors remain status-only.
+Type rationale: Legible sans-serif with generous line height, clear weight contrast, and distinct numeric and label styles.
+Layout rules: Resizable primary region with contextual side panel, grouped sections, persistent filter summary, collapse below tablet width, tables converted to labeled records where required.
+Motion intent: Panel expansion, filtering, and reordering use restrained spatial transitions; every state remains understandable without motion.
+Avoided traps: Overloaded side panels, drag-only operations, hidden hierarchy, small hit areas, and hover-dependent information.
