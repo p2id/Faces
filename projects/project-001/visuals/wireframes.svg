@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" role="img" aria-label="Generic product interface wireframes">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-label="Generic product interface wireframes">
 <title>Generic product interface wireframes</title>
-<g fill="#f8fafc" stroke="#334155" stroke-width="2">
-<rect x="24" y="24" width="280" height="472" rx="12"/><rect x="328" y="24" width="280" height="472" rx="12"/><rect x="632" y="24" width="304" height="472" rx="12"/>
-</g><g fill="none" stroke="#64748b" stroke-width="2">
-<rect x="48" y="64" width="232" height="40" rx="6"/><rect x="48" y="128" width="232" height="100" rx="8"/><rect x="48" y="248" width="108" height="84" rx="8"/><rect x="172" y="248" width="108" height="84" rx="8"/>
-<rect x="352" y="64" width="232" height="40" rx="6"/><rect x="352" y="128" width="232" height="64" rx="8"/><rect x="352" y="208" width="232" height="64" rx="8"/><rect x="352" y="296" width="232" height="42" rx="6"/>
-<rect x="656" y="64" width="256" height="40" rx="6"/><rect x="656" y="128" width="256" height="172" rx="8"/><rect x="656" y="328" width="120" height="42" rx="6"/><rect x="792" y="328" width="120" height="42" rx="6"/>
-</g><g font-family="system-ui,sans-serif" font-size="16" fill="#0f172a">
-<text x="48" y="50">Overview</text><text x="352" y="50">Collection</text><text x="656" y="50">Detail</text>
-</g></svg>
-Representation rationale: Three neutral views establish overview, collection, and detail hierarchy. Blocks show structure without committing to domain content or visual decoration.
-Quality gates: Check hierarchy, focus visibility, keyboard order, target sizing, overflow, and loading, empty, ready, error, and confirmation coverage.
-Repository path intent: /projects/project-001/sections/e/wireframes.svg
+<rect width="960" height="560" fill="#f7f8fa"/>
+<g fill="#fff" stroke="#b8c0cc">
+<rect x="32" y="32" width="280" height="496" rx="12"/><rect x="340" y="32" width="280" height="496" rx="12"/><rect x="648" y="32" width="280" height="496" rx="12"/>
+</g>
+<g fill="#dce2ea">
+<rect x="56" y="56" width="232" height="32" rx="6"/><rect x="56" y="112" width="232" height="112" rx="8"/><rect x="56" y="248" width="108" height="96" rx="8"/><rect x="180" y="248" width="108" height="96" rx="8"/><rect x="56" y="368" width="232" height="44" rx="6"/><rect x="56" y="432" width="152" height="40" rx="6"/>
+<rect x="364" y="56" width="232" height="32" rx="6"/><rect x="364" y="112" width="232" height="64" rx="8"/><rect x="364" y="200" width="232" height="168" rx="8"/><rect x="364" y="392" width="112" height="40" rx="6"/><rect x="484" y="392" width="112" height="40" rx="6"/>
+<rect x="672" y="56" width="232" height="32" rx="6"/><rect x="672" y="112" width="232" height="48" rx="6"/><rect x="672" y="184" width="232" height="48" rx="6"/><rect x="672" y="256" width="232" height="48" rx="6"/><rect x="672" y="328" width="232" height="112" rx="8"/><rect x="672" y="464" width="144" height="40" rx="6"/>
+</g>
+<g font-family="system-ui,sans-serif" font-size="16" fill="#263241"><text x="56" y="516">Overview</text><text x="364" y="516">Detail</text><text x="672" y="516">Settings</text></g>
+</svg>
+Rationale: Low-fidelity geometry exposes hierarchy, density, and action placement without domain assumptions. Gates: valid structure, descriptive title, readable regions, focus-order compatibility, and scalable viewBox. Path intent: /projects/project-001/sections/e/wireframes.svg. Publishing: retain valid SVG, neutral labels, and synchronized paths.
