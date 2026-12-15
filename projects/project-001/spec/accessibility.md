@@ -1,15 +1,16 @@
-# Accessibility Targets
+# Accessibility targets
 - Meet WCAG 2.2 AA.
-- Make all controls keyboard reachable and operable with logical order.
-- Provide visible focus with at least 3:1 contrast and no focus loss.
-- Meet contrast of 4.5:1 for normal text, 3:1 for large text and controls.
-- Give every control a programmatic name, role, value, and state.
-- Prefer native semantic elements; maintain one logical heading hierarchy.
-- Provide persistent labels, linked instructions, and linked validation messages.
-- Announce meaningful loading, success, error, and result-count changes.
-- Dialogs require a label, focus containment, escape handling, and focus restoration.
-- Expose table headers, row relationships, sorting, and selection programmatically.
-- Support reduced motion; never communicate meaning by animation alone.
-- Support 200% zoom and 320px reflow without loss of content or function.
-- Maintain 44×44px touch targets and sufficient separation.
-- Do not rely on color, position, shape, or sound alone.
+- Use one page heading, logical hierarchy, and semantic landmarks.
+- Make every control keyboard accessible with visible focus.
+- Maintain 4.5:1 text contrast, 3:1 large-text contrast, and 3:1 non-text contrast.
+- Use labels, descriptions, and programmatic error associations for inputs.
+- Provide accessible names describing each action and target.
+- Do not use color alone for status, selection, focus, or errors.
+- Manage dialog focus: move in, contain while open, restore on close, support Escape.
+- Announce relevant dynamic updates without unnecessary focus movement.
+- Preserve focus and selection during filtering, sorting, pagination, and loading.
+- Provide meaningful alternative text; mark decorative imagery appropriately.
+- Respect reduced motion and avoid essential animation.
+- Support text resizing, high contrast, keyboard-only use, and screen readers.
+- Provide captions or transcripts for non-decorative media.
+- Keep touch targets at least 44×44 CSS px and time-limited messages dismissible.
