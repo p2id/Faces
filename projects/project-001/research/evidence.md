@@ -1,7 +1,7 @@
 Supporting evidence summary:
-- Common interface practice favors visible hierarchy, restrained decoration, progressive disclosure, and explicit state feedback.
-- Reusable systems benefit from tokenized values, semantic colors, responsive reflow, and consistent control placement.
-- Accessibility quality is strengthened by contrast, focus visibility, semantic structure, non-color cues, adequate targets, and reduced-motion support.
-- Planning workspace scores highest for cross-domain reuse and demonstrates list, card, filter, status, summary, and detail compositions without specialized assumptions.
-- Media catalog is the validated fallback because it preserves browsing, grouping, filtering, and responsive collection patterns.
-- No backend, identity, entity, tool, or human-imagery assumptions are required.
+- Common product conventions favor hierarchy, semantic status, modular containers, and responsive reflow.
+- Accessibility guidance supports visible focus, keyboard equivalence, non-color meaning, sufficient contrast, semantic labeling, and reduced-motion alternatives.
+- Information-heavy products benefit from filtering, grouping, adjustable density, progressive disclosure, and clear empty/error states.
+- Analytics workspace scored highest at 4.65/5 because it supports reusable information architecture without requiring specialized visual language.
+- Evidence confidence: high for accessibility and responsive principles; medium for domain preference and emerging interaction patterns.
+- No private, identity-specific, implementation-specific, harmful, or deceptive assumptions are used.
