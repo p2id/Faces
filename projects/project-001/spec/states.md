@@ -1,28 +1,31 @@
-# Component Inventory and States
-| Component | States |
-|---|---|
-| App shell | default, compact navigation, narrow viewport, loading, error |
-| Header | default, active section, action focused, collapsed |
-| Breadcrumb | default, current item, truncated, overflow menu |
-| Page header | default, with actions, loading, error |
-| Button | default, hover, focus-visible, pressed, disabled, loading, destructive |
-| Icon button | default, hover, focus-visible, pressed, disabled, loading |
-| Input | empty, filled, hover, focus, invalid, disabled, read-only |
-| Select | closed, open, selected, hover option, focused option, invalid, disabled |
-| Date control | empty, filled, open, invalid, disabled |
-| Checkbox | unchecked, checked, indeterminate, focus-visible, disabled |
-| Radio group | unselected, selected, focus-visible, disabled, invalid |
-| Tabs | default, active, hover, focus-visible, disabled |
-| Filter bar | default, active filters, expanded, loading, no results |
-| Badge | neutral, positive, caution, negative, informational |
-| Card | default, hover, selected, loading, disabled |
-| Table | loading, populated, sorted, filtered, empty, error, selected row |
-| Pagination | default, first page, last page, disabled control, loading |
-| List row | default, hover, focus-visible, selected, disabled |
-| Modal/dialog | closed, opening, open, submitting, validation error, success, close-confirmation |
-| Toast/banner | informational, success, caution, error, dismissed |
-| Tooltip | hidden, visible, delayed, unavailable |
-| Skeleton | loading, resolved, error fallback |
-| Empty state | default, filtered-empty, first-use, error-recovery |
+# Component inventory and states
+- App shell: default, loading, offline, error.
+- Header: default, compact, action-disabled.
+- Navigation: expanded, collapsed, selected, hover, focus, disabled.
+- Breadcrumbs: default, truncated, current.
+- Page heading: default, with-description, loading.
+- Summary metric: default, loading, unavailable, selected.
+- Search field: empty, focused, filled, loading, invalid, disabled.
+- Filter: closed, open, selected, multi-selected, disabled.
+- Sort: unsorted, ascending, descending, disabled.
+- View switcher: list-selected, grid-selected, disabled.
+- Button: default, hover, pressed, focus-visible, disabled, loading, success, destructive.
+- Link: default, hover, visited, focus-visible, disabled.
+- Card: default, hover, selected, focus-visible, disabled, loading.
+- Table: loading, populated, empty, error, row-hover, row-selected, sortable.
+- List item: default, hover, selected, focus-visible, disabled, loading.
+- Form field: empty, focused, filled, invalid, valid, disabled, read-only.
+- Select menu: closed, open, option-hover, option-selected, disabled, loading, error.
+- Checkbox: unchecked, checked, indeterminate, focus-visible, disabled.
+- Radio group: unselected, selected, focus-visible, disabled.
+- Toggle: off, on, focus-visible, disabled, loading.
+- Tabs: default, selected, hover, focus-visible, disabled.
+- Dialog: closed, opening, open, submitting, success, error.
+- Toast: entering, visible, dismissing, action-available.
+- Pagination: default, page-selected, previous-disabled, next-disabled, loading.
+- Skeleton: visible, reduced-motion, complete.
+- Empty state: default, filtered, first-use, action-available.
+- Error state: inline, page-level, retrying, resolved.
+- Tooltip: hidden, visible, delayed, focus-visible.
 
-All components must preserve readable labels, focus visibility, status meaning, and action recovery in every applicable state.
+Rules: preserve dimensions during loading; keep disabled states perceivable; identify errors and recovery; never communicate selection by color alone; always show keyboard focus; announce meaningful status changes.
