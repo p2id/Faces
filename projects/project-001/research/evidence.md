@@ -1,7 +1,9 @@
-Supporting evidence summary:
-- Common product conventions favor hierarchy, semantic status, modular containers, and responsive reflow.
-- Accessibility guidance supports visible focus, keyboard equivalence, non-color meaning, sufficient contrast, semantic labeling, and reduced-motion alternatives.
-- Information-heavy products benefit from filtering, grouping, adjustable density, progressive disclosure, and clear empty/error states.
-- Analytics workspace scored highest at 4.65/5 because it supports reusable information architecture without requiring specialized visual language.
-- Evidence confidence: high for accessibility and responsive principles; medium for domain preference and emerging interaction patterns.
-- No private, identity-specific, implementation-specific, harmful, or deceptive assumptions are used.
+SUPPORTING EVIDENCE SUMMARY
+- Strong hierarchy, modular containers, direct actions, and visible state are broadly reusable.
+- Neutral foundations with one accent reduce visual competition and improve cross-context consistency.
+- Progressive disclosure supports compact layouts without hiding essential context.
+- Visible focus, semantic status, and non-color cues reduce accessibility risk.
+- Fluid containers and stacked panels preserve comprehension across viewport sizes.
+- Insight workspace scores highest across clarity, reuse, responsive fit, accessibility, and distinctiveness.
+- Decorative complexity, modal-heavy navigation, and color-only communication provide weak support.
+- Evidence is directional and system-oriented, independent of any specific organization, identity, platform, or service.
