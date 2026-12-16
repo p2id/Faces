@@ -1,16 +1,15 @@
-# Accessibility targets
-- Meet WCAG 2.2 AA.
-- Use one page heading, logical hierarchy, and semantic landmarks.
-- Make every control keyboard accessible with visible focus.
-- Maintain 4.5:1 text contrast, 3:1 large-text contrast, and 3:1 non-text contrast.
-- Use labels, descriptions, and programmatic error associations for inputs.
-- Provide accessible names describing each action and target.
-- Do not use color alone for status, selection, focus, or errors.
-- Manage dialog focus: move in, contain while open, restore on close, support Escape.
-- Announce relevant dynamic updates without unnecessary focus movement.
-- Preserve focus and selection during filtering, sorting, pagination, and loading.
-- Provide meaningful alternative text; mark decorative imagery appropriately.
-- Respect reduced motion and avoid essential animation.
-- Support text resizing, high contrast, keyboard-only use, and screen readers.
-- Provide captions or transcripts for non-decorative media.
-- Keep touch targets at least 44×44 CSS px and time-limited messages dismissible.
+# Accessibility Targets
+- Target: WCAG 2.2 AA.
+- Keyboard: logical order, no traps, visible focus with at least 3:1 contrast.
+- Semantics: native controls, landmarks, headings, accessible names, roles, values, and relationships.
+- Contrast: text at least 4.5:1; large text at least 3:1; non-text boundaries and focus at least 3:1.
+- Color: status, selection, and errors never rely on color alone.
+- Forms: persistent labels, linked instructions, associated errors, clear correction guidance.
+- Dynamic content: announce meaningful status changes without repetition.
+- Dialogs: labelled title, focus placement, focus containment, Escape behavior where safe, focus restoration.
+- Navigation: skip link, descriptive labels, current-location indication.
+- Motion: support prefers-reduced-motion; animation must not convey essential meaning.
+- Reflow: support 200% zoom and 400% reflow without lost content or controls.
+- Targets: interactive controls at least 44×44 CSS pixels.
+- Text: support increased spacing and selectable content; never truncate essential information.
+- Testing: keyboard, screen reader, zoom, high contrast, and reduced-motion modes.
