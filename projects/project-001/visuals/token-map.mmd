@@ -1,31 +1,19 @@
-mindmap
-  root((Interface Tokens))
-    Color
-      canvas: #F7F8FA
-      surface: #FFFFFF
-      text: #26364A
-      muted: #667085
-      accent: #2F6FED
-      exception: #B42318
-      border: #C8CED8
-    Type
-      family: system sans
-      body: 16px/1.5
-      heading: 24px/1.2
-      label: 14px/1.4
-    Space
-      base: 4px
-      compact: 8px
-      standard: 16px
-      section: 24px
-      layout: 32px
-    Shape
-      small: 4px
-      medium: 8px
-      control-height: 40px
-    Motion
-      fast: 120ms
-      standard: 200ms
-      reduced: preserve
-Rationale: semantic tokens enable consistency, controlled variation, and maintainable visual decisions.
-Quality gates: role-based contrast, scalable type, visible focus, naming consistency, and reduced-motion support.
+flowchart LR
+  C[Color] --> C1[Canvas #F7F8FA]
+  C --> C2[Surface #FFFFFF]
+  C --> C3[Text #17202A]
+  C --> C4[Accent #2563EB]
+  C --> C5[Critical #B42318]
+  T[Type] --> T1[Sans 14px base]
+  T --> T2[Heading 24/32]
+  T --> T3[Label 12/16]
+  S[Space] --> S1[4px unit]
+  S --> S2[8 16 24 32]
+  R[Shape] --> R1[6px radius]
+  R --> R2[1px border]
+  M[Motion] --> M1[150ms ease-out]
+  M --> M2[Reduced-motion fallback]
+  Q[Quality] --> Q1[Contrast >= 4.5:1]
+  Q --> Q2[Visible focus]
+  Q --> Q3[Text alternatives]
+Representation rationale: shared tokens reduce visual variance and make responsive, state, and accessibility checks repeatable.
