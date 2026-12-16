@@ -1,55 +1,60 @@
-Project: project-001 | Date: 2026-12-15 | Scope: generic product experience
+Project: project-001
+Date: 2026-12-16
+Scope: Generic product experience
 
-Dominant patterns:
-- Clear hierarchy, one primary action, restrained secondary actions, and persistent status context.
-- Modular cards, compact tables, progressive disclosure, and responsive column stacking.
-- Neutral surfaces, high-contrast text, semantic color reserved for status and feedback.
-- Inline validation, explicit empty/loading/error states, visible focus, and reversible actions.
+DOMINANT PATTERNS
+- Clear hierarchy with one primary action per view.
+- Modular surfaces using cards, panels, tabs, filters, and progressive disclosure.
+- Neutral foundations with one controlled accent and restrained decoration.
+- Persistent orientation through titles, section states, and status cues.
+- Compact, aligned information rows with readable spacing.
 
-Emerging patterns:
-- Adjustable density with compact, comfortable, and spacious modes.
-- Search or command entry paired with visible navigation.
-- Container-based responsive composition rather than device-specific layouts.
-- Shared tokens for color, spacing, typography, focus, and motion.
-- Reduced-motion alternatives for every nonessential transition.
+EMERGING PATTERNS
+- Command-style search and direct navigation.
+- Inline editing with reversible confirmation.
+- Adjustable compact and comfortable density modes.
+- Tokenized semantic color roles.
+- Motion limited to continuity, focus, and state change.
 
-Deprecated patterns:
-- Decorative gradients that reduce contrast.
-- Hidden navigation, unlabeled icon-only controls, and hover-only information.
-- Dense dashboards without grouping or prioritization.
-- Modal-first flows for routine actions.
+DEPRECATED PATTERNS
+- Decorative gradients without semantic purpose.
+- Full-screen onboarding before useful content.
+- Stacked modals and hidden secondary actions.
 - Color-only status communication.
+- Dense dashboards with equal emphasis on every metric.
 
-Outlier patterns:
-- Asymmetric editorial summaries for high-priority information.
-- Timeline or canvas views where sequence or spatial relationships are central.
-- Single-surface layouts with contextual panels replacing deep navigation.
+OUTLIER PATTERNS
+- Split-view workspaces with synchronized context.
+- Timeline-and-detail compositions.
+- Persistent, user-controlled panel layouts.
+- Empty states that provide a useful first action without illustration dependence.
 
-Extracted DNA:
-Visual: Quiet neutral base, one restrained accent, 8-point spacing rhythm, medium radius, thin borders, limited elevation, consistent icon geometry, no decorative character imagery.
-Interactional: Discoverable direct manipulation, logical focus order, immediate feedback, progressive disclosure, reversible actions, explicit system states, predictable navigation.
-Accessibility: WCAG 2.2 AA target, 4.5:1 normal-text contrast, visible focus, keyboard parity, 44px minimum touch targets, semantic labels, non-color status cues, reduced-motion support.
-Responsive: Fluid containers, 16–24px gutters, minimum viable control widths, stacked content below 768px, reflow before overflow, preserved action priority across breakpoints.
+EXTRACTED DNA
+Visual: warm-neutral base, high-contrast text, one saturated accent, thin borders, moderate radius, restrained elevation, aligned values.
+Interactional: predictable focus order, direct manipulation, inline validation, reversible actions, explicit active states, keyboard-complete controls.
+Accessibility: WCAG-oriented contrast, visible focus, semantic labels, non-color status cues, minimum 44px touch targets, reduced-motion support, logical reading order.
+Responsive: fluid containers, breakpoint-based panel collapse, content-first stacking, preserved primary action, horizontal overflow only for genuinely wide data.
 
-Candidate product domains:
-- Analytics workspace: Presents measures, trends, filters, comparisons, and drill-down summaries.
-- Planning board: Organizes dates, priorities, dependencies, and status across flexible views.
-- Inventory console: Tracks items, quantities, thresholds, and exceptions in scannable layouts.
-- Learning library: Organizes structured content, progress states, search, and reference details.
-- Finance planner: Supports categorized scenarios, comparisons, totals, and reviewable changes.
-- Content catalog: Supports browsing, filtering, grouping, and structured item inspection.
+CANDIDATE PRODUCT DOMAINS
+1. Insight workspace: explores metrics, trends, and exceptions through compact analytical surfaces.
+2. Planning board: arranges priorities, states, and time ranges in structured views.
+3. Resource library: searches, filters, previews, and organizes reusable items.
+4. Configuration center: groups controls for adjusting product behavior and preferences.
+5. Review console: compares changes, statuses, and outcomes in a focused detail view.
 
-Weighted scoring matrix (weights: clarity 30, adaptability 25, accessibility 20, responsive fit 15, trust 10):
-Domain | Clarity | Adaptability | Accessibility | Responsive | Trust | Weighted / 5
-Analytics workspace | 5 | 5 | 4 | 5 | 4 | 4.65
-Planning board | 4 | 5 | 4 | 4 | 4 | 4.25
-Inventory console | 4 | 4 | 4 | 4 | 5 | 4.15
-Learning library | 4 | 4 | 5 | 4 | 4 | 4.20
-Finance planner | 4 | 4 | 4 | 4 | 5 | 4.15
-Content catalog | 4 | 4 | 5 | 5 | 4 | 4.35
+WEIGHTED SCORING MATRIX
+Weights: clarity 30, reuse 25, responsive fit 20, accessibility 15, distinctiveness 10.
+Insight workspace: 9, 9, 9, 8, 8 = 8.75
+Planning board: 8, 8, 8, 8, 9 = 8.10
+Resource library: 8, 9, 9, 9, 7 = 8.45
+Configuration center: 9, 8, 8, 9, 6 = 8.25
+Review console: 9, 8, 8, 8, 8 = 8.30
 
-Selected domain: Analytics workspace.
-Selected-domain rationale: Highest score and broadest reuse for information-rich experiences, with strong alignment to modular hierarchy, accessible status communication, responsive composition, and progressive disclosure.
+SELECTED DOMAIN
+Insight workspace. It best supports reusable hierarchy, modular layouts, progressive disclosure, compact data presentation, and responsive adaptation without identity-specific content.
 
-Cycle lock: Keep the selected domain, scoring weights, and extracted DNA fixed for this cycle; change only factual, accessibility, or consistency defects.
-Fallback rule: If the selected domain becomes unsuitable, use Planning board without changing the DNA or scoring method.
+CYCLE LOCK
+Lock the selected domain, neutral visual DNA, accessibility baseline, and responsive rules for the 2026-12-16 cycle. Permit only content, priority, and density adjustments.
+
+FALLBACK RULE
+If the selected domain cannot provide a clear primary action, readable compact data, and a useful narrow layout, use Resource library while retaining the same visual, interactional, accessibility, and responsive DNA.
