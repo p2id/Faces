@@ -1,12 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-label="Generic interface state matrix">
-<title>Generic interface state matrix</title>
-<rect width="900" height="430" fill="#fff"/>
-<g stroke="#9da8b5" fill="none"><path d="M30 30H870M30 90H870M30 170H870M30 250H870M30 330H870M30 410H870"/><path d="M30 30V410M210 30V410M390 30V410M570 30V410M750 30V410M870 30V410"/></g>
-<g font-family="system-ui,sans-serif" font-size="15" fill="#263241">
-<text x="48" y="66">State</text><text x="230" y="66">Cue</text><text x="410" y="66">Response</text><text x="590" y="66">Exit</text><text x="770" y="66">Gate</text>
-<text x="48" y="126">Initial</text><text x="230" y="126">Stable shell</text><text x="410" y="126">Show next action</text><text x="590" y="126">Action selected</text><text x="770" y="126">A</text>
-<text x="48" y="206">Loading</text><text x="230" y="206">Reserved space</text><text x="410" y="206">Preserve context</text><text x="590" y="206">Content available</text><text x="770" y="206">B</text>
-<text x="48" y="286">Empty</text><text x="230" y="286">Useful explanation</text><text x="410" y="286">Offer recovery</text><text x="590" y="286">Input or retry</text><text x="770" y="286">C</text>
-<text x="48" y="366">Error</text><text x="230" y="366">Specific message</text><text x="410" y="366">Protect progress</text><text x="590" y="366">Recovery succeeds</text><text x="770" y="366">D</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-label="Interface state matrix">
+<title>Project 001 State Matrix</title>
+<rect width="960" height="360" fill="#F7F8FA"/>
+<g font-family="sans-serif" font-size="13" fill="#17202A">
+<rect x="24" y="24" width="912" height="44" fill="#17202A"/>
+<text x="42" y="52" fill="#FFF">Surface</text><text x="220" y="52" fill="#FFF">Default</text><text x="390" y="52" fill="#FFF">Focus</text><text x="560" y="52" fill="#FFF">Error</text><text x="730" y="52" fill="#FFF">Empty / Loading</text>
+<g stroke="#CBD2DC" fill="#FFF"><rect x="24" y="68" width="912" height="52"/><rect x="24" y="120" width="912" height="52"/><rect x="24" y="172" width="912" height="52"/><rect x="24" y="224" width="912" height="52"/><rect x="24" y="276" width="912" height="52"/></g>
+<text x="42" y="100">Navigation</text><text x="220" y="100">Selected item</text><text x="390" y="100">Visible outline</text><text x="560" y="100">Not applicable</text><text x="730" y="100">Deferred label</text>
+<text x="42" y="152">Input</text><text x="220" y="152">Hint and value</text><text x="390" y="152">2px outline</text><text x="560" y="152">Correction message</text><text x="730" y="152">Placeholder</text>
+<text x="42" y="204">Action</text><text x="220" y="204">Primary / secondary</text><text x="390" y="204">Contrast shift</text><text x="560" y="204">Unavailable</text><text x="730" y="204">Progress indicator</text>
+<text x="42" y="256">Content</text><text x="220" y="256">Loaded hierarchy</text><text x="390" y="256">Selected region</text><text x="560" y="256">Inline notice</text><text x="730" y="256">Skeleton / no result</text>
+<text x="42" y="308">Feedback</text><text x="220" y="308">Passive status</text><text x="390" y="308">Persistent emphasis</text><text x="560" y="308">Specific recovery</text><text x="730" y="308">Non-blocking status</text>
 </g></svg>
-Rationale: Explicit non-default states make behavior testable and prevent dead ends. Gates: cue, response, exit condition, readable status, recovery path, and consistent naming for every state. Path intent: /projects/project-001/sections/e/state-matrix.svg. Publishing: update with each interaction or validation change.
