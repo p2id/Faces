@@ -1,18 +1,14 @@
-# Responsive behavior
-Breakpoints:
-- xs: 0–479px
-- sm: 480–767px
-- md: 768–1023px
-- lg: 1024–1279px
-- xl: 1280px+
-
-Rules:
-- Use a fluid container, max-width 1440px; gutters 16px xs/sm, 24px md, 32px lg/xl.
-- xs/sm: one column, stacked controls, full-width cards, table rows as labeled cards.
-- md: permit two-column detail layout; keep the primary action visible.
-- lg/xl: use a 12-column grid with navigation and detail panes where useful.
-- Keep touch controls at least 44px high and page edges at least 16px.
-- Collapse secondary actions into overflow below md.
-- Keep dialogs ≤560px wide; use bottom-sheet presentation below sm when suitable.
-- Preserve reading order when columns collapse; allow wrapping without horizontal scrolling.
-- Support 200% zoom, 400% reflow, and device safe-area insets.
+# Breakpoints and Rules
+- Base: 0–479px; one column; 16px page padding.
+- Small: 480–767px; one column; 20px page padding.
+- Medium: 768–1023px; optional two-column detail layout; 24px padding.
+- Large: 1024–1439px; two-column workspace; 32px padding.
+- Wide: 1440px+; 1280px maximum content width; centered; 40px outer padding.
+- Header: collapse navigation below 768px; retain title and primary action.
+- Filters: stack below 768px; inline at 768px+.
+- Results: transform table rows into labelled stacked items below 768px.
+- Detail: full width below 1024px; modal or routed surface below 768px.
+- Actions: keep primary action visible; move secondary actions to overflow below 480px.
+- Typography: reduce display size below 480px; body text remains at least 16px.
+- Touch targets: minimum 44×44px at every breakpoint.
+- Orientation and zoom: prevent clipping, forced zoom, and loss of functionality.
