@@ -1,6 +1,17 @@
-Positioning: Calm, precise, and information-first; optimized for scanning, comparison, and confident next actions.
-Palette rationale: Warm-neutral background, near-white surfaces, charcoal text, slate secondary text, and one restrained blue accent; semantic colors pair with labels or icons.
-Type rationale: Neutral sans-serif with strong numeral clarity, moderate x-height, tabular-number support, and three clear size tiers.
-Layout rules: Persistent top context, optional navigation rail, 12-column desktop grid, 8-point spacing, compact cards, aligned metric baselines, stacked mobile sections.
-Motion intent: Short opacity and position transitions for state changes; no decorative motion; reduced-motion mode removes travel.
-Avoided traps: Dashboard clutter, excessive color, meaningless chart decoration, hidden filters, ambiguous icon actions, and irreversible actions without review.
+POSITIONING
+A calm analytical workspace that converts complex information into clear next actions.
+
+PALETTE RATIONALE
+Soft stone background, graphite text, white surfaces, and cobalt accent create contrast and focus. Amber and red are reserved for semantic status.
+
+TYPE RATIONALE
+Neutral sans-serif with tabular numerals supports scanning, comparison, and compact metrics. Use two weights and a restrained size scale.
+
+LAYOUT RULES
+Use a persistent title and summary row, prioritized metric cards, one primary data surface, then detail panels. Use a 12-column desktop grid and single-column narrow flow.
+
+MOTION INTENT
+Use short opacity and position transitions for panel entry, filtering, and state changes. Honor reduced-motion preferences.
+
+AVOIDED TRAPS
+Avoid dashboard overload, equal emphasis for every metric, unexplained status colors, decorative chart effects, and permanent side panels on narrow screens.
