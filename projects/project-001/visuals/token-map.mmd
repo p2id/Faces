@@ -1,19 +1,27 @@
-flowchart LR
-  C[Color] --> C1[Canvas #F7F8FA]
-  C --> C2[Surface #FFFFFF]
-  C --> C3[Text #17202A]
-  C --> C4[Accent #2563EB]
-  C --> C5[Critical #B42318]
-  T[Type] --> T1[Sans 14px base]
-  T --> T2[Heading 24/32]
-  T --> T3[Label 12/16]
-  S[Space] --> S1[4px unit]
-  S --> S2[8 16 24 32]
-  R[Shape] --> R1[6px radius]
-  R --> R2[1px border]
-  M[Motion] --> M1[150ms ease-out]
-  M --> M2[Reduced-motion fallback]
-  Q[Quality] --> Q1[Contrast >= 4.5:1]
-  Q --> Q2[Visible focus]
-  Q --> Q3[Text alternatives]
-Representation rationale: shared tokens reduce visual variance and make responsive, state, and accessibility checks repeatable.
+mindmap
+  root((Product UI tokens))
+    Color
+      canvas: #F7F8FA
+      surface: #FFFFFF
+      ink: #202832
+      muted: #68727E
+      accent: #2457D6
+      danger: #B42318
+    Spacing
+      base: 4px
+      scale: 4, 8, 12, 16, 24, 32
+    Type
+      family: system sans
+      sizes: 12, 14, 16, 20, 28
+      line-height: 1.4
+    Shape
+      radius: 4, 8
+      border: 1px solid #D4D9E0
+    Motion
+      duration: 120ms
+      easing: ease-out
+      reduced-motion: none
+    Quality
+      contrast: WCAG AA
+      focus: visible
+      target: 44px minimum
