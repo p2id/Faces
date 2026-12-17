@@ -1,17 +1,6 @@
-POSITIONING
-A flexible modular workspace in which information density adapts to the task.
-
-PALETTE RATIONALE
-Cool gray foundation, near-black text, pale surfaces, and violet accent distinguish active controls without over-saturation. Semantic colors remain separate from emphasis.
-
-TYPE RATIONALE
-Legible sans-serif forms support small labels and compact panels. Use clear numeric alignment and increased line height for explanatory text.
-
-LAYOUT RULES
-Compose resizable modules around one primary surface. Offer compact and comfortable density modes, collapse supporting modules below primary content, and keep filters beside affected content.
-
-MOTION INTENT
-Use subtle transitions for resizing, reordering, and disclosure. Avoid motion that delays access or implies unsupported physical behavior.
-
-AVOIDED TRAPS
-Avoid unconstrained customization, hidden dependencies, ambiguous drag targets, tiny controls, and horizontal scrolling for primary content.
+Positioning: Structured control; make comparison, inspection, and adjustment efficient.
+Palette rationale: Cool-neutral surfaces, graphite text, teal accent, and separate semantic states prevent ambiguity.
+Type rationale: High-legibility sans-serif; moderate line height; aligned numerals; predictable wrapping for long labels.
+Layout rules: Split summary and detail on wide screens; stacked sections on narrow screens; preserve filter context; use tables only when comparison value exceeds scan cost.
+Motion intent: Immediate updates; animate selection, expansion, and validation only; remove nonessential transitions when reduced motion is enabled.
+Avoided traps: Excessive borders, nested scrolling, ungrouped controls, modal-heavy editing, truncated critical labels.
