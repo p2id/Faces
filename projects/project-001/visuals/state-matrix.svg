@@ -1,13 +1,17 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-label="Interface state matrix">
-<title>Project 001 State Matrix</title>
-<rect width="960" height="360" fill="#F7F8FA"/>
-<g font-family="sans-serif" font-size="13" fill="#17202A">
-<rect x="24" y="24" width="912" height="44" fill="#17202A"/>
-<text x="42" y="52" fill="#FFF">Surface</text><text x="220" y="52" fill="#FFF">Default</text><text x="390" y="52" fill="#FFF">Focus</text><text x="560" y="52" fill="#FFF">Error</text><text x="730" y="52" fill="#FFF">Empty / Loading</text>
-<g stroke="#CBD2DC" fill="#FFF"><rect x="24" y="68" width="912" height="52"/><rect x="24" y="120" width="912" height="52"/><rect x="24" y="172" width="912" height="52"/><rect x="24" y="224" width="912" height="52"/><rect x="24" y="276" width="912" height="52"/></g>
-<text x="42" y="100">Navigation</text><text x="220" y="100">Selected item</text><text x="390" y="100">Visible outline</text><text x="560" y="100">Not applicable</text><text x="730" y="100">Deferred label</text>
-<text x="42" y="152">Input</text><text x="220" y="152">Hint and value</text><text x="390" y="152">2px outline</text><text x="560" y="152">Correction message</text><text x="730" y="152">Placeholder</text>
-<text x="42" y="204">Action</text><text x="220" y="204">Primary / secondary</text><text x="390" y="204">Contrast shift</text><text x="560" y="204">Unavailable</text><text x="730" y="204">Progress indicator</text>
-<text x="42" y="256">Content</text><text x="220" y="256">Loaded hierarchy</text><text x="390" y="256">Selected region</text><text x="560" y="256">Inline notice</text><text x="730" y="256">Skeleton / no result</text>
-<text x="42" y="308">Feedback</text><text x="220" y="308">Passive status</text><text x="390" y="308">Persistent emphasis</text><text x="560" y="308">Specific recovery</text><text x="730" y="308">Non-blocking status</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-label="Interface state matrix">
+<title>Interface state matrix</title>
+<rect width="900" height="430" fill="#fff"/>
+<g stroke="#68727e" stroke-width="1" fill="none">
+<path d="M40 40H860M40 90H860M40 140H860M40 190H860M40 240H860M40 290H860M40 340H860M40 390H860"/>
+<path d="M40 40V390M200 40V390M380 40V390M560 40V390M720 40V390M860 40V390"/>
+</g>
+<g font-family="sans-serif" font-size="14" fill="#202832">
+<text x="55" y="70">Surface</text><text x="220" y="70">Default</text><text x="400" y="70">Loading</text><text x="580" y="70">Empty</text><text x="740" y="70">Error</text>
+<text x="55" y="120">Overview</text><text x="220" y="120">Visible</text><text x="400" y="120">Placeholder</text><text x="580" y="120">Guidance</text><text x="740" y="120">Retry</text>
+<text x="55" y="170">Detail</text><text x="220" y="170">Content</text><text x="400" y="170">Skeleton</text><text x="580" y="170">No content</text><text x="740" y="170">Inline alert</text>
+<text x="55" y="220">Control</text><text x="220" y="220">Enabled</text><text x="400" y="220">Busy</text><text x="580" y="220">Unavailable</text><text x="740" y="220">Invalid</text>
+<text x="55" y="270">Feedback</text><text x="220" y="270">Neutral</text><text x="400" y="270">Progress</text><text x="580" y="270">Prompt</text><text x="740" y="270">Actionable</text>
+<text x="55" y="320">Responsive</text><text x="220" y="320">Wide</text><text x="400" y="320">Condensed</text><text x="580" y="320">Stacked</text><text x="740" y="320">Overflow-safe</text>
+<text x="55" y="370">Accessibility</text><text x="220" y="370">Focus</text><text x="400" y="370">Reduced motion</text><text x="580" y="370">Contrast</text><text x="740" y="370">Recovery</text>
+</g>
+</svg>
