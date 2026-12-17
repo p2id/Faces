@@ -1,17 +1,13 @@
-# Experience flow
-```mermaid
-flowchart LR
-A[Entry]-->B[Orient]
-B-->C[Choose action]
-C-->D[Review]
-D-->E[Confirm]
-E-->F[Completion]
-D-->G[Correct]
-G-->D
-B-->H[Empty or unavailable]
-H-->C
-```
-Rationale: The flow provides one dominant route, reversible correction, and explicit fallback states.
-Quality coverage: entry, orientation, action, review, confirmation, completion, empty, unavailable, validation, and recovery.
-Writing rules: use concise labels; state observable outcomes; avoid blame; pair errors with corrective guidance; never imply unverified completion.
-Publishing rules: publish only when labels, states, accessibility notes, responsive rules, rationale, and unresolved gaps are documented together.
+flowchart TD
+  A[Open product surface] --> B[Review overview]
+  B --> C{Content available}
+  C -->|Yes| D[Open detail region]
+  C -->|No| E[Show neutral empty guidance]
+  D --> F{Control valid}
+  F -->|Yes| G[Apply visible change]
+  F -->|No| H[Show inline correction]
+  G --> I[Confirm resulting state]
+  H --> F
+  E --> J[Offer safe next view]
+  I --> K[Return to overview]
+  J --> K
