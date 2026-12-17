@@ -1,14 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1020 380" role="img" aria-label="Responsive interface layouts">
-<title>Project 001 Responsive Layouts</title>
-<g font-family="sans-serif" fill="#17202A">
-<rect width="1020" height="380" fill="#F7F8FA"/>
-<rect x="24" y="52" width="292" height="270" rx="8" fill="#FFF" stroke="#CBD2DC"/>
-<rect x="42" y="82" width="256" height="32" fill="#E7EBF0"/><rect x="42" y="130" width="256" height="32" fill="#EAF1FF"/><rect x="42" y="178" width="256" height="108" fill="#F1F3F6"/>
-<text x="42" y="32" font-size="15">Compact: 0–767px</text><text x="42" y="306" font-size="12">One column; collapsed navigation.</text>
-<rect x="364" y="52" width="292" height="270" rx="8" fill="#FFF" stroke="#CBD2DC"/>
-<rect x="382" y="82" width="256" height="32" fill="#E7EBF0"/><rect x="382" y="130" width="76" height="156" fill="#F1F3F6"/><rect x="474" y="130" width="164" height="156" fill="#EAF1FF"/>
-<text x="382" y="32" font-size="15">Standard: 768–1199px</text><text x="382" y="306" font-size="12">Two regions; flexible cards.</text>
-<rect x="704" y="52" width="292" height="270" rx="8" fill="#FFF" stroke="#CBD2DC"/>
-<rect x="722" y="82" width="256" height="32" fill="#E7EBF0"/><rect x="722" y="130" width="66" height="156" fill="#F1F3F6"/><rect x="804" y="130" width="174" height="72" fill="#EAF1FF"/><rect x="804" y="214" width="174" height="72" fill="#F1F3F6"/>
-<text x="722" y="32" font-size="15">Expanded: 1200px+</text><text x="722" y="306" font-size="12">Three regions; capped content.</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-label="Responsive layout rules">
+<title>Responsive layout rules</title>
+<rect width="960" height="360" fill="#f7f8fa"/>
+<g fill="#fff" stroke="#87909c" stroke-width="2">
+<rect x="32" y="48" width="280" height="240" rx="8"/>
+<rect x="340" y="48" width="280" height="240" rx="8"/>
+<rect x="648" y="48" width="280" height="240" rx="8"/>
+</g>
+<g font-family="sans-serif" fill="#202832" font-size="15">
+<text x="56" y="82">Compact · 0–639px</text><text x="56" y="120">Single column</text><text x="56" y="148">Collapsed navigation</text><text x="56" y="176">Stacked actions</text><text x="56" y="204">No horizontal scroll</text>
+<text x="364" y="82">Medium · 640–1023px</text><text x="364" y="120">Flexible two-region grid</text><text x="364" y="148">Condensed navigation</text><text x="364" y="176">Wrapped actions</text><text x="364" y="204">Priority preserved</text>
+<text x="672" y="82">Wide · 1024px+</text><text x="672" y="120">Three-region shell</text><text x="672" y="148">Persistent navigation</text><text x="672" y="176">Grouped actions</text><text x="672" y="204">Maximum width: 1280px</text>
+</g>
+</svg>
