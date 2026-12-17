@@ -1,23 +1,27 @@
-# Component Inventory and States
-- App shell: default, loading, offline, error, reduced-motion.
-- Header: default, compact, navigation-open, focus.
-- Navigation: default, selected, hover, focus, collapsed, disabled.
-- Breadcrumbs: default, truncated, focus.
-- Heading: default, with-action, loading.
-- Button: default, hover, focus-visible, pressed, disabled, loading, destructive.
-- Icon button: default, hover, focus-visible, pressed, disabled, tooltip-visible.
-- Text input: empty, filled, hover, focus, disabled, read-only, invalid, valid.
-- Select: closed, open, selected, hover, focus, disabled, invalid.
-- Checkbox: unchecked, checked, indeterminate, hover, focus, disabled, invalid.
-- Tabs: default, selected, hover, focus, disabled, overflow.
-- Card: default, hover, focus, selected, disabled, loading.
-- List/table: loading, populated, empty, partial-error, error, selected, sorted, responsive.
-- Pagination: default, first-page, last-page, disabled, focus.
-- Badge: neutral, positive, caution, negative, informative, disabled.
-- Alert: info, success, warning, error, dismissible.
-- Toast: entering, visible, exiting, success, warning, error.
-- Dialog: closed, opening, open, submitting, validation-error, success, closing.
-- Tooltip: hidden, visible, delayed, focus-visible.
-- Skeleton: loading, complete, reduced-motion.
-- Empty state: default, filtered, recovery.
-- All states: preserve readable content, semantic roles, focus visibility, and non-color state cues.
+# Component Inventory
+
+| Component | States |
+|---|---|
+| Navigation | default, active, hover, focus-visible, expanded, collapsed, disabled |
+| Page header | default, with-primary-action, narrow |
+| Button | default, hover, pressed, focus-visible, disabled, loading, destructive |
+| Icon button | default, hover, pressed, focus-visible, disabled, selected |
+| Text field | empty, filled, hover, focus-visible, disabled, read-only, invalid, valid |
+| Select | closed, open, hover, focus-visible, disabled, invalid |
+| Checkbox | unchecked, checked, indeterminate, focus-visible, disabled |
+| Radio | unselected, selected, focus-visible, disabled |
+| Card | default, hover, focus-visible, selected, disabled |
+| Summary metric | loading, populated, empty, unavailable |
+| Data list | loading, populated, empty, refreshing, error |
+| List row | default, hover, focus-visible, selected, disabled |
+| Badge | neutral, informative, positive, warning, negative, disabled |
+| Alert | info, success, warning, error, dismissible |
+| Dialog | closed, opening, open, closing, blocked |
+| Drawer | closed, opening, open, closing |
+| Tooltip | hidden, visible, dismissed |
+| Pagination | default, previous-disabled, next-disabled, loading |
+| Skeleton | visible, resolved |
+| Progress indicator | determinate, indeterminate, complete, paused |
+| Toast | hidden, entering, visible, exiting |
+
+All applicable states expose programmatic state, preserve labels, and retain visible focus.
