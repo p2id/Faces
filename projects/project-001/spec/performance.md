@@ -1,15 +1,11 @@
 # Performance Budgets
-- Initial route JavaScript: ≤170 KB compressed.
-- Initial route CSS: ≤40 KB compressed.
-- Critical requests: ≤35.
+- Critical CSS and JavaScript: ≤100KB compressed.
+- Largest Contentful Paint: ≤2.5s on a mid-tier mobile connection.
 - First Contentful Paint: ≤1.8s.
-- Largest Contentful Paint: ≤2.5s.
-- Interaction to Next Paint: ≤200ms.
-- Cumulative Layout Shift: ≤0.10.
-- Time to interactive: ≤3.5s.
-- Initial main-thread blocking: ≤200ms.
-- Images: responsive, compressed, dimensioned, and lazy-loaded below the fold.
-- Fonts: maximum two families and four initial weights; use font-display: swap.
-- Motion: animate transform and opacity; avoid layout-triggering animation.
-- Long lists: use progressive rendering while preserving keyboard and assistive-technology access.
-- Delayed actions: show skeleton or progress feedback after 300ms and provide recovery.
+- Interaction to Next Paint: ≤200ms for primary interactions.
+- Cumulative Layout Shift: ≤0.1.
+- Fonts: maximum 2 families and 4 weights; preload only critical faces.
+- Images: responsive formats, intrinsic dimensions, lazy loading below the fold.
+- Runtime: avoid unnecessary rerenders; paginate or virtualize long lists.
+- Animation: prefer transform and opacity; avoid layout-triggering motion.
+- Loading, empty, and error regions must reserve stable layout space.
