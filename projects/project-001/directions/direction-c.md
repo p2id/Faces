@@ -1,17 +1,6 @@
-POSITIONING
-A focused review experience that makes comparison, change, and status immediately clear.
-
-PALETTE RATIONALE
-Warm white base, deep ink text, teal accent, and differentiated semantic tones create a measured review environment. Borders and fills provide structure without relying on shadow.
-
-TYPE RATIONALE
-Precise sans-serif forms support dense labels, comparison rows, and short annotations. Use sentence case, compact headings, and consistent numeric formatting.
-
-LAYOUT RULES
-Use split view on wide screens with list or summary beside detail. On narrow screens, convert to ordered list-to-detail navigation with persistent return context.
-
-MOTION INTENT
-Use restrained transitions for selection changes, evidence expansion, and confirmation. Keep review history visually stable while details update.
-
-AVOIDED TRAPS
-Avoid false certainty, hidden changes, excessive badges, irreversible actions without confirmation, and unsupported visual priority.
+Positioning: Quiet discoverability; support exploration while keeping the primary path simple.
+Palette rationale: Soft neutral canvas, dark ink, muted violet accent, and high-contrast semantic signals provide distinction without ornament.
+Type rationale: Neutral sans-serif; generous line height; limited weight range; clear hierarchy for scanning.
+Layout rules: Concise overview first; segmented alternate views; expandable detail; 16px narrow-screen gutters; secondary actions remain subordinate.
+Motion intent: Gentle reveal for progressive disclosure and clear completion feedback; no looping, parallax, or motion-dependent meaning.
+Avoided traps: Hidden navigation, excessive disclosure layers, ambiguous icons, oversized empty states, novelty interactions that slow scanning.
