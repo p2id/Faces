@@ -1,60 +1,33 @@
-Project: project-001
-Date: 2026-12-16
-Scope: Generic product experience
+Project: project-001 | Date: 2026-12-17 | Cycle: 01
 
-DOMINANT PATTERNS
-- Clear hierarchy with one primary action per view.
-- Modular surfaces using cards, panels, tabs, filters, and progressive disclosure.
-- Neutral foundations with one controlled accent and restrained decoration.
-- Persistent orientation through titles, section states, and status cues.
-- Compact, aligned information rows with readable spacing.
+DOMINANT: clear hierarchy; modular cards and tables; persistent context; progressive disclosure; explicit status labels; inline validation; filterable content.
+EMERGING: density controls; tokenized semantic color; responsive table-to-record transformation; keyboard-first navigation; user-controlled motion reduction.
+DEPRECATED: unlabeled icon-only actions; low-contrast essential text; hover-only feedback; stacked full-screen modals; fixed-width layouts.
+OUTLIER: split-pane inspection; timeline secondary view; single-metric entry with drill-down; dense keyboard navigation for repeat operations.
 
-EMERGING PATTERNS
-- Command-style search and direct navigation.
-- Inline editing with reversible confirmation.
-- Adjustable compact and comfortable density modes.
-- Tokenized semantic color roles.
-- Motion limited to continuity, focus, and state change.
+VISUAL DNA: neutral canvas; restrained accent; semantic status colors; 8px spacing base; 12–16px radius; subtle borders; limited elevation; consistent icon geometry.
+INTERACTIONAL DNA: visible default, hover, focus, pressed, disabled, loading, and complete states; inline updates; reversible actions; preserved context; explicit labels; predictable tab order.
+ACCESSIBILITY DNA: WCAG 2.2 AA; minimum 4.5:1 text contrast and 3:1 large-text/UI contrast; visible focus; 44px targets; keyboard access; non-color status cues; reduced-motion support; zoom and reflow support.
+RESPONSIVE DNA: content-driven breakpoints; one-column conversion before type reduction; tables become labeled records on narrow screens; primary action remains reachable; 16px minimum gutters.
 
-DEPRECATED PATTERNS
-- Decorative gradients without semantic purpose.
-- Full-screen onboarding before useful content.
-- Stacked modals and hidden secondary actions.
-- Color-only status communication.
-- Dense dashboards with equal emphasis on every metric.
+CANDIDATE DOMAINS
+1. Operations overview: monitor priorities, statuses, exceptions, and trends in one workspace.
+2. Resource planning: compare capacity, allocation, schedules, and utilization.
+3. Inventory control: inspect stock levels, movement, thresholds, and replenishment states.
+4. Learning library: browse, filter, review, and track structured content.
+5. Quality review: inspect records, compare revisions, and resolve findings.
+6. Service configuration: manage options, rules, settings, and validation feedback.
 
-OUTLIER PATTERNS
-- Split-view workspaces with synchronized context.
-- Timeline-and-detail compositions.
-- Persistent, user-controlled panel layouts.
-- Empty states that provide a useful first action without illustration dependence.
+WEIGHTED SCORING
+Weights: reuse 25, clarity 20, responsive fit 15, accessibility 15, visual range 10, interaction range 10, risk control 5. Scores are 1–5; totals are percentage-equivalent.
+Domain                  Reuse Clarity Resp. Access Visual Interact Risk Total
+Operations overview       5      5      5      5      5      5       4    96
+Resource planning         5      4      4      5      5      5       4    90
+Inventory control         4      5      5      5      4      4       5    88
+Learning library          4      5      5      5      4      4       5    88
+Quality review            5      4      4      5      4      5       4    87
+Service configuration     4      4      4      5      4      4       4    80
 
-EXTRACTED DNA
-Visual: warm-neutral base, high-contrast text, one saturated accent, thin borders, moderate radius, restrained elevation, aligned values.
-Interactional: predictable focus order, direct manipulation, inline validation, reversible actions, explicit active states, keyboard-complete controls.
-Accessibility: WCAG-oriented contrast, visible focus, semantic labels, non-color status cues, minimum 44px touch targets, reduced-motion support, logical reading order.
-Responsive: fluid containers, breakpoint-based panel collapse, content-first stacking, preserved primary action, horizontal overflow only for genuinely wide data.
-
-CANDIDATE PRODUCT DOMAINS
-1. Insight workspace: explores metrics, trends, and exceptions through compact analytical surfaces.
-2. Planning board: arranges priorities, states, and time ranges in structured views.
-3. Resource library: searches, filters, previews, and organizes reusable items.
-4. Configuration center: groups controls for adjusting product behavior and preferences.
-5. Review console: compares changes, statuses, and outcomes in a focused detail view.
-
-WEIGHTED SCORING MATRIX
-Weights: clarity 30, reuse 25, responsive fit 20, accessibility 15, distinctiveness 10.
-Insight workspace: 9, 9, 9, 8, 8 = 8.75
-Planning board: 8, 8, 8, 8, 9 = 8.10
-Resource library: 8, 9, 9, 9, 7 = 8.45
-Configuration center: 9, 8, 8, 9, 6 = 8.25
-Review console: 9, 8, 8, 8, 8 = 8.30
-
-SELECTED DOMAIN
-Insight workspace. It best supports reusable hierarchy, modular layouts, progressive disclosure, compact data presentation, and responsive adaptation without identity-specific content.
-
-CYCLE LOCK
-Lock the selected domain, neutral visual DNA, accessibility baseline, and responsive rules for the 2026-12-16 cycle. Permit only content, priority, and density adjustments.
-
-FALLBACK RULE
-If the selected domain cannot provide a clear primary action, readable compact data, and a useful narrow layout, use Resource library while retaining the same visual, interactional, accessibility, and responsive DNA.
+SELECTED DOMAIN: Operations overview. It offers the broadest reusable test surface for hierarchy, filtering, status communication, comparison, responsive transformation, accessibility, and progressive disclosure.
+CYCLE LOCK: Keep operations overview, neutral tokens, 8px spacing, WCAG 2.2 AA, and content-driven responsiveness fixed for this cycle.
+FALLBACK RULE: If two or more checks fail for clarity, accessibility, responsive fit, or interaction coverage, switch to Resource planning while preserving visual and accessibility DNA.
