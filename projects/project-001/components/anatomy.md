@@ -1,14 +1,33 @@
-# Shared Anatomy and Interaction Rules
-- Page shell: header, navigation, main landmark, optional aside, footer.
-- Header: title, navigation trigger or links, utility actions.
-- Main: breadcrumb, heading group, action group, filters, results, detail or feedback region.
-- Form control: visible label, control surface, supporting text, validation message.
-- Action group: primary action, secondary action, optional overflow.
-- Feedback: status indicator, concise message, recovery action, optional dismissal.
-- Overlay: backdrop, positioned surface, title, content, action area, close path.
-- Variants: comfortable or compact density; neutral, highlighted, or destructive emphasis; inline or stacked layout; loading, populated, empty, or error content.
-- States: default, hover, focus-visible, pressed, selected, disabled, loading, invalid, success, error.
-- Usage: compose semantic regions, preserve reading order, expose only context-relevant actions, keep hierarchy stable.
-- Anti-patterns: decorative controls, hidden state changes, ambiguous icons, excessive nesting, irreversible action without confirmation, horizontal clipping, placeholder-only instructions.
-- Accessibility: semantic HTML, keyboard parity, visible focus, AA contrast, text alternatives, programmatic names and relationships, meaningful live-region updates, reduced-motion support.
-- Content: sentence case, direct verbs, concise status messages, neutral wording.
+# Shared Anatomy
+
+## Page shell
+- Anatomy: navigation, main landmark, header, content region, footer.
+- Variants: persistent navigation, compact navigation, narrow layout.
+- States: default, loading, empty, error.
+- Usage: provide predictable structure and navigation.
+- Anti-patterns: competing page titles, skipped heading levels, hover-only content.
+- Accessibility: landmarks, one primary heading, logical reading order, skip link.
+
+## Overview surface
+- Anatomy: header, summary metrics, filter row, activity list, feedback region.
+- Variants: populated, empty, filtered, narrow.
+- States: loading, populated, empty, refreshing, error.
+- Usage: present summary before detailed content.
+- Anti-patterns: ungrouped dense metrics, layout shifts during loading, filters without reset.
+- Accessibility: region headings, labeled filters, announced updates, non-color status cues.
+
+## Activity list
+- Anatomy: heading, controls, rows, pagination or continuation control.
+- Variants: standard, compact, selectable.
+- States: loading, populated, empty, refreshing, error, selected.
+- Usage: keep row structure consistent and expose local actions.
+- Anti-patterns: ambiguous row actions, clipped narrow content, unbounded loading.
+- Accessibility: semantic list or table, named rows, keyboard actions, exposed selection.
+
+## Feedback region
+- Anatomy: status indicator or text, message, optional action, optional dismiss control.
+- Variants: inline, alert, toast.
+- States: info, success, warning, error, dismissible.
+- Usage: place feedback near affected content and retain it long enough to read.
+- Anti-patterns: transient errors only, vague messages, color-only status.
+- Accessibility: suitable live-region priority, clear text, recovery action, sufficient contrast.
