@@ -1,9 +1,9 @@
-SUPPORTING EVIDENCE SUMMARY
-- Strong hierarchy, modular containers, direct actions, and visible state are broadly reusable.
-- Neutral foundations with one accent reduce visual competition and improve cross-context consistency.
-- Progressive disclosure supports compact layouts without hiding essential context.
-- Visible focus, semantic status, and non-color cues reduce accessibility risk.
-- Fluid containers and stacked panels preserve comprehension across viewport sizes.
-- Insight workspace scores highest across clarity, reuse, responsive fit, accessibility, and distinctiveness.
-- Decorative complexity, modal-heavy navigation, and color-only communication provide weak support.
-- Evidence is directional and system-oriented, independent of any specific organization, identity, platform, or service.
+Evidence summary:
+- General product patterns favor modular surfaces, explicit hierarchy, persistent context, and progressive disclosure.
+- Information-dense experiences benefit from filters, semantic statuses, comparisons, and responsive table transformation.
+- Accessibility reliability improves when contrast, focus, labels, target size, keyboard access, and non-color cues are system rules.
+- Responsive reliability improves when layout changes follow content constraints rather than device labels.
+- Neutral foundations, restrained accents, predictable spacing, and shallow elevation reduce visual noise.
+- Operations overview scored highest because it combines broad information architecture coverage with strong responsive, accessibility, and interaction reuse.
+- Confidence: medium; based on generalized product-pattern synthesis rather than product-specific research.
+- Validation targets: narrow, medium, and wide layouts; keyboard-only use; zoom and reflow; reduced motion; empty, loading, error, and dense states.
