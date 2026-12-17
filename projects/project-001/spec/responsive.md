@@ -1,14 +1,17 @@
-# Breakpoints and Rules
-- Base: 0–479px; one column; 16px page padding.
-- Small: 480–767px; one column; 20px page padding.
-- Medium: 768–1023px; optional two-column detail layout; 24px padding.
-- Large: 1024–1439px; two-column workspace; 32px padding.
-- Wide: 1440px+; 1280px maximum content width; centered; 40px outer padding.
-- Header: collapse navigation below 768px; retain title and primary action.
-- Filters: stack below 768px; inline at 768px+.
-- Results: transform table rows into labelled stacked items below 768px.
-- Detail: full width below 1024px; modal or routed surface below 768px.
-- Actions: keep primary action visible; move secondary actions to overflow below 480px.
-- Typography: reduce display size below 480px; body text remains at least 16px.
-- Touch targets: minimum 44×44px at every breakpoint.
-- Orientation and zoom: prevent clipping, forced zoom, and loss of functionality.
+# Breakpoints
+- Small: 0–639px.
+- Medium: 640–1023px.
+- Large: 1024–1439px.
+- Wide: 1440px+.
+
+## Rules
+- Small: single column, stacked cards, full-width controls, compact navigation.
+- Medium: two-column metric grid, collapsible secondary navigation, flexible content.
+- Large: persistent navigation, two- or three-column metrics, optional side-by-side detail.
+- Wide: content max-width 1280px; preserve readable text width and outer gutters.
+- Keep body text at or above 16px.
+- Maintain 44×44px minimum touch targets at all widths.
+- Reflow dialogs and drawers to near-full width on small screens.
+- Preserve primary-before-secondary action order.
+- Permit controlled horizontal overflow only for genuinely tabular content.
+- Support portrait and landscape without hiding controls or content.
