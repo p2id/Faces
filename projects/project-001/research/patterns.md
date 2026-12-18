@@ -1,33 +1,75 @@
-Project: project-001 | Date: 2026-12-17 | Cycle: 01
+Date: 2026-12-18
+Project ID: project-001
 
-DOMINANT: clear hierarchy; modular cards and tables; persistent context; progressive disclosure; explicit status labels; inline validation; filterable content.
-EMERGING: density controls; tokenized semantic color; responsive table-to-record transformation; keyboard-first navigation; user-controlled motion reduction.
-DEPRECATED: unlabeled icon-only actions; low-contrast essential text; hover-only feedback; stacked full-screen modals; fixed-width layouts.
-OUTLIER: split-pane inspection; timeline secondary view; single-metric entry with drill-down; dense keyboard navigation for repeat operations.
+Dominant patterns:
+- Clear hierarchy with one primary action per region.
+- Modular cards and grouped metadata for scanning.
+- Neutral surfaces, restrained elevation, and one controlled accent.
+- Responsive stacking based on content priority.
 
-VISUAL DNA: neutral canvas; restrained accent; semantic status colors; 8px spacing base; 12–16px radius; subtle borders; limited elevation; consistent icon geometry.
-INTERACTIONAL DNA: visible default, hover, focus, pressed, disabled, loading, and complete states; inline updates; reversible actions; preserved context; explicit labels; predictable tab order.
-ACCESSIBILITY DNA: WCAG 2.2 AA; minimum 4.5:1 text contrast and 3:1 large-text/UI contrast; visible focus; 44px targets; keyboard access; non-color status cues; reduced-motion support; zoom and reflow support.
-RESPONSIVE DNA: content-driven breakpoints; one-column conversion before type reduction; tables become labeled records on narrow screens; primary action remains reachable; 16px minimum gutters.
+Emerging patterns:
+- Contextual controls that adapt to page state.
+- Inline validation with concise corrective guidance.
+- Adjustable density for compact or spacious presentation.
+- Motion reserved for state change, focus, and spatial continuity.
 
-CANDIDATE DOMAINS
-1. Operations overview: monitor priorities, statuses, exceptions, and trends in one workspace.
-2. Resource planning: compare capacity, allocation, schedules, and utilization.
-3. Inventory control: inspect stock levels, movement, thresholds, and replenishment states.
-4. Learning library: browse, filter, review, and track structured content.
-5. Quality review: inspect records, compare revisions, and resolve findings.
-6. Service configuration: manage options, rules, settings, and validation feedback.
+Deprecated patterns:
+- Decorative gradients, excessive shadows, and ornamental motion.
+- Ambiguous labels, dense navigation, and unexplained icons.
+- Auto-advancing content, surprise overlays, and color-only status.
+- Essential content hidden on smaller screens.
 
-WEIGHTED SCORING
-Weights: reuse 25, clarity 20, responsive fit 15, accessibility 15, visual range 10, interaction range 10, risk control 5. Scores are 1–5; totals are percentage-equivalent.
-Domain                  Reuse Clarity Resp. Access Visual Interact Risk Total
-Operations overview       5      5      5      5      5      5       4    96
-Resource planning         5      4      4      5      5      5       4    90
-Inventory control         4      5      5      5      4      4       5    88
-Learning library          4      5      5      5      4      4       5    88
-Quality review            5      4      4      5      4      5       4    87
-Service configuration     4      4      4      5      4      4       4    80
+Outlier patterns:
+- Editorial reading panels inside compact task layouts.
+- Split views for comparison-heavy content.
+- High-contrast accent surfaces reserved for critical states.
 
-SELECTED DOMAIN: Operations overview. It offers the broadest reusable test surface for hierarchy, filtering, status communication, comparison, responsive transformation, accessibility, and progressive disclosure.
-CYCLE LOCK: Keep operations overview, neutral tokens, 8px spacing, WCAG 2.2 AA, and content-driven responsiveness fixed for this cycle.
-FALLBACK RULE: If two or more checks fail for clarity, accessibility, responsive fit, or interaction coverage, switch to Resource planning while preserving visual and accessibility DNA.
+Visual DNA:
+- Neutral base, controlled accent, semantic status colors.
+- 8-point spacing rhythm, moderate radius, restrained elevation.
+- Strong text, border, and surface contrast.
+- Icons supplement labels rather than replace them.
+
+Interactional DNA:
+- One obvious primary action per region.
+- Stable navigation and confirmation placement.
+- Immediate, reversible state feedback.
+- Predictable focus order and keyboard-complete interaction.
+
+Accessibility DNA:
+- High contrast; status never depends on color alone.
+- Semantic headings, persistent labels, visible focus indicators.
+- Comfortable touch targets and reduced-motion alternatives.
+- Errors identify the affected control and required correction.
+
+Responsive DNA:
+- Content priority determines collapse order.
+- Navigation compresses before core content.
+- Tables become labeled groups or explicit horizontal-scroll regions.
+- Essential information remains visible at all widths.
+
+Candidate product domains:
+1. Planning workspace — Organizes goals, milestones, priorities, and progress.
+2. Knowledge library — Supports browsing, filtering, comparison, and reference.
+3. Service request center — Guides submission, tracking, status review, and resolution.
+4. Operations dashboard — Presents status, exceptions, trends, and next actions.
+5. Learning program — Structures modules, practice, progress, and references.
+6. Resource catalog — Supports discovery, filtering, comparison, and selection.
+
+Weighted scoring matrix (0–5; weighted total / 5):
+Weights: clarity 25%, repeat-use value 20%, responsive fit 20%, accessibility fit 20%, visual flexibility 15%.
+Planning workspace: 4, 4, 5, 5, 4 = 4.40
+Knowledge library: 5, 5, 4, 5, 5 = 4.80
+Service request center: 4, 4, 4, 5, 4 = 4.20
+Operations dashboard: 4, 5, 4, 4, 4 = 4.20
+Learning program: 4, 4, 5, 5, 5 = 4.55
+Resource catalog: 5, 4, 5, 5, 5 = 4.80
+
+Selected domain rationale:
+Knowledge library is selected for high clarity, repeat-use value, accessibility fit, and broad reusable layout coverage. Resource catalog is the nearest fallback because it supports similar discovery and comparison patterns.
+
+Cycle lock:
+Lock the selected domain, scoring weights, visual DNA, interactional DNA, and accessibility baseline for this cycle. Permit only copy, ordering, spacing, and non-semantic visual refinements.
+
+Fallback rule:
+If the selected domain cannot support required interaction or responsive evidence, switch to Resource catalog without changing the visual DNA, accessibility baseline, or comparison method.
