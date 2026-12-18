@@ -1,33 +1,47 @@
-# Shared Anatomy
+Global shell
+- Anatomy: navigation region, content region, utility region, footer.
+- Variants: expanded, compact, narrow.
+- States: loading, ready, reduced-navigation, offline, error.
+- Usage: keep landmarks and navigation stable.
+- Anti-patterns: hidden current location, layout shifts, hover-only essential actions.
+- Accessibility: skip link, landmarks, logical headings, keyboard navigation.
 
-## Page shell
-- Anatomy: navigation, main landmark, header, content region, footer.
-- Variants: persistent navigation, compact navigation, narrow layout.
-- States: default, loading, empty, error.
-- Usage: provide predictable structure and navigation.
-- Anti-patterns: competing page titles, skipped heading levels, hover-only content.
-- Accessibility: landmarks, one primary heading, logical reading order, skip link.
+Page header
+- Anatomy: eyebrow, title, description, action group.
+- Variants: standard, compact, detail.
+- States: default, loading, action-disabled, error.
+- Usage: state purpose first; keep actions near the title.
+- Anti-patterns: multiple page headings, unexplained abbreviations, ambiguous action labels.
+- Accessibility: one h1, associated supporting text, named actions.
 
-## Overview surface
-- Anatomy: header, summary metrics, filter row, activity list, feedback region.
-- Variants: populated, empty, filtered, narrow.
-- States: loading, populated, empty, refreshing, error.
-- Usage: present summary before detailed content.
-- Anti-patterns: ungrouped dense metrics, layout shifts during loading, filters without reset.
-- Accessibility: region headings, labeled filters, announced updates, non-color status cues.
+Metric card
+- Anatomy: label, value, change indicator, period, optional link.
+- Variants: neutral, positive, caution, negative, loading.
+- States: default, hoverable, focus-visible, loading, unavailable.
+- Usage: one measurable concept per card; include period and unit.
+- Anti-patterns: unexplained percentages, color-only trends, unsupported decorative values.
+- Accessibility: read value and context as one label; provide text equivalent for trends.
 
-## Activity list
-- Anatomy: heading, controls, rows, pagination or continuation control.
-- Variants: standard, compact, selectable.
-- States: loading, populated, empty, refreshing, error, selected.
-- Usage: keep row structure consistent and expose local actions.
-- Anti-patterns: ambiguous row actions, clipped narrow content, unbounded loading.
-- Accessibility: semantic list or table, named rows, keyboard actions, exposed selection.
+Filter bar
+- Anatomy: search, select controls, date control, reset action, active-filter summary.
+- Variants: inline, wrapped, drawer.
+- States: default, active, loading, invalid, disabled.
+- Usage: show applied filters; make reset discoverable; preserve selections during refresh.
+- Anti-patterns: silent changes, unrelated reset behavior, unlabeled controls.
+- Accessibility: grouped controls, announced active-filter count, visual and keyboard order alignment.
 
-## Feedback region
-- Anatomy: status indicator or text, message, optional action, optional dismiss control.
-- Variants: inline, alert, toast.
-- States: info, success, warning, error, dismissible.
-- Usage: place feedback near affected content and retain it long enough to read.
-- Anti-patterns: transient errors only, vague messages, color-only status.
-- Accessibility: suitable live-region priority, clear text, recovery action, sufficient contrast.
+Empty/error state
+- Anatomy: status symbol, title, explanation, recovery action.
+- Variants: first-use empty, filtered empty, unavailable, recoverable error.
+- States: default, retrying, resolved.
+- Usage: explain the condition and available next action.
+- Anti-patterns: blame-oriented copy, dead ends, meaning conveyed by decoration alone.
+- Accessibility: clear heading, concise explanation, focusable recovery action, dynamic announcement.
+
+Overlay/feedback
+- Anatomy: backdrop or placement region, message container, close/action controls.
+- Variants: dialog, toast, tooltip, inline alert.
+- States: hidden, opening, visible, closing, dismissed.
+- Usage: match interruption to consequence; keep transient feedback non-blocking.
+- Anti-patterns: overlapping overlays, disappearing essential instructions, tooltip-only requirements.
+- Accessibility: correct role, focus behavior, escape support, reduced motion, adequate contrast and timing.
