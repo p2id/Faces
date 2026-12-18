@@ -1,6 +1,6 @@
-Positioning: Structured control; make comparison, inspection, and adjustment efficient.
-Palette rationale: Cool-neutral surfaces, graphite text, teal accent, and separate semantic states prevent ambiguity.
-Type rationale: High-legibility sans-serif; moderate line height; aligned numerals; predictable wrapping for long labels.
-Layout rules: Split summary and detail on wide screens; stacked sections on narrow screens; preserve filter context; use tables only when comparison value exceeds scan cost.
-Motion intent: Immediate updates; animate selection, expansion, and validation only; remove nonessential transitions when reduced motion is enabled.
-Avoided traps: Excessive borders, nested scrolling, ungrouped controls, modal-heavy editing, truncated critical labels.
+Positioning: Structured comparison surface for evaluating related information with minimal cognitive overhead.
+Palette rationale: Soft gray base, dark text, pale indigo selection states, and amber reserved for caution; selection also uses borders and labels.
+Type rationale: Legible sans-serif, aligned label-value pairs, and tabular numerals where useful support side-by-side review.
+Layout rules: Comparison-first rows, aligned labels, limited sticky controls, explicit horizontal overflow, and labeled stacked groups on narrow screens.
+Motion intent: Subtle transitions for adding, removing, sorting, and expanding comparison items; no theatrical movement.
+Avoided traps: Endless tables, tiny controls, color-only selection, unstable columns, forced scrolling, and dense unlabeled metrics.
