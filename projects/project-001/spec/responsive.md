@@ -1,17 +1,17 @@
-# Breakpoints
-- Small: 0–639px.
-- Medium: 640–1023px.
-- Large: 1024–1439px.
-- Wide: 1440px+.
+Breakpoints:
+- xs: 0–479px
+- sm: 480–767px
+- md: 768–1023px
+- lg: 1024–1279px
+- xl: 1280px and above
 
-## Rules
-- Small: single column, stacked cards, full-width controls, compact navigation.
-- Medium: two-column metric grid, collapsible secondary navigation, flexible content.
-- Large: persistent navigation, two- or three-column metrics, optional side-by-side detail.
-- Wide: content max-width 1280px; preserve readable text width and outer gutters.
-- Keep body text at or above 16px.
-- Maintain 44×44px minimum touch targets at all widths.
-- Reflow dialogs and drawers to near-full width on small screens.
-- Preserve primary-before-secondary action order.
-- Permit controlled horizontal overflow only for genuinely tabular content.
-- Support portrait and landscape without hiding controls or content.
+Responsive rules:
+- xs: single column, 16px page padding, collapsed navigation, stacked results, full-width primary action.
+- sm: 20px padding, two-column metrics, wrapped controls, stacked secondary actions when needed.
+- md: 24px padding, compact persistent navigation, two-column content, local overflow for wide data.
+- lg: 32px padding, expanded navigation, four-column metrics, optional 320px detail panel.
+- xl: 1440px maximum content width, 24px section gaps, readable text line length.
+- All sizes: 44px minimum interactive target, 16px minimum body text, wrapping labels, no hidden essential actions.
+- Orientation: reflow dialogs and controls while preserving keyboard order.
+- Density: support comfortable and compact data views without reducing target sizes.
+- Overflow: use local scrolling and retain table-header relationships; avoid page-level horizontal scrolling.
