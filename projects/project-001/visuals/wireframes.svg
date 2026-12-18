@@ -1,30 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-label="Generic product surface wireframe">
-<title>Generic product surface wireframe</title>
-<rect width="960" height="560" fill="#f7f8fa"/>
-<g fill="#fff" stroke="#87909c" stroke-width="2">
-<rect x="32" y="32" width="896" height="64" rx="8"/>
-<rect x="32" y="120" width="224" height="392" rx="8"/>
-<rect x="280" y="120" width="400" height="176" rx="8"/>
-<rect x="704" y="120" width="224" height="176" rx="8"/>
-<rect x="280" y="320" width="648" height="192" rx="8"/>
-</g>
-<g fill="#dce1e7">
-<rect x="56" y="54" width="140" height="20" rx="4"/>
-<rect x="744" y="54" width="72" height="20" rx="4"/>
-<rect x="832" y="54" width="72" height="20" rx="4"/>
-<rect x="56" y="150" width="144" height="16" rx="4"/>
-<rect x="56" y="188" width="152" height="12" rx="4"/>
-<rect x="56" y="218" width="128" height="12" rx="4"/>
-<rect x="304" y="150" width="240" height="24" rx="4"/>
-<rect x="304" y="196" width="320" height="12" rx="4"/>
-<rect x="728" y="150" width="128" height="24" rx="4"/>
-<rect x="728" y="196" width="144" height="12" rx="4"/>
-<rect x="304" y="350" width="176" height="20" rx="4"/>
-<rect x="304" y="390" width="568" height="12" rx="4"/>
-<rect x="304" y="420" width="520" height="12" rx="4"/>
-<rect x="304" y="450" width="600" height="12" rx="4"/>
-</g>
-<g font-family="sans-serif" font-size="14" fill="#26313d">
-<text x="48" y="25">Primary shell</text><text x="48" y="112">Navigation</text><text x="296" y="112">Overview</text><text x="720" y="112">Status</text><text x="296" y="312">Detail region</text>
-</g>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" role="img" aria-label="Generic product interface wireframe">
+<title>Generic product interface wireframe</title>
+<rect width="960" height="540" fill="#f7f8fa"/>
+<rect x="24" y="24" width="912" height="56" rx="8" fill="#fff" stroke="#cbd2d9"/>
+<rect x="48" y="44" width="120" height="16" rx="4" fill="#263238"/>
+<rect x="760" y="42" width="140" height="20" rx="10" fill="#263238"/>
+<rect x="24" y="104" width="208" height="412" rx="8" fill="#fff" stroke="#cbd2d9"/>
+<rect x="48" y="132" width="144" height="14" rx="4" fill="#263238"/>
+<rect x="48" y="176" width="152" height="36" rx="6" fill="#e8eef5"/>
+<rect x="64" y="188" width="96" height="12" rx="3" fill="#446b91"/>
+<rect x="48" y="236" width="144" height="12" rx="3" fill="#aab4bd"/>
+<rect x="48" y="268" width="132" height="12" rx="3" fill="#aab4bd"/>
+<rect x="256" y="104" width="680" height="412" rx="8" fill="#fff" stroke="#cbd2d9"/>
+<rect x="288" y="136" width="260" height="22" rx="5" fill="#263238"/>
+<rect x="288" y="172" width="360" height="12" rx="3" fill="#aab4bd"/>
+<rect x="288" y="216" width="196" height="104" rx="8" fill="#f1f4f6" stroke="#d6dce1"/>
+<rect x="504" y="216" width="196" height="104" rx="8" fill="#f1f4f6" stroke="#d6dce1"/>
+<rect x="720" y="216" width="184" height="104" rx="8" fill="#f1f4f6" stroke="#d6dce1"/>
+<rect x="288" y="352" width="616" height="16" rx="4" fill="#dfe4e8"/>
+<rect x="288" y="386" width="520" height="12" rx="3" fill="#aab4bd"/>
+<rect x="288" y="414" width="570" height="12" rx="3" fill="#aab4bd"/>
 </svg>
+Rationale: Low-fidelity geometry communicates hierarchy, navigation, content grouping, and primary-action placement without domain assumptions. Quality gates: landmarks, grouping, contrast intent, action visibility, stable spacing, and viewport fit. Path intent: /projects/project-001/sections/e/wireframes.svg. Publish only as a standalone SVG with title, viewBox, and approved neutral labels.
