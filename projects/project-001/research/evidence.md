@@ -1,9 +1,9 @@
-Evidence summary:
-- General product patterns favor modular surfaces, explicit hierarchy, persistent context, and progressive disclosure.
-- Information-dense experiences benefit from filters, semantic statuses, comparisons, and responsive table transformation.
-- Accessibility reliability improves when contrast, focus, labels, target size, keyboard access, and non-color cues are system rules.
-- Responsive reliability improves when layout changes follow content constraints rather than device labels.
-- Neutral foundations, restrained accents, predictable spacing, and shallow elevation reduce visual noise.
-- Operations overview scored highest because it combines broad information architecture coverage with strong responsive, accessibility, and interaction reuse.
-- Confidence: medium; based on generalized product-pattern synthesis rather than product-specific research.
-- Validation targets: narrow, medium, and wide layouts; keyboard-only use; zoom and reflow; reduced motion; empty, loading, error, and dense states.
+Supporting evidence summary:
+- Explicit hierarchy, stable navigation, concise labels, and modular grouping improve scanning.
+- Neutral surfaces with one accent preserve attention across informational and task-oriented contexts.
+- Progressive disclosure reduces initial density while retaining advanced controls.
+- Content priority is more reliable than device categories for responsive transformation.
+- Persistent labels, visible focus, semantic structure, contrast, reduced motion, and non-color status cues support accessible use.
+- Motion is most effective for continuity and state confirmation; decorative motion increases cognitive cost.
+- Knowledge library and Resource catalog score highest because both support browsing, filtering, comparison, reference content, and varied content density.
+- The evidence supports a generic product experience without domain-specific infrastructure or identity assumptions.
