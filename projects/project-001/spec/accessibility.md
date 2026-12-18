@@ -1,14 +1,16 @@
-# Accessibility Targets
+Targets:
 - Meet WCAG 2.2 AA.
-- Provide keyboard access and visible focus for every interactive element.
-- Use focus indication equivalent to 2px minimum and 3:1 contrast.
-- Meet 4.5:1 contrast for normal text, 3:1 for large text and controls.
-- Provide 44×44px minimum touch targets.
-- Use native landmarks, headings, labels, lists, buttons, and form relationships.
-- Keep visual and reading order logical during responsive reflow.
-- Announce loading, validation, success, and error changes through suitable live regions.
-- Provide persistent form labels, instructions, related errors, and recovery actions.
-- Honor reduced-motion preferences.
-- Provide meaningful alternatives for non-text content; mark decorative content appropriately.
-- Support 200% zoom and 400% reflow without loss of function.
-- Never use color as the sole status or error indicator.
+- Text contrast: 4.5:1 normal text; 3:1 large text.
+- Non-text contrast: 3:1 for controls, focus indicators, and meaningful graphics.
+- Keyboard: all functions operable by keyboard; visible focus; logical order; no traps.
+- Pointer and touch: minimum 44×44 CSS pixel targets with separation.
+- Structure: one page-level heading plus logical headings and landmarks.
+- Names: every control has an accessible name; icon-only controls include labels.
+- Forms: visible labels, programmatic associations, instructions, linked errors, no placeholder-only labels.
+- Dynamic content: polite status announcements; assertive alerts only for urgent errors.
+- Dialogs: focus entry, containment, restoration, title, description, and escape behavior.
+- Tables: captions or names, scoped headers, preserved row/column relationships.
+- Motion: honor prefers-reduced-motion; never require animation to understand state.
+- Color: pair color with text, icon, pattern, or shape.
+- Zoom/reflow: usable at 200% zoom and 400% reflow without loss of essential content.
+- Language: declare document language and use plain, predictable labels.
