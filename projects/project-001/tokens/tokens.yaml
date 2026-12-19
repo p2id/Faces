@@ -1,68 +1,59 @@
-meta:
-  project: project-001
-  date: 2026-12-18
-  layer: semantic
 color:
   surface:
-    canvas: "{color.neutral.0}"
-    default: "{color.neutral.50}"
-    raised: "{color.neutral.0}"
-    sunken: "{color.neutral.100}"
-    inverse: "{color.neutral.900}"
+    canvas: "#FFFFFF"
+    raised: "#F8FAFC"
+    sunken: "#F1F5F9"
+    inverse: "#0F172A"
   text:
-    primary: "{color.neutral.900}"
-    secondary: "{color.neutral.600}"
-    muted: "{color.neutral.500}"
-    inverse: "{color.neutral.0}"
-    disabled: "{color.neutral.400}"
-    link: "{color.blue.700}"
+    primary: "#0F172A"
+    secondary: "#475569"
+    muted: "#64748B"
+    inverse: "#FFFFFF"
+    link: "#1D4ED8"
   border:
-    default: "{color.neutral.300}"
-    subtle: "{color.neutral.200}"
-    strong: "{color.neutral.500}"
-    focus: "{color.blue.600}"
-  action:
-    primary: "{color.blue.700}"
-    primaryHover: "{color.blue.800}"
-    primaryPressed: "{color.blue.900}"
-    secondary: "{color.neutral.0}"
-    destructive: "{color.red.700}"
+    default: "#CBD5E1"
+    strong: "#94A3B8"
+    subtle: "#E2E8F0"
+    focus: "#2563EB"
+  accent:
+    default: "#2563EB"
+    hover: "#1D4ED8"
+    pressed: "#1E40AF"
+    subtle: "#DBEAFE"
   status:
-    info: "{color.blue.700}"
-    success: "{color.green.700}"
-    warning: "{color.amber.700}"
-    error: "{color.red.700}"
-    neutral: "{color.neutral.600}"
+    info: "#2563EB"
+    success: "#15803D"
+    warning: "#A16207"
+    error: "#B91C1C"
+    neutral: "#64748B"
 typography:
-  family:
-    sans: "system-ui, sans-serif"
-    mono: "ui-monospace, monospace"
+  fontFamily:
+    sans: "Inter, system-ui, sans-serif"
+    mono: "ui-monospace, SFMono-Regular, monospace"
   size:
     xs: "0.75rem"
     sm: "0.875rem"
     md: "1rem"
     lg: "1.125rem"
     xl: "1.5rem"
-    display: "2rem"
+    xxl: "2rem"
+  lineHeight:
+    tight: "1.2"
+    normal: "1.5"
+    relaxed: "1.65"
   weight:
     regular: 400
     medium: 500
     semibold: 600
     bold: 700
-  lineHeight:
-    tight: 1.2
-    normal: 1.5
-    relaxed: 1.7
 spacing:
   "0": "0"
   "1": "0.25rem"
   "2": "0.5rem"
   "3": "0.75rem"
   "4": "1rem"
-  "5": "1.25rem"
   "6": "1.5rem"
   "8": "2rem"
-  "10": "2.5rem"
   "12": "3rem"
   "16": "4rem"
 radius:
@@ -75,50 +66,51 @@ border:
   thin: "1px"
   thick: "2px"
 shadow:
-  none: "none"
-  sm: "0 1px 2px rgb(0 0 0 / 0.08)"
-  md: "0 4px 12px rgb(0 0 0 / 0.12)"
-  lg: "0 12px 32px rgb(0 0 0 / 0.16)"
+  none: "0 0 0 transparent"
+  sm: "0 1px 2px rgb(15 23 42 / 0.08)"
+  md: "0 4px 12px rgb(15 23 42 / 0.12)"
+  lg: "0 12px 32px rgb(15 23 42 / 0.16)"
 opacity:
   disabled: 0.5
   muted: 0.7
   overlay: 0.6
 motion:
   duration:
-    instant: "0ms"
-    fast: "100ms"
-    normal: "180ms"
-    slow: "280ms"
+    fast: "120ms"
+    normal: "200ms"
+    slow: "320ms"
   easing:
     standard: "cubic-bezier(0.2, 0, 0, 1)"
-    emphasized: "cubic-bezier(0.2, 0, 0, 0.2)"
-  reduced: "0ms"
+    emphasized: "cubic-bezier(0.2, 0, 0, 1)"
+  reduced: "none"
 layout:
-  contentMax: "90rem"
-  textMax: "45rem"
-  sidebar: "16rem"
-  detailPanel: "20rem"
-  gutter: "{spacing.6}"
+  contentMax: "75rem"
+  readingMax: "45rem"
+  navWidth: "15rem"
+  panelWidth: "22.5rem"
+  pagePadding: "{spacing.4}"
+  sectionGap: "{spacing.8}"
 size:
   controlHeight: "2.75rem"
-  controlHeightSm: "2.25rem"
   iconSm: "1rem"
   iconMd: "1.25rem"
   iconLg: "1.5rem"
-  focusRing: "2px"
+  focusRing: "0.1875rem"
 zIndex:
   base: 0
   sticky: 10
-  dropdown: 20
-  toast: 30
-  dialog: 40
-  tooltip: 50
+  dropdown: 100
+  overlay: 200
+  modal: 300
+  toast: 400
+  tooltip: 500
 state:
   hoverOpacity: 0.92
   pressedOpacity: 0.84
   disabledOpacity: "{opacity.disabled}"
   focusRingColor: "{color.border.focus}"
   focusRingWidth: "{size.focusRing}"
-  selectedSurface: "{color.blue.50}"
-  invalidBorder: "{color.status.error}"
-  successBorder: "{color.status.success}"
+  selectedSurface: "{color.accent.subtle}"
+  errorBorder: "{color.status.error}"
+  successText: "{color.status.success}"
+  loadingOpacity: 0.65
