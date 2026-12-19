@@ -1,6 +1,6 @@
-Positioning: Editorial knowledge surface balancing discovery, depth, and focused reading.
-Palette rationale: Light neutral background, charcoal text, restrained teal accent, and soft dividers create a disciplined reading field.
-Type rationale: Readable sans-serif with optional restrained display emphasis; controlled line length and leading support sustained reading.
-Layout rules: Featured entry followed by categorized sections, clear breadcrumbs, predictable filters, modular content widths, and mobile priority for title, summary, and primary action.
-Motion intent: Minimal reveal for deferred sections and saved-state confirmation; preserve reading position and support reduced motion.
-Avoided traps: Oversized hero treatment, autoplay media, hidden taxonomy, uncontrolled infinite scroll, ornamental animation, and excessive visual personalization.
+Positioning: Content-led planning surface that makes upcoming priorities easy to scan.
+Palette rationale: soft stone, ink, pale blue, and restrained coral for exceptions add warmth while preserving semantic clarity.
+Type rationale: readable sans-serif body with modest display scale for dates; avoid decorative type that weakens scanning.
+Layout rules: use an asymmetric but bounded composition; feature the next priority first; group supporting items in cards; preserve source order when collapsing to one column.
+Motion intent: use subtle emphasis transitions when date or priority changes; avoid parallax and auto-rotation.
+Avoided traps: fragmented magazine composition; oversized hero areas; novelty interactions; low-contrast captions; decoration competing with schedule content.
