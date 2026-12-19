@@ -1,27 +1,17 @@
-mindmap
-  root((Product UI tokens))
-    Color
-      canvas: #F7F8FA
-      surface: #FFFFFF
-      ink: #202832
-      muted: #68727E
-      accent: #2457D6
-      danger: #B42318
-    Spacing
-      base: 4px
-      scale: 4, 8, 12, 16, 24, 32
-    Type
-      family: system sans
-      sizes: 12, 14, 16, 20, 28
-      line-height: 1.4
-    Shape
-      radius: 4, 8
-      border: 1px solid #D4D9E0
-    Motion
-      duration: 120ms
-      easing: ease-out
-      reduced-motion: none
-    Quality
-      contrast: WCAG AA
-      focus: visible
-      target: 44px minimum
+graph LR
+A[Foundation]-->B[Color]
+A-->C[Typography]
+A-->D[Spacing]
+A-->E[Shape]
+A-->F[Motion]
+B-->B1[Canvas #F7F8FA]
+B-->B2[Surface #FFFFFF]
+B-->B3[Text #253044]
+B-->B4[Action #2559D6]
+B-->B5[Critical #B42318]
+C-->C1[Sans 14/20]
+C-->C2[Heading 24/32]
+D-->D1[4 8 12 16 24 32]
+E-->E1[Radius 6 8 10]
+F-->F1[150ms ease-out]
+Rationale: Primitive tokens remain stable; semantic mappings permit theme changes without structural changes. Gates: contrast, focus visibility, spacing consistency, text expansion, and reduced-motion fallback.
