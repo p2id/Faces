@@ -1,14 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 360" role="img" aria-label="Responsive layout rules">
-<title>Responsive layout rules</title>
-<rect width="960" height="360" fill="#f7f8fa"/>
-<g fill="#fff" stroke="#87909c" stroke-width="2">
-<rect x="32" y="48" width="280" height="240" rx="8"/>
-<rect x="340" y="48" width="280" height="240" rx="8"/>
-<rect x="648" y="48" width="280" height="240" rx="8"/>
-</g>
-<g font-family="sans-serif" fill="#202832" font-size="15">
-<text x="56" y="82">Compact · 0–639px</text><text x="56" y="120">Single column</text><text x="56" y="148">Collapsed navigation</text><text x="56" y="176">Stacked actions</text><text x="56" y="204">No horizontal scroll</text>
-<text x="364" y="82">Medium · 640–1023px</text><text x="364" y="120">Flexible two-region grid</text><text x="364" y="148">Condensed navigation</text><text x="364" y="176">Wrapped actions</text><text x="364" y="204">Priority preserved</text>
-<text x="672" y="82">Wide · 1024px+</text><text x="672" y="120">Three-region shell</text><text x="672" y="148">Persistent navigation</text><text x="672" y="176">Grouped actions</text><text x="672" y="204">Maximum width: 1280px</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 300" role="img" aria-label="Responsive layout bands">
+<title>Responsive layout bands</title>
+<g font-family="sans-serif" fill="#253044">
+<rect x="24" y="48" width="220" height="180" rx="8" fill="#fff" stroke="#d8dde6"/>
+<rect x="270" y="48" width="320" height="180" rx="8" fill="#fff" stroke="#d8dde6"/>
+<rect x="616" y="48" width="340" height="180" rx="8" fill="#fff" stroke="#d8dde6"/>
+<text x="48" y="82" font-size="18" font-weight="700">Compact</text><text x="48" y="108" font-size="14">0–599 px</text><text x="48" y="144" font-size="13">Single column</text><text x="48" y="166" font-size="13">Collapsed navigation</text><text x="48" y="188" font-size="13">44 px targets</text>
+<text x="294" y="82" font-size="18" font-weight="700">Adaptive</text><text x="294" y="108" font-size="14">600–959 px</text><text x="294" y="144" font-size="13">Flexible columns</text><text x="294" y="166" font-size="13">Persistent context</text><text x="294" y="188" font-size="13">Fluid spacing</text>
+<text x="640" y="82" font-size="18" font-weight="700">Expanded</text><text x="640" y="108" font-size="14">960 px and above</text><text x="640" y="144" font-size="13">Full navigation</text><text x="640" y="166" font-size="13">Multi-column layout</text><text x="640" y="188" font-size="13">Maximum content width</text>
 </g>
 </svg>
+Rules: Reflow before clipping; preserve reading order; keep primary actions reachable; maintain 44×44 px targets; support keyboard traversal, 200% zoom, text expansion, and reduced motion.
