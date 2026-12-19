@@ -1,40 +1,30 @@
+# Product experience specification
+Date: 2026-12-19
 Project: project-001
-Date: 2026-12-18
-Purpose: Generic, neutral product interface for reviewing structured information and taking clear, low-risk actions.
 
-Surfaces:
-- Workspace: navigation, page header, metrics, filters, results.
-- Detail view: title, properties, history, contextual actions.
-- Overlay: dialog, toast, tooltip, inline alert.
-- Narrow view: collapsed navigation, stacked content, bottom action group.
+## Surfaces
+- Primary workspace: navigation, page header, summary, content region, contextual actions.
+- Focus surface: modal or side panel for review and editing.
+- Feedback surface: inline status, toast, loading, empty, and error messages.
+- Narrow surface: compact navigation, stacked content, and card-based data presentation.
 
-Sections:
-1. Global shell
-2. Page header
-3. Summary metrics
-4. Filter controls
-5. Results collection
-6. Feedback states
-7. Detail view
-8. Footer links
+## Sections
+1. Header: product label, page title, description, primary action.
+2. Navigation: Overview, Activity, Settings; active item is distinct.
+3. Summary: three metric cards with label, value, and context.
+4. Content: search, filters, table, cards, pagination.
+5. Detail panel: title, fields, validation, Cancel, Save.
+6. Feedback: status message, retry action, contextual guidance.
+7. Footer: version text and secondary links.
 
-Real content examples:
+## Real content examples
 - Title: “Overview”
-- Description: “Review current activity and recent changes.”
-- Actions: “Create item”, “Export”, “Reset filters”, “Close”
-- Metrics: “Active items — 128”; “Pending review — 16”; “Completed — 842”; “Change rate — 7.4%”
-- Search placeholder: “Search items”
-- Filter: “Status”; options: “All statuses”, “Active”, “Pending”, “Complete”
-- Columns: “Item”, “Status”, “Updated”, “Value”, “Actions”
-- Rows: “Item 1042 — Active — Dec 18, 2026 — 84”; “Item 1041 — Pending — Dec 17, 2026 — 62”
-- Empty message: “No items match the selected filters.”
-- Error message: “Results could not be loaded. Try again.”
-- Success message: “Item created successfully.”
-- Confirmation: “Delete this item? This action cannot be undone.”
-- Detail labels: “Status”, “Created”, “Last updated”, “Notes”
-- Pagination: “Showing 1–20 of 128”
-
-Content rules:
-- Use sentence case, direct labels, explicit units, and unambiguous dates.
-- Pair icons with accessible names and do not use color as the only state signal.
-- Avoid ambiguous, promotional, deceptive, or emotional wording.
+- Description: “Review current status and recent changes.”
+- Metrics: “Active items — 24”; “Completion — 78%”; “Open tasks — 6”
+- Search: “Search items”
+- Filter: “Status”; options: “All”, “Active”, “Completed”
+- Empty: “No items match these filters.”
+- Error: “Unable to load this section.”
+- Actions: “Apply filters”, “Clear filters”, “Save changes”, “Cancel”, “Try again”
+- Confirmation: “Changes saved.”
+- Columns: “Name”, “Status”, “Updated”, “Actions”
