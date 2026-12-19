@@ -1,89 +1,75 @@
 ===PATTERNS_MD===
-Project: project-001 | Date: 2026-11-28
-
-DOMINANT
-- Modular cards, compact tables, persistent filters, clear status labels, restrained borders, progressive disclosure, responsive stacking.
-
-EMERGING
-- Design tokens, density controls, inline previews, contextual empty states, command-style navigation, motion as state confirmation.
-
-DEPRECATED
-- Excessive gradients, decorative dashboards, low-contrast tertiary text, hover-only actions, icon-only navigation, modal-first flows.
-
-OUTLIER
-- Asymmetric editorial grids, oversized numeric anchors, edge-to-edge data views, monochrome status systems, vertical timeline summaries.
-
-EXTRACTED DNA
-- Visual: neutral canvas, one controlled accent, 8px spacing rhythm, 10–12px radii, thin separators, compact icons, clear hierarchy.
-- Interactional: visible primary action, reversible changes, inline validation, persistent filters, keyboard-complete navigation, progressive disclosure.
-- Accessibility: WCAG AA contrast target, visible focus, non-color status cues, minimum 44px targets, semantic structure, reduced-motion support.
-- Responsive: three-column desktop, two-column tablet, one-column mobile; tables become prioritized cards; secondary controls move to a filter sheet.
-
-CANDIDATE DOMAINS
-- Asset catalog: Browse, filter, compare, and inspect structured items and their states.
-- Status monitor: Review conditions, alerts, dependencies, and recent state changes.
-- Media library: Organize, preview, tag, and retrieve varied content.
-- Learning catalog: Discover, compare, and sequence reusable learning units.
-- Travel planner: Assemble destinations, dates, constraints, and reservations.
-- Resource calendar: View capacity, availability, conflicts, and allocations.
-
-WEIGHTED SCORING MATRIX
-Weights: clarity 30%, repeat-use fit 25%, visual range 20%, accessibility 15%, responsive fit 10%.
-- Asset catalog: 5/5/5/5/5 = 5.00
-- Status monitor: 5/5/4/5/4 = 4.75
-- Media library: 4/4/5/4/5 = 4.30
-- Learning catalog: 4/4/4/5/4 = 4.10
-- Travel planner: 4/3/5/4/4 = 3.95
-- Resource calendar: 5/4/4/4/4 = 4.35
-
-SELECTED DOMAIN RATIONALE
-- Asset catalog scores highest and supports strong hierarchy, repeatable components, meaningful states, varied density, and reliable responsive transformation.
-
-CYCLE LOCK
-- Lock domain, scoring weights, core tokens, hierarchy, accessibility baseline, and responsive rules for the 2026-11-28 cycle under project-001.
-
-FALLBACK RULE
-- If the selected domain cannot support the required content model, use resource calendar while preserving tokens, interaction rules, accessibility targets, and responsive behavior.
+Project: project-001
+Date: 2026-12-19
+Dominant patterns: clear page titles; persistent primary navigation; grouped cards; one primary action per region; progressive disclosure; semantic status treatment; responsive single-column fallback.
+Emerging patterns: command-style search; contextual filters; density controls; inline validation; fluid spacing; reduced-motion defaults.
+Deprecated patterns: ornamental gradients; icon-only controls; hidden navigation; color-only status; modal-heavy flows; auto-playing motion.
+Outlier patterns: asymmetric editorial grids; edge-to-edge data views; compressed utility panels; use only when hierarchy and readability remain explicit.
+Visual DNA: neutral surfaces; restrained accent; 8px spacing base; 12px radius; thin dividers; strong contrast; low decoration.
+Interactional DNA: predictable focus order; explicit labels; reversible changes; confirmation for destructive actions; inline feedback; keyboard-complete controls.
+Accessibility DNA: WCAG 2.2 AA target; visible focus; 44px minimum touch targets; labels independent of placeholders; text-plus-color status; reduced-motion support.
+Responsive DNA: mobile-first; one column below 720px; two columns from 960px; 1200px maximum content width; narrow-screen actions remain easy to reach; dense tables become labeled stacks.
+Candidate domains:
+1. Schedule planning — organize dates, priorities, conflicts, and upcoming items.
+2. Learning library — browse, filter, and resume structured educational content.
+3. Inventory overview — inspect categories, quantities, thresholds, and item details.
+4. Travel planning — assemble dates, routes, reservations, and preparation tasks.
+5. Wellness tracking — review routines, measurements, trends, and reminders without clinical claims.
+6. Document workspace — organize, review, filter, and annotate structured documents.
+Scoring weights: clarity 25; repeat-use value 20; responsive fit 15; accessibility fit 15; differentiation 10; scalability 15.
+Weighted scores, 1–5 scale:
+Schedule planning: 5,5,4,5,4,5 = 4.80/5
+Learning library: 5,4,5,5,3,5 = 4.60/5
+Inventory overview: 4,5,4,4,3,5 = 4.25/5
+Travel planning: 4,4,3,4,5,4 = 3.95/5
+Wellness tracking: 4,4,4,5,4,4 = 4.15/5
+Document workspace: 4,5,5,5,3,5 = 4.55/5
+Selected domain rationale: Schedule planning has the strongest combined clarity, repeat-use value, responsive fit, accessibility fit, and scalable information structure.
+Cycle lock: retain the selected domain, navigation model, semantic tokens, accessibility baseline, and Direction A during this cycle; allow only content, spacing, and non-structural refinements.
+Fallback rule: if schedule planning cannot produce a clear first-view hierarchy and accessible narrow-screen flow, switch to Document workspace while retaining the same DNA and scoring weights.
 
 ===EVIDENCE_MD===
-- Reusable product patterns favor modular information surfaces over ornamental composition.
-- Persistent filters, explicit status encoding, and stable context reduce navigation effort.
-- Neutral foundations with one accent support broad reuse and clear emphasis.
-- Contrast, text labels, focus visibility, and non-color cues establish a dependable accessibility baseline.
-- Dense tables require prioritized card transformation on narrow screens rather than simple scaling.
-- Motion is most valuable for state confirmation, hierarchy, and spatial continuity.
-- Asset catalog provides the broadest reusable component vocabulary and the highest weighted score.
-- Evidence status: directional synthesis; validate content density, contrast, keyboard paths, focus visibility, and narrow-screen layouts before release.
+Evidence summary:
+- Repeated-use interfaces benefit from persistent navigation, clear location cues, and one dominant action per region.
+- Grouped content and progressive disclosure reduce initial complexity while preserving detail.
+- Neutral surfaces with one restrained accent support hierarchy and long-session readability.
+- Text-plus-color status treatment is more robust than color alone.
+- Visible focus, semantic labels, adequate touch targets, and reduced motion are baseline requirements.
+- Responsive quality improves when content order, action priority, and dense-content transformations are defined early.
+- Schedule planning scored highest because it combines recurring utility, structured content, responsive range, and low dependence on specialized visual language.
+Confidence: medium-high for reusable interface conventions; medium for domain selection because no product-specific evidence was supplied.
+Application: treat these findings as design constraints rather than claims about an existing product.
 
 ===DIRECTION_A===
-Positioning: Quiet Utility — calm, precise, information-first product experience.
-Palette rationale: Warm off-white canvas, graphite text, slate surfaces, and one cobalt accent support long sessions and clear emphasis.
-Type rationale: Neutral sans serif with tabular numerals improves scanning, metadata alignment, and comparison.
-Layout rules: 12-column desktop grid, compact cards, persistent filter rail, one dominant title, inline detail expansion, stacked mobile sections.
-Motion intent: 120–180ms fades and position-preserving expansion; honor reduced-motion preferences.
-Avoided traps: Gradients, glass effects, decorative imagery, hidden filters, color-only status, and excessive card nesting.
+Positioning: Calm operational planning focused on rapid orientation and low visual noise.
+Palette rationale: warm white, graphite, muted slate, and indigo accent support focus, contrast, and clear state separation.
+Type rationale: legible sans-serif with tabular numerals for dates and times; limited weights preserve compact hierarchy.
+Layout rules: place title and date context first; keep the primary action nearby; use an agenda as the main column; place secondary overview in a restrained side panel; collapse to one column below 960px.
+Motion intent: use short opacity and position transitions for filtering and panel reveal; honor reduced-motion preferences.
+Avoided traps: dashboard overload; decorative charts; hidden actions; color-only urgency; excessive badges; dense ungrouped lists.
 
 ===DIRECTION_B===
-Positioning: Structured Signal — rapid scanning through prioritized states and clear summaries.
-Palette rationale: Cool gray foundation with indigo primary, restrained amber caution, and deep red for critical states; pair every semantic color with text or an icon.
-Type rationale: Legible sans serif with strong weight contrast and monospaced numerals for identifiers and metrics.
-Layout rules: Dense summary strip, segmented status filters, two-column desktop detail view, sticky comparison controls, ordered mobile sections.
-Motion intent: Subtle pulse only for newly changed critical states; use brief confirmation transitions elsewhere.
-Avoided traps: Alarmist red surfaces, flashing indicators, auto-advancing content, hover-dependent meaning, and unbounded density.
+Positioning: Structured command surface for dense schedules and rapid prioritization.
+Palette rationale: cool gray foundation, teal accent, and amber exception state create crisp distinction without excessive saturation.
+Type rationale: neutral sans-serif with compact labels, strong numeric alignment, and clear metadata-to-action contrast.
+Layout rules: use a filter rail on wide screens; center the grouped timeline or list; reveal details in a side panel; stack rail and details below 960px.
+Motion intent: favor immediate state changes and minimal sliding; use motion only to preserve spatial continuity.
+Avoided traps: over-compressed rows; icon-dependent meaning; nested panels; unbounded scrolling; ambiguous selected states; excessive filter controls.
 
 ===DIRECTION_C===
-Positioning: Editorial Index — spacious discovery and comparison within a structured catalog.
-Palette rationale: Soft stone base, ink text, muted teal accent, and pale tonal panels create distinction without noise.
-Type rationale: Neutral sans serif for controls with a restrained display face for section titles; preserve predictable wrapping and fallback behavior.
-Layout rules: Aligned asymmetric card grid, larger preview region, grouped filters above content, generous section spacing, single-column mobile flow.
-Motion intent: Gentle shared-position transitions between index and detail; no parallax or continuous animation.
-Avoided traps: Ambiguous composition, oversized titles, ornamental imagery, inconsistent card heights, and weak focus states.
+Positioning: Content-led planning surface that makes upcoming priorities easy to scan.
+Palette rationale: soft stone, ink, pale blue, and restrained coral for exceptions add warmth while preserving semantic clarity.
+Type rationale: readable sans-serif body with modest display scale for dates; avoid decorative type that weakens scanning.
+Layout rules: use an asymmetric but bounded composition; feature the next priority first; group supporting items in cards; preserve source order when collapsing to one column.
+Motion intent: use subtle emphasis transitions when date or priority changes; avoid parallax and auto-rotation.
+Avoided traps: fragmented magazine composition; oversized hero areas; novelty interactions; low-contrast captions; decoration competing with schedule content.
 
 ===DIRECTION_SELECTION===
-Selected: Direction A — Quiet Utility.
-Rationale: Best fit for the locked asset-catalog domain; maximizes neutrality, reuse, dense-content clarity, accessibility, and responsive reliability.
-Secondary influence: Use Direction B status semantics and Direction C grouping only when they preserve the locked hierarchy.
-Decision status: Approved for 2026-11-28 under project-001; domain, palette family, and layout-system changes require a new cycle.
+Selected direction: Direction A.
+Rationale: best balance of clarity, accessibility, responsive stability, repeated-use efficiency, and broad reuse.
+Secondary reference: Direction B may inform dense lists, filters, and priority states.
+Limited use: Direction C may support content-led surfaces but is not the default visual expression.
+Decision lock: retain Direction A through the current cycle; reassess only after hierarchy, narrow-screen flow, focus order, and status comprehension are validated.
 
 ===CHANGELOG_ENTRY===
-2026-11-28 | project-001 | Added pattern inventory, evidence summary, candidate-domain scoring, cycle lock, fallback rule, three design directions, and direction selection. Selected asset catalog with Direction A: Quiet Utility.
+2026-12-19 | project-001 | Added pattern inventory, evidence summary, six candidate domains, weighted scoring matrix, selected schedule-planning domain, three design directions, Direction A selection, cycle lock, fallback rule, accessibility baseline, and responsive constraints.
