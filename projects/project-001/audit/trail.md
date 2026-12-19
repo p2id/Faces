@@ -1,8 +1,10 @@
 # Audit trail
-- Project: `project-001`
-- Date: `2026-12-02`
-- Scope: sections E–H covering structure, states, tokens, responsive behavior, flows, specimens, documentation, and indexes.
-- Representation rationale: SVG expresses geometry; Mermaid expresses relationships and transitions; HTML verifies semantic structure; Markdown records rationale, gates, paths, and decisions.
-- Quality gates: syntax, hierarchy, state completeness, token integrity, responsive reflow, accessibility semantics, keyboard path, contrast, content clarity, path consistency, and cross-file alignment.
-- Path intent: artifacts remain in dedicated project and section directories without duplicate canonical files.
-- Change rule: record date, scope, rationale, affected paths, gate result, and unresolved gaps for every revision.
+- Project: project-001
+- Date: 2026-12-19
+- Scope: Sections E–H; generic product experience; presentation layer only
+- Rationale: SVG records structure and responsive intent; MMD records sequence and token relationships; HTML demonstrates semantic composition; Markdown records governance.
+- Quality gates: reflow; keyboard access; visible focus; contrast; hierarchy; landmarks; target size; text expansion; reduced motion; loading, empty, unavailable, error, and completion states.
+- Review status: Ready for structured review.
+- Traceability rule: Map every visual decision to a token, state, breakpoint, or accessibility requirement.
+- Repository intent: Store project artifacts under `/projects/project-001/`; keep shared rules centralized.
+- Publishing rule: Publish only validated, internally consistent artifacts with dated metadata and no unresolved critical gaps.
