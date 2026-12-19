@@ -1,15 +1,14 @@
-Budgets:
-- Critical CSS: ≤50 KB compressed.
-- Initial JavaScript: ≤170 KB compressed.
-- Initial payload: ≤500 KB compressed, excluding deferred media.
-- First Contentful Paint: ≤1.8 seconds.
-- Largest Contentful Paint: ≤2.5 seconds on a mid-tier mobile connection.
-- Interaction to Next Paint: ≤200 ms for common actions.
+# Performance budgets
+- Initial HTML: ≤30 KB compressed.
+- Critical CSS: ≤20 KB compressed.
+- Initial route JavaScript: ≤170 KB compressed.
+- Initial transfer: ≤450 KB compressed, excluding selected media.
+- First Contentful Paint: ≤1.8s.
+- Largest Contentful Paint: ≤2.5s on a mid-tier mobile connection.
+- Interaction to Next Paint: ≤200ms for common interactions.
 - Cumulative Layout Shift: ≤0.1.
-- Usable shell: ≤3 seconds on a mid-tier mobile connection.
-- Fonts: maximum 2 families and 4 weights; preload only the primary text face.
-- Images: lazy-load below-the-fold media and provide dimensions, responsive sources, and modern formats.
-- Collections: paginate or progressively reveal large sets; virtualize above 100 visible records.
-- Rendering: reserve async space, avoid layout shifts, and batch non-critical updates.
-- Motion: 100–200ms transitions; disable non-essential motion for reduced-motion preferences.
-- Resilience: retain useful structure during delayed content and provide retry without full-page reload.
+- Visible list: paginate or virtualize beyond 100 items.
+- Images: responsive formats, reserved dimensions, lazy loading below the fold.
+- Fonts: maximum two families and four weights; avoid render blocking.
+- Motion: prefer transform and opacity; avoid layout-triggering animation.
+- Resilience: show loading feedback within 200ms and actionable errors without blocking unaffected content.
