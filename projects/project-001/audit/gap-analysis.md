@@ -1,10 +1,11 @@
 # Gap analysis
-| Area | Coverage | Remaining gap | Resolution gate |
-|---|---|---|---|
-| Structure | Complete | Representative content scale needs review | Confirm hierarchy and measure |
-| States | Broad | Recovery wording is generic | Validate every entry and exit path |
-| Tokens | Defined | Theme values are unassigned | Map semantic tokens and check contrast |
-| Responsive | Defined | Thresholds need calibration | Test narrow, medium, wide, and text zoom |
-| Accessibility | Baseline | Manual and automated checks pending | Pass keyboard, focus, contrast, semantics |
-| Documentation | Complete | Revision record requires maintenance | Update audit trail on material change |
-Writing rule: state observable behavior, constraints, rationale, and acceptance criteria; avoid unsupported claims or implied dependencies. Publishing rule: release only when gates pass, gaps have measurable resolution criteria, all paths use `project-001`, and all artifacts use date `2026-12-02`.
+| Area | Coverage | Gap | Priority | Closure |
+|---|---|---|---|---|
+| Layout | Core wireframe | Test long content | Medium | Validate expanded text and narrow widths |
+| States | Matrix included | Add loading and unavailable examples | Medium | Demonstrate before release |
+| Accessibility | Requirements listed | Run contrast and keyboard checks | High | No critical failures |
+| Responsiveness | Three bands | Test intermediate widths | Medium | Confirm no clipping or overlap |
+| Content | Neutral sample copy | Final copy not supplied | Low | Use concise, non-assumptive language |
+| Motion | Fallback rule | No motion specimen | Low | Provide static fallback |
+Documentation rule: Record evidence, date, status, and closure criterion; do not infer completion from intent.
+Publishing rule: High-priority gaps block publication; medium gaps require mitigation; low gaps require a follow-up note.
