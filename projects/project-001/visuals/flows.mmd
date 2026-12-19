@@ -1,13 +1,13 @@
 flowchart TD
-  A[Open product surface] --> B[Review overview]
-  B --> C{Content available}
-  C -->|Yes| D[Open detail region]
-  C -->|No| E[Show neutral empty guidance]
-  D --> F{Control valid}
-  F -->|Yes| G[Apply visible change]
-  F -->|No| H[Show inline correction]
-  G --> I[Confirm resulting state]
-  H --> F
-  E --> J[Offer safe next view]
-  I --> K[Return to overview]
-  J --> K
+A[Entry]-->B[Orient]
+B-->C{Content available?}
+C--No-->D[Show empty guidance]
+C--Yes-->E[Review summary]
+E-->F[Inspect detail]
+F-->G{Action valid?}
+G--No-->H[Show inline correction]
+G--Yes-->I[Confirm action]
+I-->J[Show completion state]
+D-->K[Offer safe next step]
+H-->F
+Rationale: The sequence keeps context visible and makes empty, invalid, and completed states explicit. Each branch has a recoverable next step.
