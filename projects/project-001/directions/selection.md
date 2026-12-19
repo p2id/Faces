@@ -1,5 +1,5 @@
-Selected direction: Direction B.
-Rationale: It best supports the selected knowledge-library domain through explicit comparison, accessible state communication, responsive transformation, and reusable content structures. Direction A is the compact retrieval variant; Direction C is the sustained-reading variant.
-Decision criteria: Hierarchy 30%, accessibility 25%, responsive resilience 20%, reuse 15%, motion restraint 10%.
-Cycle lock: Lock Direction B, palette roles, type hierarchy, comparison layout rules, focus behavior, spacing rhythm, and reduced-motion behavior for 2026-12-18.
-Fallback rule: Use Direction A when comparison density is low. Use Direction C only when sustained reading is primary. Preserve semantic colors, labels, focus behavior, spacing, and reduced-motion behavior in every variant.
+Selected direction: Direction A.
+Rationale: best balance of clarity, accessibility, responsive stability, repeated-use efficiency, and broad reuse.
+Secondary reference: Direction B may inform dense lists, filters, and priority states.
+Limited use: Direction C may support content-led surfaces but is not the default visual expression.
+Decision lock: retain Direction A through the current cycle; reassess only after hierarchy, narrow-screen flow, focus order, and status comprehension are validated.
