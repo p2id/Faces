@@ -1,27 +1,15 @@
-<!doctype html>
-<html lang="en">
-<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Generic UI specimens</title></head>
-<body>
-<main>
-<section aria-labelledby="primary-heading">
-<h1 id="primary-heading">Primary heading</h1>
-<p>Supporting text establishes context using concise, replaceable content.</p>
-<button type="button">Primary action</button>
-<button type="button">Secondary action</button>
-</section>
-<section aria-labelledby="input-heading">
-<h2 id="input-heading">Input specimen</h2>
-<label for="field">Descriptive label</label>
-<input id="field" name="field" aria-describedby="hint">
-<p id="hint">Optional guidance appears before validation.</p>
-</section>
-<section aria-labelledby="state-heading">
-<h2 id="state-heading">State specimens</h2>
-<p role="status">Loading status</p>
-<p>No content is available yet.</p>
-<p role="alert">A recoverable issue occurred. Review the field and try again.</p>
-</section>
+<section aria-labelledby="title">
+<h1 id="title">Product experience</h1>
+<p>Clear orientation, concise content, and one primary action.</p>
+<nav aria-label="Primary navigation">
+<a href="#overview" aria-current="page">Overview</a>
+<a href="#details">Details</a>
+<a href="#settings">Settings</a>
+</nav>
+<main id="overview">
+<section aria-labelledby="summary"><h2 id="summary">Summary</h2><p>Key information is grouped into scannable sections.</p><button type="button">Continue</button></section>
+<section aria-labelledby="status"><h2 id="status">Status</h2><p role="status">Ready for review.</p></section>
 </main>
-</body>
-</html>
-Publishing rules: keep specimens self-contained, semantic, keyboard-operable, text-zoom tolerant, and free of private or production data. Include visible focus, sufficient contrast, explicit state examples, and no hidden interaction assumptions.
+</section>
+Gate: semantic structure, accessible names, visible focus, keyboard access, contrast, status messaging, and non-color cues.
+Publishing rule: preserve valid semantics; replace sample copy only with approved neutral copy; retain labels and state announcements.
