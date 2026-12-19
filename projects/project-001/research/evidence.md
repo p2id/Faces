@@ -1,9 +1,10 @@
-Supporting evidence summary:
-- Explicit hierarchy, stable navigation, concise labels, and modular grouping improve scanning.
-- Neutral surfaces with one accent preserve attention across informational and task-oriented contexts.
-- Progressive disclosure reduces initial density while retaining advanced controls.
-- Content priority is more reliable than device categories for responsive transformation.
-- Persistent labels, visible focus, semantic structure, contrast, reduced motion, and non-color status cues support accessible use.
-- Motion is most effective for continuity and state confirmation; decorative motion increases cognitive cost.
-- Knowledge library and Resource catalog score highest because both support browsing, filtering, comparison, reference content, and varied content density.
-- The evidence supports a generic product experience without domain-specific infrastructure or identity assumptions.
+Evidence summary:
+- Repeated-use interfaces benefit from persistent navigation, clear location cues, and one dominant action per region.
+- Grouped content and progressive disclosure reduce initial complexity while preserving detail.
+- Neutral surfaces with one restrained accent support hierarchy and long-session readability.
+- Text-plus-color status treatment is more robust than color alone.
+- Visible focus, semantic labels, adequate touch targets, and reduced motion are baseline requirements.
+- Responsive quality improves when content order, action priority, and dense-content transformations are defined early.
+- Schedule planning scored highest because it combines recurring utility, structured content, responsive range, and low dependence on specialized visual language.
+Confidence: medium-high for reusable interface conventions; medium for domain selection because no product-specific evidence was supplied.
+Application: treat these findings as design constraints rather than claims about an existing product.
