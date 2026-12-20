@@ -1,15 +1,27 @@
-<section aria-labelledby="title">
-<h1 id="title">Product experience</h1>
-<p>Clear orientation, concise content, and one primary action.</p>
-<nav aria-label="Primary navigation">
-<a href="#overview" aria-current="page">Overview</a>
-<a href="#details">Details</a>
-<a href="#settings">Settings</a>
-</nav>
-<main id="overview">
-<section aria-labelledby="summary"><h2 id="summary">Summary</h2><p>Key information is grouped into scannable sections.</p><button type="button">Continue</button></section>
-<section aria-labelledby="status"><h2 id="status">Status</h2><p role="status">Ready for review.</p></section>
-</main>
+<section aria-label="Generic product specimens">
+  <header>
+    <p>Product view</p>
+    <h1>Primary heading</h1>
+    <p>Short context explains purpose, status, and the next available action.</p>
+    <button type="button">Primary action</button>
+  </header>
+  <nav aria-label="Section navigation">
+    <a href="#overview" aria-current="page">Overview</a>
+    <a href="#details">Details</a>
+    <a href="#history">History</a>
+  </nav>
+  <main id="overview">
+    <p role="status">Ready</p>
+    <section aria-labelledby="summary-title">
+      <h2 id="summary-title">Summary</h2>
+      <article><h3>Metric label</h3><p>Value</p></article>
+      <article><h3>Metric label</h3><p>Value</p></article>
+      <article><h3>Metric label</h3><p>Value</p></article>
+    </section>
+    <section aria-labelledby="empty-title">
+      <h2 id="empty-title">Empty-state specimen</h2>
+      <p>No content is available in this view.</p>
+      <button type="button">Create or reset</button>
+    </section>
+  </main>
 </section>
-Gate: semantic structure, accessible names, visible focus, keyboard access, contrast, status messaging, and non-color cues.
-Publishing rule: preserve valid semantics; replace sample copy only with approved neutral copy; retain labels and state announcements.
