@@ -1,10 +1,7 @@
-Evidence summary:
-- Repeated-use interfaces benefit from persistent navigation, clear location cues, and one dominant action per region.
-- Grouped content and progressive disclosure reduce initial complexity while preserving detail.
-- Neutral surfaces with one restrained accent support hierarchy and long-session readability.
-- Text-plus-color status treatment is more robust than color alone.
-- Visible focus, semantic labels, adequate touch targets, and reduced motion are baseline requirements.
-- Responsive quality improves when content order, action priority, and dense-content transformations are defined early.
-- Schedule planning scored highest because it combines recurring utility, structured content, responsive range, and low dependence on specialized visual language.
-Confidence: medium-high for reusable interface conventions; medium for domain selection because no product-specific evidence was supplied.
-Application: treat these findings as design constraints rather than claims about an existing product.
+Supporting evidence summary:
+- The selected domain supports broad reuse and a complete information hierarchy.
+- Accessibility priorities favor contrast, visible focus, semantic structure, non-color state cues, target-size consistency, and reduced motion.
+- Responsive priorities favor fluid spacing, readable line length, stacked mobile composition, and controlled overflow.
+- Comparative scoring places resource library first at 92, ahead of configuration center at 91 and planning workspace at 90.
+- Confidence is moderate because no domain-specific usage measurements or validated content model are available.
+- Scores indicate prioritization only, not production performance or audience validation.
