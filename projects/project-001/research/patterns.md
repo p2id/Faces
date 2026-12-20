@@ -1,28 +1,32 @@
-Project: project-001
-Date: 2026-12-19
-Dominant patterns: clear page titles; persistent primary navigation; grouped cards; one primary action per region; progressive disclosure; semantic status treatment; responsive single-column fallback.
-Emerging patterns: command-style search; contextual filters; density controls; inline validation; fluid spacing; reduced-motion defaults.
-Deprecated patterns: ornamental gradients; icon-only controls; hidden navigation; color-only status; modal-heavy flows; auto-playing motion.
-Outlier patterns: asymmetric editorial grids; edge-to-edge data views; compressed utility panels; use only when hierarchy and readability remain explicit.
-Visual DNA: neutral surfaces; restrained accent; 8px spacing base; 12px radius; thin dividers; strong contrast; low decoration.
-Interactional DNA: predictable focus order; explicit labels; reversible changes; confirmation for destructive actions; inline feedback; keyboard-complete controls.
-Accessibility DNA: WCAG 2.2 AA target; visible focus; 44px minimum touch targets; labels independent of placeholders; text-plus-color status; reduced-motion support.
-Responsive DNA: mobile-first; one column below 720px; two columns from 960px; 1200px maximum content width; narrow-screen actions remain easy to reach; dense tables become labeled stacks.
+Project: project-001 | Date: 2026-12-20
+
+Dominant patterns: clear hierarchy; neutral surfaces; one restrained accent; compact cards; progressive disclosure; persistent status; visible focus; responsive stacking.
+Emerging patterns: density tokens; contextual summaries; preference-controlled motion; container-aware composition; adaptive list-to-card presentation.
+Deprecated patterns: low-contrast metadata; decorative gradients; hidden navigation; hover-only meaning; modal-heavy flows; unbounded dense tables.
+Outlier patterns: monochrome state systems; asymmetric summary grids; reversible inline editing; edge-to-edge mobile panels with strict content rails.
+
+Visual DNA: neutral foundation, 8px spacing rhythm, 10–14px radius, restrained borders, moderate elevation, limited semantic color.
+Interactional DNA: recognition over recall, stable action placement, progressive disclosure, reversible actions, explicit status, clear recovery.
+Accessibility DNA: strong contrast, 44px minimum targets, logical headings, keyboard parity, persistent focus, non-color state cues, readable validation, reduced motion.
+Responsive DNA: mobile-first, 320px minimum, fluid type with bounds, readable max-width, stacked cards below medium widths, limited overflow.
+
 Candidate domains:
-1. Schedule planning — organize dates, priorities, conflicts, and upcoming items.
-2. Learning library — browse, filter, and resume structured educational content.
-3. Inventory overview — inspect categories, quantities, thresholds, and item details.
-4. Travel planning — assemble dates, routes, reservations, and preparation tasks.
-5. Wellness tracking — review routines, measurements, trends, and reminders without clinical claims.
-6. Document workspace — organize, review, filter, and annotate structured documents.
-Scoring weights: clarity 25; repeat-use value 20; responsive fit 15; accessibility fit 15; differentiation 10; scalability 15.
-Weighted scores, 1–5 scale:
-Schedule planning: 5,5,4,5,4,5 = 4.80/5
-Learning library: 5,4,5,5,3,5 = 4.60/5
-Inventory overview: 4,5,4,4,3,5 = 4.25/5
-Travel planning: 4,4,3,4,5,4 = 3.95/5
-Wellness tracking: 4,4,4,5,4,4 = 4.15/5
-Document workspace: 4,5,5,5,3,5 = 4.55/5
-Selected domain rationale: Schedule planning has the strongest combined clarity, repeat-use value, responsive fit, accessibility fit, and scalable information structure.
-Cycle lock: retain the selected domain, navigation model, semantic tokens, accessibility baseline, and Direction A during this cycle; allow only content, spacing, and non-structural refinements.
-Fallback rule: if schedule planning cannot produce a clear first-view hierarchy and accessible narrow-screen flow, switch to Document workspace while retaining the same DNA and scoring weights.
+1. Resource library: browse, filter, preview, and organize structured reference content.
+2. Planning workspace: arrange priorities, milestones, dependencies, and next actions.
+3. Learning hub: present modules, progress context, search, and supporting materials.
+4. Configuration center: group preferences, rules, previews, and reversible settings.
+5. Service catalog: compare categorized offerings, details, eligibility, and selection states.
+6. Status dashboard: summarize conditions, trends, exceptions, and drill-down views.
+
+Weighted criteria: clarity 25, accessibility 20, responsive fit 15, reuse 15, interaction simplicity 15, distinctiveness 10.
+Scores:
+Resource library: 22+19+15+15+14+7=92
+Planning workspace: 22+19+14+14+14+7=90
+Learning hub: 21+19+14+14+13+8=89
+Configuration center: 22+20+14+15+14+6=91
+Service catalog: 21+18+14+13+13+8=87
+Status dashboard: 20+18+13+14+11+8=84
+
+Selected domain rationale: Resource library scores highest while exercising navigation, filtering, detail, state, and responsive patterns without specialized assumptions.
+Cycle lock: Freeze domain, core visual language, accessibility baseline, and responsive rules for this date.
+Fallback rule: If evidence is insufficient or scores differ by 3 points or less, select the highest-accessibility, lowest-complexity option.
