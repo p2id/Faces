@@ -1,6 +1,6 @@
-Positioning: Content-led planning surface that makes upcoming priorities easy to scan.
-Palette rationale: soft stone, ink, pale blue, and restrained coral for exceptions add warmth while preserving semantic clarity.
-Type rationale: readable sans-serif body with modest display scale for dates; avoid decorative type that weakens scanning.
-Layout rules: use an asymmetric but bounded composition; feature the next priority first; group supporting items in cards; preserve source order when collapsing to one column.
-Motion intent: use subtle emphasis transitions when date or priority changes; avoid parallax and auto-rotation.
-Avoided traps: fragmented magazine composition; oversized hero areas; novelty interactions; low-contrast captions; decoration competing with schedule content.
+Positioning: Editorially composed resource library for discovery with dependable control.
+Palette rationale: Pale neutral canvas, near-black text, terracotta accent, and quiet secondary tones provide recognition without visual noise.
+Type rationale: Accessible sans-serif for interface text with an optional restrained display face for headings and clear fallback stacks.
+Layout rules: Featured summary above modular grid; limited asymmetry; text equivalents for visual tiles; priority-based narrow-screen ordering.
+Motion intent: Gentle entry reveal and focus-preserving transitions; no parallax; reduced-motion mode removes decorative movement.
+Avoided traps: purposeless imagery, obscured utility, color-only categories, unpredictable reordering, novelty that weakens consistency.
