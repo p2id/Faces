@@ -1,13 +1,12 @@
 flowchart TD
-A[Entry]-->B[Orient]
-B-->C{Content available?}
-C--No-->D[Show empty guidance]
-C--Yes-->E[Review summary]
-E-->F[Inspect detail]
-F-->G{Action valid?}
-G--No-->H[Show inline correction]
-G--Yes-->I[Confirm action]
-I-->J[Show completion state]
-D-->K[Offer safe next step]
-H-->F
-Rationale: The sequence keeps context visible and makes empty, invalid, and completed states explicit. Each branch has a recoverable next step.
+  A[Open product view] --> B{Content available?}
+  B -->|Yes| C[Review primary content]
+  C --> D{Action required?}
+  D -->|Yes| E[Complete focused action]
+  E --> F[Show confirmation and context]
+  D -->|No| G[Continue or leave]
+  B -->|No| H[Show empty state and next step]
+  B -->|Unavailable| I[Show recovery guidance]
+  I --> J[Retry or return]
+  H --> J
+  F --> G
