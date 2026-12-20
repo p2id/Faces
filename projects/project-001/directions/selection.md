@@ -1,5 +1,5 @@
-Selected direction: Direction A.
-Rationale: best balance of clarity, accessibility, responsive stability, repeated-use efficiency, and broad reuse.
-Secondary reference: Direction B may inform dense lists, filters, and priority states.
-Limited use: Direction C may support content-led surfaces but is not the default visual expression.
-Decision lock: retain Direction A through the current cycle; reassess only after hierarchy, narrow-screen flow, focus order, and status comprehension are validated.
+Selected direction: A.
+Rationale: Best combined clarity, accessibility, neutral reuse, responsive stability, and low interaction complexity.
+Applied refinement: Borrow B’s comparison and removable-filter patterns when they improve scanability.
+Deferred element: C’s asymmetry remains optional and limited to discovery summaries.
+Acceptance conditions: clear hierarchy, keyboard-complete interaction, visible state, mobile stacking, reduced-motion parity, and no critical contrast failure.
