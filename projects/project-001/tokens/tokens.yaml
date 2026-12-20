@@ -1,51 +1,76 @@
+meta:
+  project: project-001
+  date: 2026-12-20
+  layer: semantic
 color:
-  surface:
-    canvas: "#FFFFFF"
-    raised: "#F8FAFC"
-    sunken: "#F1F5F9"
-    inverse: "#0F172A"
+  background:
+    canvas: "{color.palette.neutral.0}"
+    surface: "{color.palette.neutral.50}"
+    raised: "{color.palette.neutral.100}"
+    inverse: "{color.palette.neutral.950}"
   text:
-    primary: "#0F172A"
-    secondary: "#475569"
-    muted: "#64748B"
-    inverse: "#FFFFFF"
-    link: "#1D4ED8"
+    primary: "{color.palette.neutral.950}"
+    secondary: "{color.palette.neutral.700}"
+    muted: "{color.palette.neutral.600}"
+    inverse: "{color.palette.neutral.0}"
+    link: "{color.palette.blue.700}"
+    disabled: "{color.palette.neutral.400}"
   border:
-    default: "#CBD5E1"
-    strong: "#94A3B8"
-    subtle: "#E2E8F0"
-    focus: "#2563EB"
-  accent:
-    default: "#2563EB"
-    hover: "#1D4ED8"
-    pressed: "#1E40AF"
-    subtle: "#DBEAFE"
-  status:
-    info: "#2563EB"
-    success: "#15803D"
-    warning: "#A16207"
-    error: "#B91C1C"
-    neutral: "#64748B"
+    default: "{color.palette.neutral.300}"
+    strong: "{color.palette.neutral.500}"
+    focus: "{color.palette.blue.600}"
+  action:
+    primary: "{color.palette.blue.700}"
+    primaryHover: "{color.palette.blue.800}"
+    primaryPressed: "{color.palette.blue.900}"
+    secondary: "{color.palette.neutral.100}"
+  state:
+    info: "{color.palette.blue.700}"
+    success: "{color.palette.green.700}"
+    warning: "{color.palette.amber.700}"
+    danger: "{color.palette.red.700}"
+  palette:
+    neutral:
+      "0": "#FFFFFF"
+      "50": "#F8FAFC"
+      "100": "#F1F5F9"
+      "300": "#CBD5E1"
+      "400": "#94A3B8"
+      "500": "#64748B"
+      "600": "#475569"
+      "700": "#334155"
+      "950": "#0F172A"
+    blue:
+      "600": "#2563EB"
+      "700": "#1D4ED8"
+      "800": "#1E40AF"
+      "900": "#1E3A8A"
+    green:
+      "700": "#15803D"
+    amber:
+      "700": "#B45309"
+    red:
+      "700": "#B91C1C"
 typography:
   fontFamily:
-    sans: "Inter, system-ui, sans-serif"
-    mono: "ui-monospace, SFMono-Regular, monospace"
+    sans: "system-ui, sans-serif"
+    mono: "ui-monospace, monospace"
   size:
     xs: "0.75rem"
     sm: "0.875rem"
     md: "1rem"
     lg: "1.125rem"
     xl: "1.5rem"
-    xxl: "2rem"
+    display: "2rem"
+  weight:
+    regular: "400"
+    medium: "500"
+    semibold: "600"
+    bold: "700"
   lineHeight:
     tight: "1.2"
-    normal: "1.5"
-    relaxed: "1.65"
-  weight:
-    regular: 400
-    medium: 500
-    semibold: 600
-    bold: 700
+    body: "1.5"
+    loose: "1.7"
 spacing:
   "0": "0"
   "1": "0.25rem"
@@ -55,9 +80,7 @@ spacing:
   "6": "1.5rem"
   "8": "2rem"
   "12": "3rem"
-  "16": "4rem"
 radius:
-  none: "0"
   sm: "0.25rem"
   md: "0.5rem"
   lg: "0.75rem"
@@ -66,14 +89,13 @@ border:
   thin: "1px"
   thick: "2px"
 shadow:
-  none: "0 0 0 transparent"
+  none: "none"
   sm: "0 1px 2px rgb(15 23 42 / 0.08)"
   md: "0 4px 12px rgb(15 23 42 / 0.12)"
-  lg: "0 12px 32px rgb(15 23 42 / 0.16)"
 opacity:
-  disabled: 0.5
-  muted: 0.7
-  overlay: 0.6
+  disabled: "0.5"
+  muted: "0.7"
+  overlay: "0.6"
 motion:
   duration:
     fast: "120ms"
@@ -81,36 +103,28 @@ motion:
     slow: "320ms"
   easing:
     standard: "cubic-bezier(0.2, 0, 0, 1)"
-    emphasized: "cubic-bezier(0.2, 0, 0, 1)"
-  reduced: "none"
+    entrance: "cubic-bezier(0, 0, 0.2, 1)"
 layout:
   contentMax: "75rem"
-  readingMax: "45rem"
-  navWidth: "15rem"
-  panelWidth: "22.5rem"
   pagePadding: "{spacing.4}"
-  sectionGap: "{spacing.8}"
+  gutter: "{spacing.6}"
+  sidebar: "16rem"
 size:
-  controlHeight: "2.75rem"
+  controlSm: "2rem"
+  controlMd: "2.75rem"
+  controlLg: "3.25rem"
   iconSm: "1rem"
   iconMd: "1.25rem"
   iconLg: "1.5rem"
-  focusRing: "0.1875rem"
 zIndex:
-  base: 0
-  sticky: 10
-  dropdown: 100
-  overlay: 200
-  modal: 300
-  toast: 400
-  tooltip: 500
+  base: "0"
+  sticky: "10"
+  dropdown: "20"
+  overlay: "30"
+  modal: "40"
+  toast: "50"
 state:
-  hoverOpacity: 0.92
-  pressedOpacity: 0.84
+  focusRing: "0 0 0 3px rgb(37 99 235 / 0.35)"
   disabledOpacity: "{opacity.disabled}"
-  focusRingColor: "{color.border.focus}"
-  focusRingWidth: "{size.focusRing}"
-  selectedSurface: "{color.accent.subtle}"
-  errorBorder: "{color.status.error}"
-  successText: "{color.status.success}"
-  loadingOpacity: 0.65
+  loadingOpacity: "{opacity.muted}"
+  selectedBorder: "{color.border.focus}"
