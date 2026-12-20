@@ -1,14 +1,14 @@
-# Accessibility targets
-- Standard: WCAG 2.2 AA.
-- Keyboard: logical tab order, visible focus, no traps, Escape closes temporary surfaces.
-- Semantics: native controls preferred; one page heading; logical heading hierarchy; labelled header, navigation, main, and footer landmarks.
-- Names: every control has an accessible name; icon-only controls have labels; status messages use suitable live regions.
-- Contrast: normal text at least 4.5:1; large text at least 3:1; UI boundaries and focus indicators at least 3:1.
-- Color: status also uses text, icon, pattern, or shape.
-- Forms: persistent labels, grouped controls, instructions, inline errors, programmatic error association.
-- Tables: semantic headers, caption or description, mobile card alternative.
-- Dialogs: labelled title, focus entry, focus return, inert background.
-- Motion: honor prefers-reduced-motion; no essential information depends on animation.
-- Reflow: usable at 200% zoom and 320px CSS width without lost content or function.
-- Touch: targets at least 44×44px with adequate spacing.
-- Timing: no forced timeout for essential content; nonessential notifications are dismissible.
+Targets:
+- WCAG 2.2 AA for keyboard, screen reader, contrast, zoom, reflow, motion, and forms.
+- Text contrast: at least 4.5:1; large text: at least 3:1.
+- Non-text contrast: at least 3:1 for controls, focus indicators, and meaningful graphics.
+- All controls keyboard reachable with logical order, visible focus, and no keyboard trap.
+- Focus indicator: minimum 2px effective indicator with sufficient contrast.
+- Prefer native semantics; expose names, roles, values, relationships, and states.
+- Provide persistent labels, instructions, linked errors, and multi-field error summaries.
+- Announce loading, success, error, and validation changes through suitable live regions.
+- Honor prefers-reduced-motion and provide non-motion equivalents.
+- Support 200% zoom and 320px CSS width without loss of essential content.
+- Use minimum 44×44px targets and sufficient spacing.
+- Never communicate meaning through color alone.
+- Dialogs require labels, focus containment, Escape behavior, and focus restoration.
