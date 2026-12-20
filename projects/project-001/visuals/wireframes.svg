@@ -1,30 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 640" role="img" aria-label="Generic product experience layout">
-<title>Generic product experience layout</title>
-<rect width="960" height="640" fill="#f7f8fa"/>
-<rect x="32" y="24" width="896" height="56" rx="8" fill="#fff" stroke="#d8dde6"/>
-<rect x="56" y="44" width="120" height="16" rx="4" fill="#253044"/>
-<rect x="700" y="42" width="88" height="20" rx="10" fill="#e8edf5"/>
-<rect x="804" y="42" width="92" height="20" rx="10" fill="#dbe7ff"/>
-<rect x="32" y="104" width="216" height="504" rx="8" fill="#fff" stroke="#d8dde6"/>
-<rect x="56" y="136" width="144" height="16" rx="4" fill="#253044"/>
-<rect x="56" y="180" width="152" height="36" rx="6" fill="#eaf0ff"/>
-<rect x="56" y="236" width="152" height="16" rx="4" fill="#aeb8c8"/>
-<rect x="56" y="272" width="152" height="16" rx="4" fill="#aeb8c8"/>
-<rect x="56" y="308" width="152" height="16" rx="4" fill="#aeb8c8"/>
-<rect x="280" y="104" width="648" height="112" rx="8" fill="#fff" stroke="#d8dde6"/>
-<rect x="312" y="136" width="280" height="24" rx="4" fill="#253044"/>
-<rect x="312" y="176" width="400" height="12" rx="4" fill="#aeb8c8"/>
-<rect x="760" y="140" width="132" height="40" rx="6" fill="#2559d6"/>
-<rect x="280" y="240" width="312" height="168" rx="8" fill="#fff" stroke="#d8dde6"/>
-<rect x="616" y="240" width="312" height="168" rx="8" fill="#fff" stroke="#d8dde6"/>
-<rect x="312" y="272" width="128" height="14" rx="4" fill="#253044"/>
-<rect x="312" y="312" width="216" height="40" rx="6" fill="#edf1f7"/>
-<rect x="648" y="272" width="128" height="14" rx="4" fill="#253044"/>
-<rect x="648" y="312" width="216" height="40" rx="6" fill="#edf1f7"/>
-<rect x="280" y="432" width="648" height="176" rx="8" fill="#fff" stroke="#d8dde6"/>
-<rect x="312" y="464" width="208" height="16" rx="4" fill="#253044"/>
-<rect x="312" y="504" width="552" height="12" rx="4" fill="#aeb8c8"/>
-<rect x="312" y="536" width="496" height="12" rx="4" fill="#aeb8c8"/>
-<rect x="312" y="568" width="424" height="12" rx="4" fill="#aeb8c8"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="title desc">
+<title id="title">Generic product experience wireframe</title>
+<desc id="desc">Responsive product view with header, navigation, summary cards, and content panel.</desc>
+<rect width="960" height="560" fill="#f7f8fa"/>
+<rect x="24" y="24" width="912" height="64" rx="8" fill="#fff" stroke="#d9dee7"/>
+<rect x="48" y="46" width="144" height="20" rx="4" fill="#25324a"/>
+<rect x="720" y="44" width="80" height="24" rx="12" fill="#e9edf5"/>
+<rect x="816" y="44" width="88" height="24" rx="12" fill="#2864dc"/>
+<rect x="24" y="112" width="216" height="424" rx="8" fill="#fff" stroke="#d9dee7"/>
+<rect x="48" y="144" width="144" height="14" rx="3" fill="#25324a"/>
+<rect x="48" y="184" width="152" height="36" rx="6" fill="#e9f0ff"/>
+<rect x="48" y="248" width="128" height="12" rx="3" fill="#a8b2c3"/>
+<rect x="48" y="280" width="128" height="12" rx="3" fill="#a8b2c3"/>
+<rect x="264" y="112" width="672" height="424" rx="8" fill="#fff" stroke="#d9dee7"/>
+<rect x="296" y="144" width="260" height="28" rx="4" fill="#25324a"/>
+<rect x="296" y="188" width="420" height="12" rx="3" fill="#a8b2c3"/>
+<rect x="296" y="232" width="188" height="112" rx="8" fill="#f1f4f8"/>
+<rect x="508" y="232" width="188" height="112" rx="8" fill="#f1f4f8"/>
+<rect x="720" y="232" width="184" height="112" rx="8" fill="#f1f4f8"/>
+<rect x="296" y="376" width="608" height="16" rx="4" fill="#d9dee7"/>
+<rect x="296" y="408" width="520" height="16" rx="4" fill="#d9dee7"/>
 </svg>
-Rationale: Regions establish orientation, navigation, summary, primary action, and progressive detail before visual refinement. Neutral geometry supports reuse.
