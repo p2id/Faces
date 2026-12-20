@@ -1,15 +1,19 @@
-# Breakpoints
+Breakpoints:
 - xs: 0–479px
 - sm: 480–767px
 - md: 768–1023px
-- lg: 1024–1439px
-- xl: 1440px and above
+- lg: 1024–1279px
+- xl: 1280px+
 
-# Responsive rules
-- xs: single column; navigation collapses; tables become stacked cards; filters stack; primary action is full-width; modal becomes bottom sheet.
-- sm: single column with 16px page padding; actions wrap; content remains readable without page-level horizontal scrolling.
-- md: two-column layouts where space permits; compact navigation; tables retain priority columns with horizontal-scroll fallback.
-- lg: persistent navigation; content max-width 1200px; side panel width 360px; actions align horizontally.
-- xl: content max-width 1440px; increase whitespace without enlarging controls; preserve readable line length.
-- All widths: minimum target 44×44px; preserve focus visibility; support 200% zoom; wrap or truncate long labels with accessible full text.
-- Motion: remove nonessential transitions when reduced motion is requested.
+Rules:
+- xs/sm: one column, 16px page padding, collapsed navigation, stacked fields, full-width primary actions.
+- md: optional two-column layout, 24px page padding, compact navigation.
+- lg/xl: centered container capped at 1200px, 32px page padding, persistent navigation where space permits.
+- Keep primary action visible; move secondary actions to overflow below md.
+- Convert tables to labeled stacked rows below md; preserve reading order.
+- Stack filters below md; use disclosure or drawer when constrained.
+- Use full-width dialogs with 16px inset on xs/sm; bounded dialogs from md.
+- Use one card column at xs, two when minimum readable width permits, more only when content remains legible.
+- Reduce display type one step below md; preserve hierarchy.
+- Maintain minimum 44×44px targets at every breakpoint.
+- Do not hide essential information at smaller widths.
