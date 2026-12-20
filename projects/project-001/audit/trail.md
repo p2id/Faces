@@ -1,10 +1,16 @@
-# Audit trail
-- Project: project-001
-- Date: 2026-12-19
-- Scope: Sections E–H; generic product experience; presentation layer only
-- Rationale: SVG records structure and responsive intent; MMD records sequence and token relationships; HTML demonstrates semantic composition; Markdown records governance.
-- Quality gates: reflow; keyboard access; visible focus; contrast; hierarchy; landmarks; target size; text expansion; reduced motion; loading, empty, unavailable, error, and completion states.
-- Review status: Ready for structured review.
-- Traceability rule: Map every visual decision to a token, state, breakpoint, or accessibility requirement.
-- Repository intent: Store project artifacts under `/projects/project-001/`; keep shared rules centralized.
-- Publishing rule: Publish only validated, internally consistent artifacts with dated metadata and no unresolved critical gaps.
+# Audit Trail
+
+- Project ID: `project-001`
+- Date: `2026-12-20`
+- Scope: layout, states, tokens, responsiveness, flows, specimens, and documentation.
+- Representation rationale: lightweight SVG communicates geometry; Mermaid communicates relationships; semantic HTML demonstrates structure; Markdown records decisions and controls.
+- Quality gates:
+  - [x] Exact delimiter set and order.
+  - [x] Scalable SVG with titles and descriptions.
+  - [x] Default, loading, empty, error, disabled, and success coverage.
+  - [x] Responsive rules and recovery paths documented.
+  - [x] Semantic landmarks, labels, and status messaging included.
+  - [x] Generic, neutral, reusable content.
+  - [x] No implementation-service or personal-reference content.
+  - [x] Stable path, project id, and date recorded.
+- Publishing rule: publish only reviewed blocks; preserve filenames, ordering, identifiers, and date.
