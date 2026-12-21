@@ -1,14 +1,15 @@
 Targets:
-- WCAG 2.2 AA for keyboard, screen reader, contrast, zoom, reflow, motion, and forms.
-- Text contrast: at least 4.5:1; large text: at least 3:1.
-- Non-text contrast: at least 3:1 for controls, focus indicators, and meaningful graphics.
-- All controls keyboard reachable with logical order, visible focus, and no keyboard trap.
-- Focus indicator: minimum 2px effective indicator with sufficient contrast.
-- Prefer native semantics; expose names, roles, values, relationships, and states.
-- Provide persistent labels, instructions, linked errors, and multi-field error summaries.
-- Announce loading, success, error, and validation changes through suitable live regions.
-- Honor prefers-reduced-motion and provide non-motion equivalents.
-- Support 200% zoom and 320px CSS width without loss of essential content.
-- Use minimum 44×44px targets and sufficient spacing.
-- Never communicate meaning through color alone.
-- Dialogs require labels, focus containment, Escape behavior, and focus restoration.
+- WCAG 2.2 AA for applicable interface content.
+- Full keyboard operation, including menus, dialogs, filters, tabs, and pagination.
+- Visible focus indicator with at least 3:1 contrast against adjacent colors.
+- Text contrast of at least 4.5:1; large text contrast of at least 3:1.
+- Non-text control and focus contrast of at least 3:1.
+- Minimum interactive target of 44×44px.
+- Never communicate status, error, selection, or progress by color alone.
+- Provide persistent labels, instructions, validation, and recovery text.
+- Maintain logical headings, landmarks, reading order, and document language.
+- Provide accessible names, roles, values, states, and relationships.
+- Announce meaningful asynchronous updates without excessive interruption.
+- Support 200% text resize, responsive reflow, forced colors, high contrast, and reduced motion.
+- Contain dialog focus, support Escape where appropriate, and restore focus on close.
+- Test keyboard-only, screen reader, zoom, contrast, touch, and motion settings.
