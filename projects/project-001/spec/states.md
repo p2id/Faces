@@ -1,28 +1,44 @@
-Component inventory and complete states:
-- App shell: loading, ready, offline, degraded, error.
-- Header: default, compact, scrolled, action-disabled.
-- Navigation: expanded, collapsed, active, inactive, disabled.
-- Button: default, hover, focus-visible, pressed, disabled, loading, destructive.
-- Icon button: default, hover, focus-visible, pressed, disabled, loading.
-- Input: empty, filled, hover, focus, invalid, valid, disabled, read-only.
-- Search field: empty, filled, focused, filtering, no-results, invalid, disabled.
-- Select: closed, open, selected, hover, focus, invalid, disabled.
-- Checkbox: unchecked, checked, indeterminate, hover, focus, disabled.
-- Radio group: unselected, selected, hover, focus, disabled, invalid.
-- Toggle: off, on, hover, focus, disabled, loading.
-- Tabs: inactive, active, hover, focus, disabled.
-- Breadcrumbs: default, current, truncated.
-- Card: default, hoverable, focused, selected, disabled.
-- List/table: loading, populated, empty, filtered-empty, error, selected, focused-row.
-- Pagination: default, current, hover, focus, disabled, loading.
-- Badge/status: neutral, informative, positive, caution, negative, disabled.
-- Alert/banner: info, success, warning, error, dismissible.
-- Dialog: closed, opening, open, submitting, validation-error, close-confirmation.
-- Drawer: closed, opening, open, submitting, error.
-- Tooltip: hidden, visible, delayed, disabled.
-- Toast: entering, visible, exiting, action-available.
-- Form: pristine, dirty, validating, invalid, submitting, submitted, submission-error.
-- Skeleton: loading, resolved, error.
-- Empty state: default, filtered, retryable.
-- Error state: recoverable, unrecoverable, retrying.
-- Divider: default, inset, full-bleed.
+Component inventory and complete state sets:
+
+Page shell:
+- Default, loading, empty, error, unavailable.
+
+Header/navigation:
+- Default, compact, scrolled, menu-closed, menu-open, search-idle, search-focused, unavailable.
+
+Button:
+- Primary, secondary, quiet, destructive.
+- Default, hover, focus-visible, pressed, disabled, loading, success, error.
+
+Icon button:
+- Default, hover, focus-visible, pressed, disabled, loading, selected, error.
+
+Text input:
+- Empty, filled, focused, invalid, valid, disabled, read-only, loading.
+
+Search:
+- Empty, query-entered, focused, loading, results, no-results, invalid, unavailable.
+
+Select/filter:
+- Closed, open, selected, multi-selected, focused, invalid, disabled, loading, no-results.
+
+Tabs:
+- Default, active, hover, focus-visible, disabled, loading.
+
+Card:
+- Default, hover, focused, selected, disabled, loading, empty, error.
+
+Metric:
+- Loading, populated, neutral, positive, attention, unavailable, error.
+
+List/table:
+- Loading, populated, sorted-ascending, sorted-descending, filtered, selected, empty, error.
+
+Banner/toast:
+- Informational, success, warning, error; entering, visible, dismissing, dismissed.
+
+Dialog:
+- Closed, opening, open, submitting, success, error, closing.
+
+Pagination:
+- Default, previous-disabled, next-disabled, focused, loading, unavailable.
