@@ -1,5 +1,5 @@
-Selected direction: A.
-Rationale: Best combined clarity, accessibility, neutral reuse, responsive stability, and low interaction complexity.
-Applied refinement: Borrow B’s comparison and removable-filter patterns when they improve scanability.
-Deferred element: C’s asymmetry remains optional and limited to discovery summaries.
-Acceptance conditions: clear hierarchy, keyboard-complete interaction, visible state, mobile stacking, reduced-motion parity, and no critical contrast failure.
+Selected direction: Direction B — Structured command center.
+Rationale: It best supports the selected inventory-console domain, dense comparison, filtering, explicit statuses, and responsive table-to-record transformation.
+Priority: Define semantic tokens, filtering, status states, table/card behavior, empty/error states, keyboard access, and focus treatment before decorative refinement.
+Guardrails: Maintain WCAG 2.2 AA targets, reduced-motion behavior, visible focus, non-color status cues, stable layout, and the fallback rule.
+Alternatives: Direction A is calmer but less optimized for high-density comparison; Direction C supports progressive detail but may slow scanning.
