@@ -1,22 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 560" role="img" aria-labelledby="title desc">
-<title id="title">Generic product experience wireframe</title>
-<desc id="desc">Responsive product view with header, navigation, summary cards, and content panel.</desc>
-<rect width="960" height="560" fill="#f7f8fa"/>
-<rect x="24" y="24" width="912" height="64" rx="8" fill="#fff" stroke="#d9dee7"/>
-<rect x="48" y="46" width="144" height="20" rx="4" fill="#25324a"/>
-<rect x="720" y="44" width="80" height="24" rx="12" fill="#e9edf5"/>
-<rect x="816" y="44" width="88" height="24" rx="12" fill="#2864dc"/>
-<rect x="24" y="112" width="216" height="424" rx="8" fill="#fff" stroke="#d9dee7"/>
-<rect x="48" y="144" width="144" height="14" rx="3" fill="#25324a"/>
-<rect x="48" y="184" width="152" height="36" rx="6" fill="#e9f0ff"/>
-<rect x="48" y="248" width="128" height="12" rx="3" fill="#a8b2c3"/>
-<rect x="48" y="280" width="128" height="12" rx="3" fill="#a8b2c3"/>
-<rect x="264" y="112" width="672" height="424" rx="8" fill="#fff" stroke="#d9dee7"/>
-<rect x="296" y="144" width="260" height="28" rx="4" fill="#25324a"/>
-<rect x="296" y="188" width="420" height="12" rx="3" fill="#a8b2c3"/>
-<rect x="296" y="232" width="188" height="112" rx="8" fill="#f1f4f8"/>
-<rect x="508" y="232" width="188" height="112" rx="8" fill="#f1f4f8"/>
-<rect x="720" y="232" width="184" height="112" rx="8" fill="#f1f4f8"/>
-<rect x="296" y="376" width="608" height="16" rx="4" fill="#d9dee7"/>
-<rect x="296" y="408" width="520" height="16" rx="4" fill="#d9dee7"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 720" role="img" aria-labelledby="title desc">
+<title id="title">Generic product experience wireframes</title>
+<desc id="desc">Responsive page with navigation, primary content, supporting information, and outcome feedback.</desc>
+<rect width="1200" height="720" fill="#F7F8FA"/>
+<g fill="#FFF" stroke="#98A2B3" stroke-width="2">
+<rect x="32" y="32" width="1136" height="72" rx="8"/><rect x="32" y="128" width="728" height="300" rx="8"/><rect x="784" y="128" width="384" height="300" rx="8"/><rect x="32" y="452" width="1136" height="236" rx="8"/>
+</g>
+<g fill="#D0D5DD">
+<rect x="64" y="56" width="190" height="24" rx="4"/><rect x="920" y="56" width="96" height="24" rx="4"/><rect x="1036" y="56" width="100" height="24" rx="4"/>
+<rect x="64" y="168" width="420" height="28" rx="4"/><rect x="64" y="216" width="620" height="14" rx="4"/><rect x="64" y="244" width="520" height="14" rx="4"/><rect x="64" y="300" width="140" height="44" rx="6"/>
+<rect x="816" y="168" width="230" height="20" rx="4"/><rect x="816" y="216" width="280" height="14" rx="4"/><rect x="816" y="248" width="240" height="14" rx="4"/><rect x="816" y="304" width="280" height="48" rx="6"/>
+<rect x="64" y="492" width="260" height="20" rx="4"/><rect x="64" y="540" width="1010" height="12" rx="4"/><rect x="64" y="570" width="870" height="12" rx="4"/><rect x="64" y="616" width="180" height="42" rx="6"/>
+</g>
+<g font-family="Arial,sans-serif" font-size="16" fill="#344054"><text x="64" y="150">Primary content</text><text x="816" y="150">Supporting information</text><text x="64" y="474">Feedback and next action</text></g>
 </svg>
