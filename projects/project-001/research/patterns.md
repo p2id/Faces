@@ -1,32 +1,52 @@
-Project: project-001 | Date: 2026-12-20
+Section A — Pattern Repository
+Project: project-001 | Date: 2026-12-21 | Cycle: locked
 
-Dominant patterns: clear hierarchy; neutral surfaces; one restrained accent; compact cards; progressive disclosure; persistent status; visible focus; responsive stacking.
-Emerging patterns: density tokens; contextual summaries; preference-controlled motion; container-aware composition; adaptive list-to-card presentation.
-Deprecated patterns: low-contrast metadata; decorative gradients; hidden navigation; hover-only meaning; modal-heavy flows; unbounded dense tables.
-Outlier patterns: monochrome state systems; asymmetric summary grids; reversible inline editing; edge-to-edge mobile panels with strict content rails.
+Dominant patterns:
+- Clear hierarchy, modular surfaces, persistent orientation, progressive disclosure, explicit system states.
+- One primary action per view, contextual feedback, preserved search/filter context, reversible changes where practical.
 
-Visual DNA: neutral foundation, 8px spacing rhythm, 10–14px radius, restrained borders, moderate elevation, limited semantic color.
-Interactional DNA: recognition over recall, stable action placement, progressive disclosure, reversible actions, explicit status, clear recovery.
-Accessibility DNA: strong contrast, 44px minimum targets, logical headings, keyboard parity, persistent focus, non-color state cues, readable validation, reduced motion.
-Responsive DNA: mobile-first, 320px minimum, fluid type with bounds, readable max-width, stacked cards below medium widths, limited overflow.
+Emerging patterns:
+- Semantic design tokens, container-based responsiveness, inline validation, command-style filtering, reduced-motion defaults.
 
-Candidate domains:
-1. Resource library: browse, filter, preview, and organize structured reference content.
-2. Planning workspace: arrange priorities, milestones, dependencies, and next actions.
-3. Learning hub: present modules, progress context, search, and supporting materials.
-4. Configuration center: group preferences, rules, previews, and reversible settings.
-5. Service catalog: compare categorized offerings, details, eligibility, and selection states.
-6. Status dashboard: summarize conditions, trends, exceptions, and drill-down views.
+Deprecated patterns:
+- Decorative gradients, modal stacking, fixed-width layouts, unlabeled icon-only controls, color-only status indicators.
 
-Weighted criteria: clarity 25, accessibility 20, responsive fit 15, reuse 15, interaction simplicity 15, distinctiveness 10.
-Scores:
-Resource library: 22+19+15+15+14+7=92
-Planning workspace: 22+19+14+14+14+7=90
-Learning hub: 21+19+14+14+13+8=89
-Configuration center: 22+20+14+15+14+6=91
-Service catalog: 21+18+14+13+13+8=87
-Status dashboard: 20+18+13+14+11+8=84
+Outlier patterns:
+- Split-pane detail views, dense table-to-card transformations, timeline structures, full-bleed data views with embedded controls.
 
-Selected domain rationale: Resource library scores highest while exercising navigation, filtering, detail, state, and responsive patterns without specialized assumptions.
-Cycle lock: Freeze domain, core visual language, accessibility baseline, and responsive rules for this date.
-Fallback rule: If evidence is insufficient or scores differ by 3 points or less, select the highest-accessibility, lowest-complexity option.
+Visual DNA:
+- Neutral canvas, dark readable text, one restrained accent, semantic status colors, 8px spacing rhythm, medium radii, low elevation, borders for grouping.
+
+Interactional DNA:
+- Predictable navigation, clear focus order, immediate feedback, contextual detail, stable filters, confirmation only for consequential actions.
+
+Accessibility DNA:
+- WCAG 2.2 AA target; 4.5:1 normal-text contrast; visible focus; semantic landmarks; descriptive labels; 44×44 CSS px targets; text-plus-icon status; keyboard access; reduced-motion support; no flashing.
+
+Responsive DNA:
+- Mobile-first priority, fluid containers, bounded content width, two-column collapse, table-to-card or controlled horizontal-scroll transformation, compressed navigation with preserved orientation.
+
+Candidate product domains:
+1. Scheduling workspace — organizes time-based records, availability, and reminders.
+2. Inventory console — tracks items, quantities, locations, filters, and statuses.
+3. Analytics dashboard — presents metrics, trends, comparisons, and saved views.
+4. Learning library — organizes content, progress, discovery, and structured detail.
+5. Service request center — captures requests, status, history, and resolution steps.
+6. Configuration hub — manages settings, rules, preferences, and validation.
+
+Weighted scoring matrix, 1–5 ratings; weights: clarity 25%, reuse 20%, responsive fit 15%, accessibility fit 15%, visual range 10%, interaction depth 15%.
+Scheduling workspace: 4,4,4,4,4,5 = 81/100
+Inventory console: 5,5,4,4,4,5 = 91/100
+Analytics dashboard: 4,4,4,4,5,4 = 82/100
+Learning library: 4,4,5,5,4,4 = 85/100
+Service request center: 5,4,4,5,4,5 = 91/100
+Configuration hub: 4,5,4,4,3,4 = 80/100
+
+Selected domain rationale:
+Inventory console is selected because it exercises hierarchy, density, filters, statuses, responsive data transformation, and reusable interaction patterns without requiring specialized branding.
+
+Cycle lock:
+Use neutral inventory-console scenarios, the extracted DNA, accessibility requirements, and the selected scoring outcome for this cycle.
+
+Fallback rule:
+If inventory-console scenarios are unsuitable, use service request center while preserving tokens, accessibility rules, responsive behavior, and interaction principles.
