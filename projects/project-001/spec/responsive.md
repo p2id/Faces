@@ -3,17 +3,17 @@ Breakpoints:
 - sm: 480–767px
 - md: 768–1023px
 - lg: 1024–1279px
-- xl: 1280px+
+- xl: 1280px and above
 
-Rules:
-- xs/sm: one column, 16px page padding, collapsed navigation, stacked fields, full-width primary actions.
-- md: optional two-column layout, 24px page padding, compact navigation.
-- lg/xl: centered container capped at 1200px, 32px page padding, persistent navigation where space permits.
-- Keep primary action visible; move secondary actions to overflow below md.
-- Convert tables to labeled stacked rows below md; preserve reading order.
-- Stack filters below md; use disclosure or drawer when constrained.
-- Use full-width dialogs with 16px inset on xs/sm; bounded dialogs from md.
-- Use one card column at xs, two when minimum readable width permits, more only when content remains legible.
-- Reduce display type one step below md; preserve hierarchy.
-- Maintain minimum 44×44px targets at every breakpoint.
-- Do not hide essential information at smaller widths.
+Responsive rules:
+- Use a fluid layout with maximum content width of 1200px.
+- xs/sm: single column, stacked actions, collapsed navigation, full-width controls.
+- md: use two columns when content remains readable; keep primary action visible.
+- lg/xl: allow persistent navigation and split detail layouts.
+- Limit text measure to 70ch.
+- Use 16px page gutters below 768px and 32px at 768px and above.
+- Convert tables to labeled cards or provide intentional horizontal scrolling on narrow screens.
+- Keep interactive targets at least 44×44px at every breakpoint.
+- Preserve content and function at 200% zoom.
+- Respect mobile safe-area insets.
+- Support reduced motion without changing task completion.
