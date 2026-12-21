@@ -1,14 +1,15 @@
 Budgets:
-- Critical CSS: ≤50 KB compressed.
-- Initial JavaScript: ≤170 KB compressed.
-- Above-fold images: ≤300 KB total.
-- LCP: ≤2.5s on a mid-tier mobile connection.
-- FCP: ≤1.8s.
-- INP: ≤200ms for primary interactions.
-- CLS: ≤0.1.
-- Long tasks: no task above 50ms during normal interaction.
-- Fonts: maximum 2 families and 4 weights; preload only critical fonts.
-- Icons: optimized shared vector set; avoid duplicate assets.
-- Lists: virtualize only when necessary; preserve accessible navigation.
-- Reserve dimensions for images and skeletons; lazy-load below-fold media.
-- Provide stable offline, timeout, empty, loading, and error layouts.
+- Initial JavaScript: 170 KB compressed maximum.
+- Initial CSS: 60 KB compressed maximum.
+- Critical font payload: 100 KB compressed maximum.
+- Above-the-fold imagery: 250 KB maximum.
+- Largest Contentful Paint: 2.5s maximum on a mid-tier mobile device.
+- First Contentful Paint: 1.8s maximum.
+- Interaction to Next Paint: 200ms maximum for primary interactions.
+- Cumulative Layout Shift: 0.10 maximum.
+- Ready-to-interact surface: 3.5s maximum.
+- Reserve dimensions for media and asynchronous content.
+- Lazy-load below-fold media and noncritical modules.
+- Prefer system fonts or subsetted, preloaded fonts.
+- Animate compositor-friendly properties only.
+- Measure budgets in automated checks and block regressions.
