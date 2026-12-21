@@ -1,6 +1,6 @@
-Positioning: Editorially composed resource library for discovery with dependable control.
-Palette rationale: Pale neutral canvas, near-black text, terracotta accent, and quiet secondary tones provide recognition without visual noise.
-Type rationale: Accessible sans-serif for interface text with an optional restrained display face for headings and clear fallback stacks.
-Layout rules: Featured summary above modular grid; limited asymmetry; text equivalents for visual tiles; priority-based narrow-screen ordering.
-Motion intent: Gentle entry reveal and focus-preserving transitions; no parallax; reduced-motion mode removes decorative movement.
-Avoided traps: purposeless imagery, obscured utility, color-only categories, unpredictable reordering, novelty that weakens consistency.
+Positioning: Progressive workspace that exposes complexity only when needed.
+Palette rationale: Light neutral base, soft secondary surfaces, and one accent support layered disclosure without noise.
+Type rationale: Comfortable reading scale, generous detail line height, and compact metadata distinguish depth from utility.
+Layout rules: Summary before detail; expandable sections; split views only on wide screens; narrow screens preserve sequence and context.
+Motion intent: Gentle expand/collapse transitions with persistent state and no auto-advancing content.
+Avoided traps: Deep nesting, hidden critical actions, accordion overload, vague labels, and motion-dependent comprehension.
