@@ -1,6 +1,17 @@
-Positioning: Progressive workspace that exposes complexity only when needed.
-Palette rationale: Light neutral base, soft secondary surfaces, and one accent support layered disclosure without noise.
-Type rationale: Comfortable reading scale, generous detail line height, and compact metadata distinguish depth from utility.
-Layout rules: Summary before detail; expandable sections; split views only on wide screens; narrow screens preserve sequence and context.
-Motion intent: Gentle expand/collapse transitions with persistent state and no auto-advancing content.
-Avoided traps: Deep nesting, hidden critical actions, accordion overload, vague labels, and motion-dependent comprehension.
+Positioning:
+High-signal resource monitor for rapid status recognition, threshold review, and controlled investigation.
+
+Palette rationale:
+Charcoal or pale neutral foundation, limited signal colors, and stable cyan interaction accent. Pair every status color with text, shape, or pattern.
+
+Type rationale:
+Legible grotesk with compact numerals, aligned metric columns, and strict separation of current value, trend, and context.
+
+Layout rules:
+Status summary precedes detail; metric groups use repeatable cards; charts include text summaries; filters stay near results; narrow screens use ordered metric stacks with preserved threshold context.
+
+Motion intent:
+Use restrained state transitions, threshold confirmation, and filter feedback. Avoid flashing, looping, rapid interpolation, and false urgency.
+
+Avoided traps:
+Color-only alerts, metric overload, ornamental charts, unexplained scales, unstable ordering, excessive contrast, and unclear refresh states.
