@@ -1,35 +1,43 @@
-Product: Generic Product Experience
-Date: 2026-12-21
 Project: project-001
+Date: 2026-12-22
+Purpose: Generic, neutral, reusable product experience.
 
 Surfaces:
-- Responsive web: mobile, tablet, desktop
-- Keyboard and screen-reader accessible interface
-- Light theme with system contrast support
+- Workspace: navigation, page header, summary, primary content, supporting content.
+- Collection: search, filters, sorting, results, pagination.
+- Detail: title, metadata, content sections, actions.
+- Form: fields, guidance, validation, submission feedback.
+- Overlay: modal, drawer, menu, popover, tooltip.
+- System: loading, empty, error, offline, success.
 
 Sections:
-1. Header: product mark, navigation, search, utility actions.
-2. Intro: page title, supporting description, primary action.
-3. Overview: summary metrics, status, secondary actions.
-4. Content: filters, sortable collection, detail preview.
-5. Guidance: contextual tips, help link, recovery instructions.
-6. Footer: secondary navigation, legal and support links.
+1. Global shell
+2. Context header
+3. Summary region
+4. Main content
+5. Supporting region
+6. Feedback region
+7. Footer
 
 Real content examples:
-- Title: “Review your workspace”
-- Description: “Check recent activity and update items that need attention.”
-- Primary action: “Create item”
-- Secondary action: “View activity”
-- Metric labels: “Active items”, “Needs review”, “Completed”
+- Page title: “Overview”
+- Description: “Review current information and available actions.”
 - Search placeholder: “Search items”
-- Filter label: “Status”
-- Empty message: “Nothing needs attention yet.”
-- Error message: “This section could not load. Try again.”
+- Filter: “Status”
+- Options: “All”, “Active”, “Archived”
+- Primary action: “Create item”
+- Secondary action: “Export”
+- Empty title: “No items found”
+- Empty message: “Try changing the search or filter.”
+- Confirmation title: “Confirm action”
+- Confirmation message: “This change can be reversed later.”
 - Success message: “Changes saved.”
-- Help link: “View guidance”
+- Error message: “Something went wrong. Try again.”
+- Required message: “Name is required.”
 
 Content rules:
-- Use concise, specific, task-oriented labels.
-- Preserve meaning without color, position, or icon dependency.
-- Make actions reversible where practical.
-- Do not imply completion before confirmation.
+- Use concise, literal labels.
+- Provide one clear primary action per surface.
+- Preserve context during navigation and overlays.
+- Explain consequential actions before confirmation.
+- Pair non-obvious icons with visible labels or accessible names.
