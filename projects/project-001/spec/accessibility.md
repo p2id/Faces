@@ -1,15 +1,16 @@
 Targets:
-- WCAG 2.2 AA for applicable interface content.
-- Full keyboard operation, including menus, dialogs, filters, tabs, and pagination.
-- Visible focus indicator with at least 3:1 contrast against adjacent colors.
-- Text contrast of at least 4.5:1; large text contrast of at least 3:1.
-- Non-text control and focus contrast of at least 3:1.
-- Minimum interactive target of 44×44px.
-- Never communicate status, error, selection, or progress by color alone.
-- Provide persistent labels, instructions, validation, and recovery text.
-- Maintain logical headings, landmarks, reading order, and document language.
-- Provide accessible names, roles, values, states, and relationships.
-- Announce meaningful asynchronous updates without excessive interruption.
-- Support 200% text resize, responsive reflow, forced colors, high contrast, and reduced motion.
-- Contain dialog focus, support Escape where appropriate, and restore focus on close.
-- Test keyboard-only, screen reader, zoom, contrast, touch, and motion settings.
+- Meet WCAG 2.2 AA.
+- Make every interactive control keyboard operable with logical focus order.
+- Provide a visible focus indicator with at least 3:1 adjacent contrast.
+- Provide at least 4.5:1 contrast for normal text and 3:1 for large text and controls.
+- Use semantic landmarks, headings, lists, tables, labels, descriptions, and buttons.
+- Provide text alternatives for meaningful icons; hide decorative icons from assistive technology.
+- Associate validation messages with fields and announce dynamic feedback appropriately.
+- Never communicate status, selection, or validation through color alone.
+- Support 200% zoom and reflow at 320px without loss of essential content.
+- Respect prefers-reduced-motion with non-motion alternatives.
+- Keep touch targets at least 44×44px.
+- Label dialogs, trap focus while open, support safe dismissal, and restore focus on close.
+- Do not auto-submit, auto-advance, or auto-dismiss critical information.
+- Avoid flashing content and rapid transitions.
+- Use plain language and consistent terminology.
