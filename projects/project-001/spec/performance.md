@@ -1,15 +1,16 @@
 Budgets:
-- Initial JavaScript: 170 KB compressed maximum.
-- Initial CSS: 60 KB compressed maximum.
-- Critical font payload: 100 KB compressed maximum.
-- Above-the-fold imagery: 250 KB maximum.
-- Largest Contentful Paint: 2.5s maximum on a mid-tier mobile device.
-- First Contentful Paint: 1.8s maximum.
-- Interaction to Next Paint: 200ms maximum for primary interactions.
-- Cumulative Layout Shift: 0.10 maximum.
-- Ready-to-interact surface: 3.5s maximum.
-- Reserve dimensions for media and asynchronous content.
-- Lazy-load below-fold media and noncritical modules.
-- Prefer system fonts or subsetted, preloaded fonts.
-- Animate compositor-friendly properties only.
-- Measure budgets in automated checks and block regressions.
+- Critical CSS: ≤50 KB compressed.
+- Initial JavaScript: ≤150 KB compressed per primary surface.
+- Above-fold media: ≤300 KB compressed.
+- Total initial transfer: ≤500 KB compressed where practical.
+- First Contentful Paint: ≤1.8s.
+- Largest Contentful Paint: ≤2.5s on a mid-tier mobile connection.
+- Interaction to Next Paint: ≤200ms for common actions.
+- Cumulative Layout Shift: ≤0.1.
+- Interactive readiness: ≤3.5s on a mid-tier mobile device.
+- Cached surface transition: visual response ≤100ms; usable content ≤1s.
+- Standard motion: 120–240ms.
+- Use responsive media, lazy-load below-fold content, reserve media dimensions, and minimize blocking resources.
+- Limit font families and weights; prefer system fonts.
+- Paginate or virtualize long collections.
+- Test xs, md, and xl layouts with reduced motion enabled.
