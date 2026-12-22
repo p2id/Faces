@@ -1,10 +1,8 @@
-Section B — Evidence Summary
-
-- Repeated pattern value: hierarchy, modular grouping, explicit states, progressive disclosure, and stable orientation.
-- Accessibility evidence: semantic structure, strong contrast, visible focus, non-color status cues, adequate targets, keyboard reachability, and reduced motion.
-- Responsive evidence: fluid containers, prioritized content, single-column collapse, and transformed dense-data views.
-- Interaction evidence: contextual feedback, preserved filters, predictable navigation, reversible actions, and limited confirmation.
-- Scoring evidence: inventory console and service request center lead at 91/100; inventory console offers the broadest reusable surface.
-- Risk evidence: clutter, modal chains, fixed widths, ambiguous controls, unstable layout shifts, and decorative complexity reduce clarity.
-- Validation focus: representative states, keyboard navigation, contrast, narrow-width composition, empty/error handling, and motion preferences.
-- Decision confidence: medium-high.
+Supporting evidence summary:
+- Reusable product interfaces consistently benefit from hierarchy, modular content, persistent orientation, and one clear primary action.
+- Responsive quality improves when breakpoints follow content priority and dense structures have explicit compact alternatives.
+- Accessibility is strongest when contrast, focus, labels, status, reading order, and reduced motion are designed as core states.
+- Neutral palettes with one restrained accent support broad reuse and reduce semantic ambiguity.
+- Short confirmation motion improves orientation; decorative or blocking motion increases cognitive cost.
+- Planning workspace scored highest across clarity, reuse, accessibility, responsive fit, and visual range.
+- Evidence is directional design guidance, not a claim about a specific product, audience, or implementation.
