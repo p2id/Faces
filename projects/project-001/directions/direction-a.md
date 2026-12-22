@@ -1,6 +1,17 @@
-Positioning: Calm operational clarity for repeatable, information-dense tasks.
-Palette rationale: Warm neutral canvas, cool dark text, blue accent, and restrained semantic colors support scanning and reduce visual fatigue.
-Type rationale: Neutral sans-serif, distinct weights, compact labels, and tabular numerals improve comparison.
-Layout rules: Persistent wide-screen navigation; stacked narrow-screen content; one primary action per view; cards group related states.
-Motion intent: 150–200ms opacity and position transitions only; no decorative movement; honor reduced motion.
-Avoided traps: Dashboard clutter, heavy shadows, icon-only actions, modal chains, and color-only status.
+Positioning:
+Calm, structured planning surface optimized for scanning, prioritization, and clear next actions.
+
+Palette rationale:
+Warm neutral canvas, graphite text, muted slate borders, and one deep blue accent. Blue indicates action and continuity; semantic colors remain reserved for status.
+
+Type rationale:
+Neutral sans serif with strong x-height, four-step hierarchy, tabular numerals where comparison matters, and restrained emphasis.
+
+Layout rules:
+Persistent compact navigation; centered responsive workspace; summary strip above modular sections; no more than two emphasis levels per card; progressive disclosure for detail; stacked narrow-screen layout with reachable primary actions.
+
+Motion intent:
+Use brief opacity and position transitions for opening, completion, filtering, and reordering. Support reduced motion and avoid unexpected layout shifts.
+
+Avoided traps:
+Overloaded dashboards, excessive badges, ambiguous color states, hidden actions, premature density, decorative illustrations, and irreversible drag behavior.
