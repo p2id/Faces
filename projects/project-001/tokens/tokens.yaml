@@ -1,46 +1,68 @@
 meta:
-  project: project-001
-  date: 2026-12-21
+  projectId: project-001
+  date: 2026-12-22
+  layer: semantic
 color:
-  surface:
-    canvas: "#FFFFFF"
-    raised: "#F8FAFC"
-    inverse: "#0F172A"
-    selected: "#DBEAFE"
+  background:
+    canvas: "{color.neutral.0}"
+    surface: "{color.neutral.50}"
+    raised: "{color.neutral.0}"
+    inverse: "{color.neutral.900}"
   content:
-    primary: "#0F172A"
-    secondary: "#475569"
-    muted: "#64748B"
-    inverse: "#FFFFFF"
+    primary: "{color.neutral.900}"
+    secondary: "{color.neutral.650}"
+    muted: "{color.neutral.500}"
+    inverse: "{color.neutral.0}"
+    onAccent: "{color.neutral.0}"
   border:
-    default: "#CBD5E1"
-    strong: "#94A3B8"
-    focus: "#2563EB"
-  action:
-    primary: "#2563EB"
-    primaryHover: "#1D4ED8"
-    secondary: "#E2E8F0"
-    danger: "#B91C1C"
-  status:
-    info: "#0369A1"
-    success: "#15803D"
-    warning: "#A16207"
-    error: "#B91C1C"
+    default: "{color.neutral.250}"
+    strong: "{color.neutral.400}"
+    focus: "{color.blue.600}"
+  accent:
+    default: "{color.blue.600}"
+    hover: "{color.blue.700}"
+    active: "{color.blue.800}"
+    subtle: "{color.blue.50}"
+  state:
+    info: "{color.blue.600}"
+    success: "{color.green.650}"
+    warning: "{color.amber.650}"
+    danger: "{color.red.650}"
+    disabled: "{color.neutral.400}"
+  neutral:
+    "0": "#FFFFFF"
+    "50": "#F7F8FA"
+    "250": "#D9DEE7"
+    "400": "#9AA4B2"
+    "500": "#697586"
+    "650": "#475467"
+    "900": "#101828"
+  blue:
+    "50": "#EFF8FF"
+    "600": "#1570EF"
+    "700": "#175CD3"
+    "800": "#1849A9"
+  green:
+    "650": "#18864B"
+  amber:
+    "650": "#B54708"
+  red:
+    "650": "#D92D20"
 typography:
   fontFamily:
-    sans: "ui-sans-serif, system-ui, sans-serif"
-    mono: "ui-monospace, monospace"
+    sans: "system-ui, -apple-system, BlinkMacSystemFont, \"Segoe UI\", sans-serif"
+    mono: "ui-monospace, SFMono-Regular, Menlo, monospace"
   size:
     xs: "0.75rem"
     sm: "0.875rem"
     md: "1rem"
-    lg: "1.25rem"
-    xl: "1.75rem"
-    display: "2.25rem"
+    lg: "1.125rem"
+    xl: "1.5rem"
+    display: "2rem"
   lineHeight:
     tight: "1.2"
     normal: "1.5"
-    loose: "1.7"
+    relaxed: "1.65"
   weight:
     regular: "400"
     medium: "500"
@@ -52,10 +74,11 @@ spacing:
   "2": "0.5rem"
   "3": "0.75rem"
   "4": "1rem"
+  "5": "1.25rem"
   "6": "1.5rem"
   "8": "2rem"
+  "10": "2.5rem"
   "12": "3rem"
-  "16": "4rem"
 radius:
   none: "0"
   sm: "0.25rem"
@@ -66,9 +89,10 @@ border:
   thin: "1px"
   thick: "2px"
 shadow:
-  none: "none"
-  sm: "0 1px 2px rgb(15 23 42 / 0.08)"
-  md: "0 4px 12px rgb(15 23 42 / 0.12)"
+  none: "0 0 0 0 transparent"
+  sm: "0 1px 2px rgba(16,24,40,0.08)"
+  md: "0 4px 12px rgba(16,24,40,0.12)"
+  lg: "0 12px 32px rgba(16,24,40,0.16)"
 opacity:
   disabled: "0.5"
   muted: "0.7"
@@ -76,34 +100,37 @@ opacity:
 motion:
   duration:
     fast: "120ms"
-    normal: "200ms"
-    slow: "320ms"
+    standard: "200ms"
+    slow: "300ms"
   easing:
-    standard: "cubic-bezier(0.2, 0, 0, 1)"
-    exit: "cubic-bezier(0.4, 0, 1, 1)"
+    standard: "cubic-bezier(0.2,0,0,1)"
+    entrance: "cubic-bezier(0,0,0.2,1)"
   reduced: "0ms"
 layout:
-  contentMax: "75rem"
-  textMax: "70ch"
-  gutter: "{spacing.4}"
-  gutterCompact: "{spacing.2}"
-  headerHeight: "4rem"
+  contentMax: "90rem"
+  readingMax: "45rem"
+  pagePadding: "{spacing.4}"
+  columnGap: "{spacing.6}"
+  sectionGap: "{spacing.10}"
 size:
-  controlMin: "2.75rem"
+  controlSm: "2rem"
+  controlMd: "2.75rem"
+  controlLg: "3.25rem"
   iconSm: "1rem"
   iconMd: "1.25rem"
   iconLg: "1.5rem"
+  touchTarget: "2.75rem"
 zIndex:
   base: "0"
   sticky: "10"
   dropdown: "20"
-  dialog: "30"
-  toast: "40"
+  overlay: "30"
+  modal: "40"
+  toast: "50"
 state:
-  focusRing: "0 0 0 3px rgb(37 99 235 / 0.35)"
+  focusRing: "0 0 0 3px {color.blue.50}, 0 0 0 5px {color.border.focus}"
   disabledOpacity: "{opacity.disabled}"
-  hoverSurface: "{color.surface.raised}"
-  selectedSurface: "{color.surface.selected}"
-  errorBorder: "{color.status.error}"
-  successBorder: "{color.status.success}"
   loadingOpacity: "{opacity.muted}"
+  selectedBackground: "{color.accent.subtle}"
+  errorBorder: "{color.state.danger}"
+  successBorder: "{color.state.success}"
