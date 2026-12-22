@@ -1,52 +1,78 @@
-Section A — Pattern Repository
-Project: project-001 | Date: 2026-12-21 | Cycle: locked
+Date: 2026-12-22
+Project: project-001
 
 Dominant patterns:
-- Clear hierarchy, modular surfaces, persistent orientation, progressive disclosure, explicit system states.
-- One primary action per view, contextual feedback, preserved search/filter context, reversible changes where practical.
+- Clear hierarchy, one primary action, modular cards, persistent orientation.
+- Neutral surfaces, restrained accent, strong contrast, compact spacing.
+- Progressive disclosure, inline validation, reversible actions.
+- Responsive collapse that preserves content and action priority.
 
 Emerging patterns:
-- Semantic design tokens, container-based responsiveness, inline validation, command-style filtering, reduced-motion defaults.
+- Contextual command bars and inline editing.
+- User-selectable compact and comfortable density.
+- Semantic design tokens for themes and states.
+- Short motion for confirmation and spatial continuity.
 
 Deprecated patterns:
-- Decorative gradients, modal stacking, fixed-width layouts, unlabeled icon-only controls, color-only status indicators.
+- Decorative gradients without meaning.
+- Dense multi-column layouts on narrow screens.
+- Icon-only primary actions without labels.
+- Blocking, looping, or layout-shifting animation.
 
 Outlier patterns:
-- Split-pane detail views, dense table-to-card transformations, timeline structures, full-bleed data views with embedded controls.
+- Editorial reading layouts in utility products.
+- Monochrome interfaces with one signal color.
+- Spatial canvases for sequences or relationships.
+- Split panes retaining context during detail review.
 
-Visual DNA:
-- Neutral canvas, dark readable text, one restrained accent, semantic status colors, 8px spacing rhythm, medium radii, low elevation, borders for grouping.
+Extracted visual DNA:
+- Calm neutral foundation, one functional accent, compact radii, thin borders, shallow elevation, consistent alignment.
+- Semantic colors separated from decorative colors.
+- Reusable tokens for spacing, type, radius, border, elevation, and focus.
 
-Interactional DNA:
-- Predictable navigation, clear focus order, immediate feedback, contextual detail, stable filters, confirmation only for consequential actions.
+Extracted interactional DNA:
+- Direct manipulation when reversible.
+- Visible current state and next action.
+- Inline status, non-blocking feedback, and undo where practical.
+- Keyboard and pointer parity.
+- Progressive disclosure for advanced controls.
 
-Accessibility DNA:
-- WCAG 2.2 AA target; 4.5:1 normal-text contrast; visible focus; semantic landmarks; descriptive labels; 44×44 CSS px targets; text-plus-icon status; keyboard access; reduced-motion support; no flashing.
+Extracted accessibility DNA:
+- WCAG-aligned contrast.
+- Persistent visible focus.
+- Labels independent of color, icon, or position.
+- Logical reading and focus order.
+- Comfortable targets, clear status messaging, and reduced-motion support.
 
-Responsive DNA:
-- Mobile-first priority, fluid containers, bounded content width, two-column collapse, table-to-card or controlled horizontal-scroll transformation, compressed navigation with preserved orientation.
+Extracted responsive DNA:
+- Content-driven breakpoints.
+- Fluid spacing and type within safe limits.
+- Navigation condenses without removing essential destinations.
+- Tables transform into stacked summaries or scrollable regions.
+- Primary actions remain reachable and prioritized.
 
 Candidate product domains:
-1. Scheduling workspace — organizes time-based records, availability, and reminders.
-2. Inventory console — tracks items, quantities, locations, filters, and statuses.
-3. Analytics dashboard — presents metrics, trends, comparisons, and saved views.
-4. Learning library — organizes content, progress, discovery, and structured detail.
-5. Service request center — captures requests, status, history, and resolution steps.
-6. Configuration hub — manages settings, rules, preferences, and validation.
+1. Planning workspace — organizes priorities, milestones, and progress in a focused surface.
+2. Knowledge library — supports structured discovery, reading, saving, and comparison.
+3. Resource monitor — summarizes changing metrics, thresholds, and attention states.
+4. Configuration console — presents layered settings with preview and confirmation.
+5. Intake and review hub — collects structured entries and supports triage.
+6. Budget overview — presents categorized totals, trends, and planned actions.
 
-Weighted scoring matrix, 1–5 ratings; weights: clarity 25%, reuse 20%, responsive fit 15%, accessibility fit 15%, visual range 10%, interaction depth 15%.
-Scheduling workspace: 4,4,4,4,4,5 = 81/100
-Inventory console: 5,5,4,4,4,5 = 91/100
-Analytics dashboard: 4,4,4,4,5,4 = 82/100
-Learning library: 4,4,5,5,4,4 = 85/100
-Service request center: 5,4,4,5,4,5 = 91/100
-Configuration hub: 4,5,4,4,3,4 = 80/100
+Weighted scoring matrix:
+Weights: clarity 25, reuse 20, accessibility 20, responsive fit 20, visual range 15; scores 1–5.
+- Planning workspace: 5, 5, 5, 5, 4 = 4.80
+- Knowledge library: 5, 5, 5, 4, 4 = 4.60
+- Resource monitor: 4, 4, 4, 4, 5 = 4.20
+- Configuration console: 4, 4, 4, 5, 4 = 4.20
+- Intake and review hub: 4, 4, 5, 4, 4 = 4.20
+- Budget overview: 4, 4, 4, 4, 4 = 4.00
 
 Selected domain rationale:
-Inventory console is selected because it exercises hierarchy, density, filters, statuses, responsive data transformation, and reusable interaction patterns without requiring specialized branding.
+Planning workspace provides the strongest balance of hierarchy, reuse, accessibility, responsive behavior, and visual flexibility without requiring specialized assumptions.
 
 Cycle lock:
-Use neutral inventory-console scenarios, the extracted DNA, accessibility requirements, and the selected scoring outcome for this cycle.
+Use planning workspace as the reference domain for this cycle, with neutral language, tokenized styling, and no specialized visual metaphors.
 
 Fallback rule:
-If inventory-console scenarios are unsuitable, use service request center while preserving tokens, accessibility rules, responsive behavior, and interaction principles.
+If planning requirements become too specialized, use knowledge library while preserving tokens, layout rules, accessibility requirements, and interaction principles.
