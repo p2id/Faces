@@ -1,22 +1,15 @@
-Breakpoints:
-- xs: 0–479px
-- sm: 480–767px
-- md: 768–1023px
-- lg: 1024–1279px
-- xl: 1280px and above
+Breakpoints
+- xs: 0-599px
+- sm: 600-899px
+- md: 900-1199px
+- lg: 1200-1599px
+- xl: 1600px+
 
-Rules:
-- Use a 4px spacing base and a centered content maximum of 1440px.
-- xs: single column, 16px page padding, stacked actions, full-width controls.
-- sm: single primary column, optional two-column cards, 20px page padding.
-- md: optional two-column shell, 24px page padding, horizontal action groups.
-- lg: persistent navigation, two- or three-column content, 32px page padding.
-- xl: preserve readable line length and increase whitespace before type scale.
-- Collapse navigation below md with an accessible menu control.
-- Move supporting content below primary content below lg unless essential.
-- Convert tables below md to horizontal scroll or labeled stacked rows.
-- Convert modals and drawers to full-width sheets below sm.
-- Keep touch targets at least 44×44px.
-- Respect safe-area insets for fixed controls.
-- Do not hide essential content or rely on hover, color, or pointer precision.
-- Support reflow at 320px CSS width.
+Rules
+- xs: 16px page margin, 4-column grid, single-column metrics, stacked collection cards, full-screen detail panel, temporary navigation drawer.
+- sm: 24px margin, 8-column grid, two-column metrics, horizontally scrollable table when required, 400px detail panel.
+- md: 32px margin, 12-column grid, collapsed 64px navigation, three-column metrics, 400px detail panel.
+- lg/xl: 32px margin, 12-column grid, expanded 240px navigation, three or four metric columns, 440px detail panel, maximum content width 1440px.
+- All sizes: preserve reading order; keep primary action visible; use sticky headers only where they do not obscure focus; prevent horizontal page overflow.
+- Touch: minimum 44px targets, increased spacing, no hover-only actions.
+- Reduced width: move secondary metadata below primary labels; replace dense tables with cards when columns cannot remain readable.
