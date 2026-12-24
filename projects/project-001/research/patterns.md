@@ -1,78 +1,40 @@
-Date: 2026-12-22
-Project: project-001
+PROJECT_ID: project-001
+DATE: 2026-12-24
 
-Dominant patterns:
-- Clear hierarchy, one primary action, modular cards, persistent orientation.
-- Neutral surfaces, restrained accent, strong contrast, compact spacing.
-- Progressive disclosure, inline validation, reversible actions.
-- Responsive collapse that preserves content and action priority.
+PATTERN TAXONOMY
+Dominant: Structured data grids, restrained surface elevation, persistent search/filter controls, inline status feedback, keyboard-parity actions.
+Emerging: Container-based responsive reflow, progressive disclosure, contextual side panels, faceted filter groups, reduced-motion-aware transitions.
+Deprecated: Deep nested menus, shadow-heavy cards, blocking dialogs for routine edits, hover-only controls, unbounded infinite scroll.
+Outlier: Radial navigation, terminal-style monochrome matrices, animated typography as primary state feedback.
 
-Emerging patterns:
-- Contextual command bars and inline editing.
-- User-selectable compact and comfortable density.
-- Semantic design tokens for themes and states.
-- Short motion for confirmation and spatial continuity.
+EXTRACTED DNA
+Visual: 4px/8px spacing rhythm, neutral surfaces, one primary accent, 1px dividers, restrained radii, tabular numerals.
+Interactional: Direct manipulation, visible selection state, inline validation, reversible actions, persistent filter context, keyboard access.
+Accessibility: Text contrast at least 4.5:1, non-text contrast at least 3:1, visible 2px focus indicator, semantic labels, 44px minimum targets, reduced-motion support.
+Responsive: Multi-column layouts above 1200px, collapsible split regions from 768px to 1199px, stacked cards and bottom actions below 768px, no horizontal overflow.
 
-Deprecated patterns:
-- Decorative gradients without meaning.
-- Dense multi-column layouts on narrow screens.
-- Icon-only primary actions without labels.
-- Blocking, looping, or layout-shifting animation.
+CANDIDATE DOMAINS
+1. Inventory Ledger: Search, classify, inspect, and update structured item records.
+2. Schedule Planner: Arrange time-bound entries, dependencies, and exceptions in a clear planning surface.
+3. Capacity Monitor: Compare usage, limits, and availability across configurable categories.
+4. Rule Composer: Assemble, inspect, and validate conditional configuration blocks.
+5. Metrics Review: Filter, compare, and annotate grouped measurements across time periods.
+6. Content Catalog: Organize, review, filter, and maintain reusable content records.
 
-Outlier patterns:
-- Editorial reading layouts in utility products.
-- Monochrome interfaces with one signal color.
-- Spatial canvases for sequences or relationships.
-- Split panes retaining context during detail review.
+WEIGHTED SCORING MATRIX
+Weights: Reusability 30%, State Coverage 25%, Responsive Range 25%, Accessibility Fit 20%.
+Inventory Ledger: 9, 8, 9, 9 = 8.75
+Schedule Planner: 8, 8, 8, 8 = 8.00
+Capacity Monitor: 8, 9, 8, 8 = 8.35
+Rule Composer: 8, 9, 7, 8 = 8.00
+Metrics Review: 8, 9, 7, 8 = 8.00
+Content Catalog: 9, 7, 9, 9 = 8.50
 
-Extracted visual DNA:
-- Calm neutral foundation, one functional accent, compact radii, thin borders, shallow elevation, consistent alignment.
-- Semantic colors separated from decorative colors.
-- Reusable tokens for spacing, type, radius, border, elevation, and focus.
+SELECTED DOMAIN RATIONALE
+Inventory Ledger scores highest and covers reusable primitives including search, filters, sorting, pagination, status labels, detail panels, validation, and batch selection without requiring specialized visualization.
 
-Extracted interactional DNA:
-- Direct manipulation when reversible.
-- Visible current state and next action.
-- Inline status, non-blocking feedback, and undo where practical.
-- Keyboard and pointer parity.
-- Progressive disclosure for advanced controls.
+CYCLE LOCK
+Lock domain to Inventory Ledger for project-001 on 2026-12-24. Scope: reusable interface structure, visual tokens, view states, and interaction patterns.
 
-Extracted accessibility DNA:
-- WCAG-aligned contrast.
-- Persistent visible focus.
-- Labels independent of color, icon, or position.
-- Logical reading and focus order.
-- Comfortable targets, clear status messaging, and reduced-motion support.
-
-Extracted responsive DNA:
-- Content-driven breakpoints.
-- Fluid spacing and type within safe limits.
-- Navigation condenses without removing essential destinations.
-- Tables transform into stacked summaries or scrollable regions.
-- Primary actions remain reachable and prioritized.
-
-Candidate product domains:
-1. Planning workspace — organizes priorities, milestones, and progress in a focused surface.
-2. Knowledge library — supports structured discovery, reading, saving, and comparison.
-3. Resource monitor — summarizes changing metrics, thresholds, and attention states.
-4. Configuration console — presents layered settings with preview and confirmation.
-5. Intake and review hub — collects structured entries and supports triage.
-6. Budget overview — presents categorized totals, trends, and planned actions.
-
-Weighted scoring matrix:
-Weights: clarity 25, reuse 20, accessibility 20, responsive fit 20, visual range 15; scores 1–5.
-- Planning workspace: 5, 5, 5, 5, 4 = 4.80
-- Knowledge library: 5, 5, 5, 4, 4 = 4.60
-- Resource monitor: 4, 4, 4, 4, 5 = 4.20
-- Configuration console: 4, 4, 4, 5, 4 = 4.20
-- Intake and review hub: 4, 4, 5, 4, 4 = 4.20
-- Budget overview: 4, 4, 4, 4, 4 = 4.00
-
-Selected domain rationale:
-Planning workspace provides the strongest balance of hierarchy, reuse, accessibility, responsive behavior, and visual flexibility without requiring specialized assumptions.
-
-Cycle lock:
-Use planning workspace as the reference domain for this cycle, with neutral language, tokenized styling, and no specialized visual metaphors.
-
-Fallback rule:
-If planning requirements become too specialized, use knowledge library while preserving tokens, layout rules, accessibility requirements, and interaction principles.
+FALLBACK RULE
+Below 768px, transform dense rows into prioritized summary cards while preserving search, selection, primary status, and essential actions. If a split panel causes overflow, move detail content below the selected record.
