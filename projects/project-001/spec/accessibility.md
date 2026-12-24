@@ -1,16 +1,11 @@
-Targets:
-- Meet WCAG 2.2 AA.
-- Make every interactive control keyboard operable with logical focus order.
-- Provide a visible focus indicator with at least 3:1 adjacent contrast.
-- Provide at least 4.5:1 contrast for normal text and 3:1 for large text and controls.
-- Use semantic landmarks, headings, lists, tables, labels, descriptions, and buttons.
-- Provide text alternatives for meaningful icons; hide decorative icons from assistive technology.
-- Associate validation messages with fields and announce dynamic feedback appropriately.
-- Never communicate status, selection, or validation through color alone.
-- Support 200% zoom and reflow at 320px without loss of essential content.
-- Respect prefers-reduced-motion with non-motion alternatives.
-- Keep touch targets at least 44×44px.
-- Label dialogs, trap focus while open, support safe dismissal, and restore focus on close.
-- Do not auto-submit, auto-advance, or auto-dismiss critical information.
-- Avoid flashing content and rapid transitions.
-- Use plain language and consistent terminology.
+Target: WCAG 2.2 Level AA.
+- Contrast: body text at least 4.5:1; large text at least 3:1; UI boundaries and focus indicators at least 3:1.
+- Keyboard: all functions available by keyboard; logical DOM order; visible 2px focus ring with 2px offset; Escape closes overlays.
+- Focus: opening an overlay moves focus inside; focus is trapped while modal; closing restores focus to the invoking control.
+- Targets: at least 44x44 CSS pixels on touch layouts; at least 24x24 pixels on desktop, with adequate separation.
+- Semantics: use header, nav, main, aside, button, link, form labels, table/list semantics, and dialog roles as appropriate.
+- Forms: visible labels, required state, input descriptions, linked errors, aria-invalid only when invalid.
+- Updates: polite live region for filter counts and save status; alert role for blocking errors.
+- Status: never rely on color alone; pair color with text and a distinct icon or shape.
+- Zoom/reflow: support 200% text zoom and 400% viewport zoom at 320px CSS width without loss of function.
+- Motion: honor prefers-reduced-motion; avoid flashing content and unnecessary animation.
