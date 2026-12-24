@@ -1,17 +1,7 @@
-Positioning:
-High-signal resource monitor for rapid status recognition, threshold review, and controlled investigation.
-
-Palette rationale:
-Charcoal or pale neutral foundation, limited signal colors, and stable cyan interaction accent. Pair every status color with text, shape, or pattern.
-
-Type rationale:
-Legible grotesk with compact numerals, aligned metric columns, and strict separation of current value, trend, and context.
-
-Layout rules:
-Status summary precedes detail; metric groups use repeatable cards; charts include text summaries; filters stay near results; narrow screens use ordered metric stacks with preserved threshold context.
-
-Motion intent:
-Use restrained state transitions, threshold confirmation, and filter feedback. Avoid flashing, looping, rapid interpolation, and false urgency.
-
-Avoided traps:
-Color-only alerts, metric overload, ornamental charts, unexplained scales, unstable ordering, excessive contrast, and unclear refresh states.
+NAME: Stark Signal
+POSITIONING: High-contrast utility interface for rapid verification and direct keyboard traversal.
+PALETTE RATIONALE: Monochrome structure provides maximum separation; one orange-red signal color marks primary execution and attention states; intermediate grays prevent visual harshness.
+TYPE RATIONALE: High-x-height sans-serif supports small labels; bold section headings create hierarchy; monospace state codes remain aligned and distinct.
+LAYOUT RULES: Use sharp or minimal radii, visible structural rules, full-width command and filter bands, and clear zones around every functional group.
+MOTION INTENT: Prefer immediate color, border, and opacity changes from 0ms to 80ms; retain only essential spatial movement.
+AVOIDED TRAPS: Pure black-and-white expanses, undivided text walls, excessive uppercase labeling, ambiguous status colors, and decorative animation.
