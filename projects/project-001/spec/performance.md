@@ -1,16 +1,13 @@
-Budgets:
-- Critical CSS: ≤50 KB compressed.
-- Initial JavaScript: ≤150 KB compressed per primary surface.
-- Above-fold media: ≤300 KB compressed.
-- Total initial transfer: ≤500 KB compressed where practical.
-- First Contentful Paint: ≤1.8s.
-- Largest Contentful Paint: ≤2.5s on a mid-tier mobile connection.
-- Interaction to Next Paint: ≤200ms for common actions.
-- Cumulative Layout Shift: ≤0.1.
-- Interactive readiness: ≤3.5s on a mid-tier mobile device.
-- Cached surface transition: visual response ≤100ms; usable content ≤1s.
-- Standard motion: 120–240ms.
-- Use responsive media, lazy-load below-fold content, reserve media dimensions, and minimize blocking resources.
-- Limit font families and weights; prefer system fonts.
-- Paginate or virtualize long collections.
-- Test xs, md, and xl layouts with reduced motion enabled.
+Budgets
+- LCP: <=1.8s at the 75th percentile.
+- INP: <=100ms target; <=200ms maximum.
+- CLS: <=0.05.
+- Initial HTML: <=20KB compressed.
+- Critical CSS: <=25KB compressed; total CSS <=50KB.
+- Initial JavaScript: <=90KB compressed; deferred chunks <=45KB each.
+- Fonts: maximum two WOFF2 files, <=60KB total.
+- Icons: <=12KB initial vector payload.
+- Runtime: no main-thread task over 50ms during initial load or filtering.
+- Animation: maintain 60fps; animate transform and opacity only.
+- Lists: virtualize collections over 50 visible rows; keep active rendered nodes below 1,200.
+- Stability: reserve dimensions for images, cards, badges, rows, and loading placeholders.
