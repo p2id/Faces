@@ -1,27 +1,15 @@
-<section aria-label="Generic product specimens">
-  <header>
-    <p>Product view</p>
-    <h1>Primary heading</h1>
-    <p>Short context explains purpose, status, and the next available action.</p>
-    <button type="button">Primary action</button>
-  </header>
-  <nav aria-label="Section navigation">
-    <a href="#overview" aria-current="page">Overview</a>
-    <a href="#details">Details</a>
-    <a href="#history">History</a>
-  </nav>
-  <main id="overview">
-    <p role="status">Ready</p>
-    <section aria-labelledby="summary-title">
-      <h2 id="summary-title">Summary</h2>
-      <article><h3>Metric label</h3><p>Value</p></article>
-      <article><h3>Metric label</h3><p>Value</p></article>
-      <article><h3>Metric label</h3><p>Value</p></article>
-    </section>
-    <section aria-labelledby="empty-title">
-      <h2 id="empty-title">Empty-state specimen</h2>
-      <p>No content is available in this view.</p>
-      <button type="button">Create or reset</button>
-    </section>
-  </main>
-</section>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Generic product specimens</title>
+<style>
+:root{--surface:#fff;--canvas:#f7f8fa;--text:#17212b;--muted:#5a6872;--action:#165dcc;--border:#cbd3da}
+*{box-sizing:border-box}body{margin:0;background:var(--canvas);color:var(--text);font:14px/1.45 Arial,sans-serif}main{max-width:760px;margin:auto;padding:24px}section{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:20px;margin:12px 0}h1{font-size:20px;margin:0 0 4px}h2{font-size:16px;margin:0 0 12px}.muted{color:var(--muted)}.row{display:flex;gap:12px;align-items:end}.row>*{flex:1}input{width:100%;padding:9px;border:1px solid var(--border);border-radius:4px;font:inherit}button{background:var(--action);border:0;border-radius:4px;color:#fff;padding:9px 16px;font:inherit}button:focus-visible,input:focus-visible{outline:3px solid #8bb8ff;outline-offset:2px}.notice{padding:12px;background:#eaf2ff;border-left:4px solid var(--action)}@media(max-width:599px){main{padding:16px}.row{display:block}.row>*{display:block;margin-top:8px}}
+</style>
+</head>
+<body><main>
+<h1>Product experience</h1><div class="muted">Reusable interface specimens for project-001.</div>
+<section><h2>Input and primary action</h2><div class="row"><label>Selection<input aria-label="Selection" placeholder="Choose an option"></label><button type="button">Apply</button></div></section>
+<section><h2>Feedback</h2><div class="notice" role="status">Status is clear and the next step is available.</div></section>
+</main></body></html>
