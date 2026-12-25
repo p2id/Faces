@@ -1,16 +1,18 @@
-# Audit Trail
+# Audit trail
 
-- Project ID: `project-001`
-- Date: `2026-12-20`
-- Scope: layout, states, tokens, responsiveness, flows, specimens, and documentation.
-- Representation rationale: lightweight SVG communicates geometry; Mermaid communicates relationships; semantic HTML demonstrates structure; Markdown records decisions and controls.
-- Quality gates:
-  - [x] Exact delimiter set and order.
-  - [x] Scalable SVG with titles and descriptions.
-  - [x] Default, loading, empty, error, disabled, and success coverage.
-  - [x] Responsive rules and recovery paths documented.
-  - [x] Semantic landmarks, labels, and status messaging included.
-  - [x] Generic, neutral, reusable content.
-  - [x] No implementation-service or personal-reference content.
-  - [x] Stable path, project id, and date recorded.
-- Publishing rule: publish only reviewed blocks; preserve filenames, ordering, identifiers, and date.
+Project: `project-001` | Date: `2026-12-25`  
+Dedicated path: `/projects/project-001/`
+
+| Revision | Scope | Quality coverage | Result |
+|---|---|---|---|
+| 001 | Wireframes and states | hierarchy, state parity, recovery | Review-ready |
+| 002 | Tokens and responsive modes | contrast, spacing, scaling, reduced motion | Review-ready |
+| 003 | Flows and specimens | action clarity, focus, narrow-width behavior | Review-ready |
+
+Documentation rule: each revision records intent, affected artifacts, quality gates, and publication result.
+
+Representation rationale: the table supports compact comparison and traceability.
+
+Writing rule: use factual neutral entries; do not infer unverified outcomes.
+
+Publishing rule: append revisions, preserve prior results, and link only to stable files within the dedicated path.
