@@ -1,7 +1,17 @@
-NAME: Precision Slate
-POSITIONING: Dense, calm, scan-first interface for structured records and frequent comparison.
-PALETTE RATIONALE: Cool slate surfaces reduce distraction; cyan marks primary interaction; amber, red, and green are reserved for semantic states; every text and control combination meets contrast targets.
-TYPE RATIONALE: Compact sans-serif supports labels and navigation; tabular monospace supports identifiers, quantities, and timestamps.
-LAYOUT RULES: Use a 4px sub-grid and 8px macro-grid; persistent filter rail, flexible content region, and optional 400px detail panel; use dividers instead of resting shadows.
-MOTION INTENT: Use 120ms functional transitions for panel entry, selection, and validation; disable nonessential motion when reduced motion is enabled.
-AVOIDED TRAPS: Decorative gradients, weak muted text, hover-only controls, excessive rounded containers, and unbounded table widths.
+Positioning:
+Calm command surface for organizing priorities, dates, dependencies, and next actions.
+
+Palette rationale:
+Warm off-white canvas #F7F7F4, charcoal text #202124, slate surfaces #E8EBEF, blue accent #2457D6, and labeled semantic colors. The palette supports focus without decorative urgency.
+
+Type rationale:
+Neutral sans-serif with clear numeral forms, 16px base size, 1.5 line height, three-step heading scale, and tabular numerals for dates and quantities.
+
+Layout rules:
+Persistent primary navigation; title and primary action first; summary strip before detail; two-column desktop composition; stacked mobile flow; one dominant action per region.
+
+Motion intent:
+Use brief 120–180ms fades and positional transitions for panel changes; avoid loops; honor reduced-motion settings.
+
+Avoided traps:
+Dashboard overload, calendar-only views, hidden dependencies, excessive badges, ambiguous completion states, and irreversible actions without recovery.
