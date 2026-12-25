@@ -1,131 +1,109 @@
-meta:
-  projectId: "project-001"
-  date: "2026-12-24"
-  layer: "semantic"
 color:
-  background:
-    canvas: "{primitive.color.neutral.50}"
-    surface: "{primitive.color.neutral.0}"
-    subtle: "{primitive.color.neutral.100}"
-    overlay: "{primitive.color.alpha.dark60}"
-    accent: "{primitive.color.brand.600}"
-    positive: "{primitive.color.green.50}"
-    warning: "{primitive.color.amber.50}"
-    critical: "{primitive.color.red.50}"
+  surface:
+    canvas: "#FFFFFF"
+    raised: "#F8FAFC"
+    inverse: "#0F172A"
   text:
-    primary: "{primitive.color.neutral.900}"
-    secondary: "{primitive.color.neutral.600}"
-    muted: "{primitive.color.neutral.500}"
-    onAccent: "{primitive.color.neutral.0}"
-    accent: "{primitive.color.brand.700}"
-    positive: "{primitive.color.green.800}"
-    warning: "{primitive.color.amber.800}"
-    critical: "{primitive.color.red.700}"
+    primary: "#0F172A"
+    secondary: "#475569"
+    muted: "#64748B"
+    inverse: "#FFFFFF"
+    link: "#1D4ED8"
   border:
-    default: "{primitive.color.neutral.200}"
-    strong: "{primitive.color.neutral.400}"
-    focus: "{primitive.color.brand.600}"
-    critical: "{primitive.color.red.600}"
+    default: "#CBD5E1"
+    strong: "#94A3B8"
+    focus: "#2563EB"
+  action:
+    primary: "#2563EB"
+    primaryHover: "#1D4ED8"
+    secondary: "#E2E8F0"
+    danger: "#B91C1C"
+  state:
+    success: "#15803D"
+    warning: "#A16207"
+    error: "#B91C1C"
+    info: "#0369A1"
+    selected: "#DBEAFE"
 typography:
-  family:
-    sans: "{primitive.font.family.sans}"
-    mono: "{primitive.font.family.mono}"
-  heading:
-    lg:
-      size: "{primitive.font.size.600}"
-      lineHeight: "{primitive.font.lineHeight.tight}"
-      weight: "{primitive.font.weight.semibold}"
-    md:
-      size: "{primitive.font.size.400}"
-      lineHeight: "{primitive.font.lineHeight.snug}"
-      weight: "{primitive.font.weight.semibold}"
-  body:
-    md:
-      size: "{primitive.font.size.200}"
-      lineHeight: "{primitive.font.lineHeight.normal}"
-      weight: "{primitive.font.weight.regular}"
-    sm:
-      size: "{primitive.font.size.100}"
-      lineHeight: "{primitive.font.lineHeight.normal}"
-      weight: "{primitive.font.weight.regular}"
-  label:
-    md:
-      size: "{primitive.font.size.200}"
-      lineHeight: "{primitive.font.lineHeight.tight}"
-      weight: "{primitive.font.weight.medium}"
+  fontFamily:
+    sans: "system-ui, sans-serif"
+    mono: "ui-monospace, monospace"
+  fontSize:
+    xs: "0.75rem"
+    sm: "0.875rem"
+    md: "1rem"
+    lg: "1.125rem"
+    xl: "1.5rem"
+    2xl: "2rem"
+  fontWeight:
+    regular: 400
+    medium: 500
+    semibold: 600
+    bold: 700
+  lineHeight:
+    tight: 1.2
+    normal: 1.5
+    relaxed: 1.7
 spacing:
-  inset: {xs: "{primitive.space.100}", sm: "{primitive.space.200}", md: "{primitive.space.400}", lg: "{primitive.space.600}"}
-  stack: {xs: "{primitive.space.100}", sm: "{primitive.space.200}", md: "{primitive.space.400}", lg: "{primitive.space.600}", xl: "{primitive.space.800}"}
-  inline: {xs: "{primitive.space.100}", sm: "{primitive.space.200}", md: "{primitive.space.300}", lg: "{primitive.space.400}"}
+  "0": "0"
+  "1": "0.25rem"
+  "2": "0.5rem"
+  "3": "0.75rem"
+  "4": "1rem"
+  "6": "1.5rem"
+  "8": "2rem"
+  "12": "3rem"
+  "16": "4rem"
 radius:
-  control: "{primitive.radius.200}"
-  card: "{primitive.radius.300}"
-  overlay: "{primitive.radius.400}"
-  pill: "{primitive.radius.full}"
+  sm: "0.25rem"
+  md: "0.5rem"
+  lg: "0.75rem"
+  pill: "999px"
 border:
   width:
-    hairline: "{primitive.borderWidth.100}"
-    thick: "{primitive.borderWidth.200}"
-    focus: "{primitive.borderWidth.200}"
-  style:
-    solid: "{primitive.borderStyle.solid}"
-    readonly: "{primitive.borderStyle.dashed}"
-elevation:
-  flat: "{primitive.shadow.none}"
-  raised: "{primitive.shadow.100}"
-  floating: "{primitive.shadow.300}"
-  modal: "{primitive.shadow.500}"
+    thin: "1px"
+    thick: "2px"
+  style: solid
+shadow:
+  none: "none"
+  sm: "0 1px 2px rgb(15 23 42 / 0.08)"
+  md: "0 4px 12px rgb(15 23 42 / 0.12)"
+  lg: "0 12px 32px rgb(15 23 42 / 0.16)"
 opacity:
-  opaque: "{primitive.opacity.100}"
-  disabled: "{primitive.opacity.48}"
-  muted: "{primitive.opacity.72}"
-  scrim: "{primitive.opacity.60}"
+  disabled: 0.5
+  muted: 0.7
+  overlay: 0.6
 motion:
   duration:
-    instant: "{primitive.duration.0}"
-    fast: "{primitive.duration.100}"
-    normal: "{primitive.duration.200}"
-    slow: "{primitive.duration.300}"
+    fast: "120ms"
+    normal: "200ms"
+    slow: "300ms"
   easing:
-    standard: "{primitive.easing.standard}"
-    enter: "{primitive.easing.decelerate}"
-    exit: "{primitive.easing.accelerate}"
+    standard: "cubic-bezier(0.2, 0, 0, 1)"
+    entrance: "cubic-bezier(0, 0, 0.2, 1)"
+  state:
+    reduced: "0ms"
 layout:
-  maxContent: "{primitive.dimension.container.1440}"
-  railCollapsed: "{primitive.dimension.64}"
-  railExpanded: "{primitive.dimension.240}"
-  drawer: "{primitive.dimension.440}"
-  gutter: "{primitive.space.500}"
+  contentMax: "1200px"
+  textMax: "70ch"
+  gutter: "{spacing.4}"
+  sectionGap: "{spacing.8}"
 size:
-  controlSm: "{primitive.dimension.32}"
-  controlMd: "{primitive.dimension.40}"
-  controlLg: "{primitive.dimension.48}"
-  iconSm: "{primitive.dimension.16}"
-  iconMd: "{primitive.dimension.20}"
-  iconLg: "{primitive.dimension.24}"
-  touchMinimum: "{primitive.dimension.44}"
+  controlHeight: "2.75rem"
+  controlHeightSmall: "2.25rem"
+  icon: "1.25rem"
+  touchTarget: "2.75rem"
+  headerHeight: "4rem"
 zIndex:
-  base: "{primitive.z.0}"
-  sticky: "{primitive.z.100}"
-  header: "{primitive.z.200}"
-  drawer: "{primitive.z.400}"
-  dialog: "{primitive.z.500}"
-  notification: "{primitive.z.600}"
+  base: 0
+  sticky: 10
+  dropdown: 20
+  overlay: 30
+  modal: 40
+  toast: 50
 state:
-  surface:
-    hover: "{primitive.color.neutral.100}"
-    active: "{primitive.color.neutral.200}"
-    selected: "{primitive.color.brand.50}"
-  accent:
-    hover: "{primitive.color.brand.700}"
-    active: "{primitive.color.brand.800}"
-  focus:
-    ring: "{color.border.focus}"
-    offset: "{primitive.space.050}"
-  disabled:
-    opacity: "{opacity.disabled}"
-    background: "{primitive.color.neutral.100}"
-    text: "{primitive.color.neutral.400}"
-  validation:
-    error: "{color.border.critical}"
-    success: "{primitive.color.green.600}"
+  focusRing: "0 0 0 3px rgb(37 99 235 / 0.35)"
+  disabledOpacity: "{opacity.disabled}"
+  selectedSurface: "{color.state.selected}"
+  errorBorder: "{color.state.error}"
+  successText: "{color.state.success}"
