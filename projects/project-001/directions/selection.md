@@ -1,6 +1,6 @@
-PROJECT_ID: project-001
-DATE: 2026-12-24
-SELECTED_DIRECTION: DIRECTION_A — Precision Slate
+Selected direction: Direction A.
+Rationale:
+Direction A offers the strongest balance of clarity, reuse, accessibility, and responsive behavior while expressing the selected planning workspace without relying on imagery or specialized conventions.
 
-RATIONALE
-Precision Slate best matches the selected Inventory Ledger domain and supports dense comparison, clear numeric alignment, persistent filtering, responsive panel collapse, and low-distraction state signaling. Its restrained structure is reusable across light and dark surfaces while maintaining strong accessibility and predictable interaction behavior.
+Fallback sequence:
+Use Direction B for reading-heavy content and Direction C for comparison-heavy content while preserving the selected domain and shared DNA.
