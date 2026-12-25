@@ -1,22 +1,24 @@
-Project ID: project-001
-Date: 2026-12-24
-Product: Generic Resource Workspace
+# Product experience specification
+Date: 2026-12-25
+Stable project id: project-001
 
-Surfaces
-- Header: breadcrumb, search, primary action, utility controls.
-- Navigation: persistent section index.
-- Main canvas: summary metrics, filters, collection list.
-- Detail panel: selected-item information and editable parameters.
-- Dialog: confirmation and focused form tasks.
-- Notification region: non-blocking status and validation feedback.
+## Surfaces
+- Overview: summary metrics, recent activity, filters, primary action.
+- Detail: title, status, metadata, content, related actions.
+- Preferences: display, notification, and interaction settings.
+- Feedback: loading, empty, error, confirmation, and success messages.
 
-Sections and Content Examples
-- Breadcrumb: "Workspace / Collections / Active Items"
-- Search placeholder: "Filter by identifier, tag, or status"
-- Primary action: "Create Item"
-- Metric cards: "Total Capacity — 1,024 Units"; "Active Allocation — 842 Units"; "Pending Queue — 18 Items"
-- Filters: "Status: Operational"; "Updated: Newest First"
-- Collection item: "NODE-0104 — Primary Compute Cluster — Operational — Updated 2026-12-24 08:30 UTC"
-- Empty state: "No matching items found"; "Adjust filters or create a new item."; "Reset Filters"
-- Detail panel: "NODE-0104 Configuration"; tabs "Overview", "Parameters", "Logs"; field "Allocation Limit: 256"; toggle "Auto-Scale Policy: Enabled"; actions "Discard Changes", "Apply Configuration"
-- Confirmation dialog: "Apply configuration changes?"; actions "Cancel", "Apply"
+## Sections
+1. Header: product label, page title, contextual actions.
+2. Summary: “Completion 82%”, “Open items 12”, “Updated 25 Dec 2026”.
+3. Content list: search, filter, sort, status, rows, pagination.
+4. Detail panel: “Quarterly summary”, “In progress”, “Last updated 25 Dec 2026”.
+5. Action area: “Save changes”, “Cancel”, “View details”.
+6. Feedback region: “Changes saved”, “No results found”, “Unable to load content”.
+
+## Content rules
+- Use concise sentence-case labels and neutral messages.
+- Keep one primary action per region.
+- Pair status color with text or an icon.
+- Preserve entered values during recoverable errors.
+- Confirm destructive or irreversible actions.
