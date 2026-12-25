@@ -1,16 +1,7 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-labelledby="title desc">
-<title id="title">Responsive layout rules</title>
-<desc id="desc">Compact, medium, and wide layout adaptations.</desc>
-<rect width="960" height="420" fill="#f7f8fa"/>
-<g font-family="Arial,sans-serif" fill="#25324a">
-<rect x="32" y="48" width="260" height="300" rx="10" fill="#fff" stroke="#d9dee7"/>
-<rect x="350" y="48" width="260" height="300" rx="10" fill="#fff" stroke="#d9dee7"/>
-<rect x="668" y="48" width="260" height="300" rx="10" fill="#fff" stroke="#d9dee7"/>
-<text x="56" y="84" font-size="20" font-weight="700">Compact</text><text x="56" y="112" font-size="14">0–639px</text>
-<text x="374" y="84" font-size="20" font-weight="700">Medium</text><text x="374" y="112" font-size="14">640–1023px</text>
-<text x="692" y="84" font-size="20" font-weight="700">Wide</text><text x="692" y="112" font-size="14">1024px+</text>
-<text x="56" y="158" font-size="14">Single column</text><text x="56" y="186" font-size="14">Navigation collapses</text><text x="56" y="214" font-size="14">Actions stack</text><text x="56" y="242" font-size="14">Targets ≥44px</text>
-<text x="374" y="158" font-size="14">Flexible two-column</text><text x="374" y="186" font-size="14">Compact navigation</text><text x="374" y="214" font-size="14">Fluid spacing</text>
-<text x="692" y="158" font-size="14">Persistent navigation</text><text x="692" y="186" font-size="14">Multi-column content</text><text x="692" y="214" font-size="14">Maximum width 1200px</text>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="280" viewBox="0 0 760 280" role="img" aria-label="Responsive layout modes">
+<rect width="760" height="280" fill="#F7F8FA"/><g font-family="Arial,sans-serif" fill="#17212B">
+<text x="24" y="28" font-size="16" font-weight="700">Responsive layout modes</text>
+<g transform="translate(24 52)"><rect width="220" height="190" rx="8" fill="#FFF" stroke="#CBD3DA"/><text x="16" y="24" font-size="13" font-weight="700">Compact · 320–599</text><rect x="16" y="42" width="188" height="32" fill="#EAF2FF"/><rect x="16" y="84" width="188" height="42" fill="#F1F3F5"/><rect x="16" y="140" width="96" height="28" fill="#165DCC"/><text x="16" y="182" font-size="10" fill="#5A6872">Single column; full-width controls</text></g>
+<g transform="translate(270 52)"><rect width="220" height="190" rx="8" fill="#FFF" stroke="#CBD3DA"/><text x="16" y="24" font-size="13" font-weight="700">Standard · 600–959</text><rect x="16" y="42" width="188" height="32" fill="#EAF2FF"/><rect x="16" y="84" width="88" height="52" fill="#F1F3F5"/><rect x="116" y="84" width="88" height="52" fill="#F1F3F5"/><text x="16" y="182" font-size="10" fill="#5A6872">Two-up content; stable hierarchy</text></g>
+<g transform="translate(516 52)"><rect width="220" height="190" rx="8" fill="#FFF" stroke="#CBD3DA"/><text x="16" y="24" font-size="13" font-weight="700">Wide · 960+</text><rect x="16" y="42" width="188" height="32" fill="#EAF2FF"/><rect x="16" y="84" width="120" height="52" fill="#F1F3F5"/><rect x="148" y="84" width="56" height="52" fill="#F1F3F5"/><text x="16" y="182" font-size="10" fill="#5A6872">Bounded content; expanded space</text></g>
+</g></svg>
