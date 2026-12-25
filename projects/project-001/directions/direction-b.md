@@ -1,7 +1,17 @@
-NAME: Adaptive Canvas
-POSITIONING: Balanced modular interface prioritizing clear grouping across pointer and touch layouts.
-PALETTE RATIONALE: Warm neutral surfaces reduce glare; charcoal text establishes hierarchy; cobalt identifies primary actions and selected states with compliant contrast.
-TYPE RATIONALE: One neutral sans-serif family with clear weight steps; tabular numerals provide alignment without a second type system.
-LAYOUT RULES: Use an 8px/16px rhythm, 8px container radii, auto-fit content groups, stacked summaries on narrow widths, and a sticky bottom action region.
-MOTION INTENT: Use 180ms spatial transitions to connect expanded content with its source; avoid bounce, overshoot, and motion under reduced-motion settings.
-AVOIDED TRAPS: Excessive whitespace, borderless inputs, low-contrast pastel status colors, nested scrolling regions, and action bars that obscure content.
+Positioning:
+Editorial planning surface that turns complex information into a clear sequence of decisions.
+
+Palette rationale:
+Paper #FCFBF8, ink #171717, muted clay #D9D0C5, deep green accent #275C4B, and restrained semantic colors. The warmer foundation supports extended reading while preserving contrast.
+
+Type rationale:
+High-legibility serif for titles paired with neutral sans-serif for controls and metadata; generous line height, short measure, and clear weight contrast.
+
+Layout rules:
+Wide reading column with narrow context rail; section dividers instead of dense cards; summaries before progressive detail; single ordered stream on small screens.
+
+Motion intent:
+Use quiet secondary-detail reveals up to 160ms; avoid parallax; provide static equivalence for reduced motion.
+
+Avoided traps:
+Styling that obscures actions, low-contrast text, ornamental imagery, oversized headings, long unstructured pages, and position-dependent navigation.
