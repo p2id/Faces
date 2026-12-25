@@ -1,15 +1,16 @@
-Breakpoints
-- xs: 0-599px
-- sm: 600-899px
-- md: 900-1199px
-- lg: 1200-1599px
-- xl: 1600px+
+# Breakpoints
+- 0–479px: single column, 16px gutters, stacked controls, full-width primary actions.
+- 480–767px: single column; two-up cards only when readable.
+- 768–1023px: optional two-column layout; secondary navigation may collapse.
+- 1024–1439px: 24px gutters; two- or three-column grid.
+- 1440px and above: 1200px content maximum; readable text line length.
 
-Rules
-- xs: 16px page margin, 4-column grid, single-column metrics, stacked collection cards, full-screen detail panel, temporary navigation drawer.
-- sm: 24px margin, 8-column grid, two-column metrics, horizontally scrollable table when required, 400px detail panel.
-- md: 32px margin, 12-column grid, collapsed 64px navigation, three-column metrics, 400px detail panel.
-- lg/xl: 32px margin, 12-column grid, expanded 240px navigation, three or four metric columns, 440px detail panel, maximum content width 1440px.
-- All sizes: preserve reading order; keep primary action visible; use sticky headers only where they do not obscure focus; prevent horizontal page overflow.
-- Touch: minimum 44px targets, increased spacing, no hover-only actions.
-- Reduced width: move secondary metadata below primary labels; replace dense tables with cards when columns cannot remain readable.
+## Rules
+- Collapse header actions below 768px.
+- Use drawer or disclosure navigation below 1024px.
+- Reflow cards 3/2/1 columns across large/medium/small widths.
+- Use one-column forms below 768px; two columns for independent fields above it.
+- Prioritize table columns; move secondary data into detail views.
+- Make drawers full-screen below 480px.
+- Maintain 44×44px minimum touch targets.
+- Do not hide essential information behind hover.
