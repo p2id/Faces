@@ -1,13 +1,14 @@
-Budgets
-- LCP: <=1.8s at the 75th percentile.
-- INP: <=100ms target; <=200ms maximum.
-- CLS: <=0.05.
-- Initial HTML: <=20KB compressed.
-- Critical CSS: <=25KB compressed; total CSS <=50KB.
-- Initial JavaScript: <=90KB compressed; deferred chunks <=45KB each.
-- Fonts: maximum two WOFF2 files, <=60KB total.
-- Icons: <=12KB initial vector payload.
-- Runtime: no main-thread task over 50ms during initial load or filtering.
-- Animation: maintain 60fps; animate transform and opacity only.
-- Lists: virtualize collections over 50 visible rows; keep active rendered nodes below 1,200.
-- Stability: reserve dimensions for images, cards, badges, rows, and loading placeholders.
+# Performance budgets
+- First Contentful Paint: ≤1.8s.
+- Largest Contentful Paint: ≤2.5s.
+- Initial rendered content: ≤2.0s on a representative mobile connection.
+- Interaction to Next Paint: ≤200ms for common actions.
+- Cumulative Layout Shift: ≤0.1.
+- Initial JavaScript: ≤170KB compressed.
+- Initial CSS: ≤40KB compressed.
+- Critical fonts: ≤100KB and no more than two families.
+- Above-the-fold media: ≤200KB total where practical.
+- Reserve dimensions for media, fonts, alerts, and navigation.
+- Defer non-critical content and motion.
+- Virtualize lists exceeding 100 rendered rows.
+- Keep filtering, sorting, and validation responsive.
