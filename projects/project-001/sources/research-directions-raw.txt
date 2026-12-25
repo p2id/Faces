@@ -1,75 +1,137 @@
 ===PATTERNS_MD===
 Project: project-001
-Date: 2026-12-19
-Dominant patterns: clear page titles; persistent primary navigation; grouped cards; one primary action per region; progressive disclosure; semantic status treatment; responsive single-column fallback.
-Emerging patterns: command-style search; contextual filters; density controls; inline validation; fluid spacing; reduced-motion defaults.
-Deprecated patterns: ornamental gradients; icon-only controls; hidden navigation; color-only status; modal-heavy flows; auto-playing motion.
-Outlier patterns: asymmetric editorial grids; edge-to-edge data views; compressed utility panels; use only when hierarchy and readability remain explicit.
-Visual DNA: neutral surfaces; restrained accent; 8px spacing base; 12px radius; thin dividers; strong contrast; low decoration.
-Interactional DNA: predictable focus order; explicit labels; reversible changes; confirmation for destructive actions; inline feedback; keyboard-complete controls.
-Accessibility DNA: WCAG 2.2 AA target; visible focus; 44px minimum touch targets; labels independent of placeholders; text-plus-color status; reduced-motion support.
-Responsive DNA: mobile-first; one column below 720px; two columns from 960px; 1200px maximum content width; narrow-screen actions remain easy to reach; dense tables become labeled stacks.
-Candidate domains:
-1. Schedule planning — organize dates, priorities, conflicts, and upcoming items.
-2. Learning library — browse, filter, and resume structured educational content.
-3. Inventory overview — inspect categories, quantities, thresholds, and item details.
-4. Travel planning — assemble dates, routes, reservations, and preparation tasks.
-5. Wellness tracking — review routines, measurements, trends, and reminders without clinical claims.
-6. Document workspace — organize, review, filter, and annotate structured documents.
-Scoring weights: clarity 25; repeat-use value 20; responsive fit 15; accessibility fit 15; differentiation 10; scalability 15.
-Weighted scores, 1–5 scale:
-Schedule planning: 5,5,4,5,4,5 = 4.80/5
-Learning library: 5,4,5,5,3,5 = 4.60/5
-Inventory overview: 4,5,4,4,3,5 = 4.25/5
-Travel planning: 4,4,3,4,5,4 = 3.95/5
-Wellness tracking: 4,4,4,5,4,4 = 4.15/5
-Document workspace: 4,5,5,5,3,5 = 4.55/5
-Selected domain rationale: Schedule planning has the strongest combined clarity, repeat-use value, responsive fit, accessibility fit, and scalable information structure.
-Cycle lock: retain the selected domain, navigation model, semantic tokens, accessibility baseline, and Direction A during this cycle; allow only content, spacing, and non-structural refinements.
-Fallback rule: if schedule planning cannot produce a clear first-view hierarchy and accessible narrow-screen flow, switch to Document workspace while retaining the same DNA and scoring weights.
+Date: 2026-12-25
+
+Dominant patterns:
+- Clear shell with persistent navigation, page title, primary action, and content-first hierarchy.
+- Modular cards, tables, summaries, filters, and detail panels for scanning and comparison.
+- Neutral surfaces, restrained accent color, 8px spacing rhythm, medium radii, and low elevation.
+- Inline validation, visible status, progressive disclosure, and reversible changes.
+
+Emerging patterns:
+- Plain-language command search and compound filtering.
+- Adjustable density modes for compact, comfortable, and presentation views.
+- Status labels paired with color, icons, or text.
+- Contextual side panels that preserve the primary view.
+
+Deprecated patterns:
+- Unprioritized dashboard walls, hover-only controls, hidden navigation, modal stacking, autoplay motion, and color-only status.
+- Decorative gradients, excessive glass effects, and ambiguous icon-only actions.
+
+Outlier patterns:
+- Single-canvas direct manipulation.
+- Editorial typography with sparse structured data.
+- Timeline or spatial views used as secondary interpretations.
+
+Visual DNA:
+- Calm neutral canvas, high-contrast text, one primary accent, semantic status set, thin dividers, consistent spacing, moderate radius, restrained elevation.
+Interactional DNA:
+- Predictable focus order, immediate feedback, safe inline editing, confirmation for consequential changes, undo or cancel, and preserved context.
+Accessibility DNA:
+- WCAG 2.2 AA target, visible keyboard focus, 44px minimum touch targets, semantic landmarks, explicit labels, reduced-motion support, and non-color status cues.
+Responsive DNA:
+- Single column below 720px, two columns from 960px, optional three columns above 1280px, persistent primary action, collapsible secondary panels, and tables reflowing into labeled rows.
+
+Candidate product domains:
+1. Planning workspace: Organizes priorities, dates, dependencies, and progress in one structured surface.
+2. Resource catalog: Supports browsing, filtering, comparison, and maintenance of reusable items.
+3. Quality review console: Presents findings, evidence, status, and resolution paths with low visual load.
+4. Learning library: Supports discovery, sequencing, progress, and reference access through modular content.
+5. Operations monitor: Surfaces signals, trends, exceptions, and follow-up actions in a responsive overview.
+6. Configuration center: Groups preferences, rules, and previewable settings into progressive sections.
+
+Weighted scoring matrix (1–5; weighted total / 5):
+Criteria: clarity 25%, reuse 20%, accessibility 20%, responsive fit 15%, distinction 10%, extensibility 10%.
+Planning workspace: 5,5,5,5,4,5 = 4.85
+Resource catalog: 5,5,5,5,4,5 = 4.85
+Quality review console: 4,4,5,4,4,4 = 4.20
+Learning library: 4,5,5,4,4,5 = 4.55
+Operations monitor: 4,4,4,4,5,4 = 4.05
+Configuration center: 4,4,5,4,3,4 = 4.05
+
+Selected domain rationale:
+Planning workspace is selected for its highest balanced score and broad support for hierarchy, filtering, status, responsive structure, and reversible interaction. Its structure remains adaptable across product categories.
+
+Cycle lock:
+Lock the selected domain, DNA, scoring weights, and direction set for the 2026-12-25 cycle under project-001. Allow only clarity, accessibility, and responsive corrections.
+
+Fallback rule:
+If planning becomes unsuitable or evidence confidence falls below medium, use Resource catalog while retaining the locked DNA and accessibility requirements.
 
 ===EVIDENCE_MD===
-Evidence summary:
-- Repeated-use interfaces benefit from persistent navigation, clear location cues, and one dominant action per region.
-- Grouped content and progressive disclosure reduce initial complexity while preserving detail.
-- Neutral surfaces with one restrained accent support hierarchy and long-session readability.
-- Text-plus-color status treatment is more robust than color alone.
-- Visible focus, semantic labels, adequate touch targets, and reduced motion are baseline requirements.
-- Responsive quality improves when content order, action priority, and dense-content transformations are defined early.
-- Schedule planning scored highest because it combines recurring utility, structured content, responsive range, and low dependence on specialized visual language.
-Confidence: medium-high for reusable interface conventions; medium for domain selection because no product-specific evidence was supplied.
-Application: treat these findings as design constraints rather than claims about an existing product.
+Supporting evidence summary:
+- Consistent hierarchy, visible status, predictable navigation, and progressive disclosure improve scanning and comprehension.
+- Separating summaries, filters, primary actions, and detailed inspection reduces cognitive load.
+- Text-plus-color status, keyboard-complete interaction, visible focus, reduced-motion support, and adequate touch targets improve access.
+- Responsive reflow and prioritization outperform compressed desktop layouts on small screens.
+- Visible system state, inline validation, recovery paths, and reversible changes improve clarity and confidence.
+- Neutral foundations with one restrained accent support extensibility across content types and semantic states.
+- Confidence is high for hierarchy, spacing, contrast, feedback, and responsive reflow; medium for domain-specific density and motion intensity.
 
 ===DIRECTION_A===
-Positioning: Calm operational planning focused on rapid orientation and low visual noise.
-Palette rationale: warm white, graphite, muted slate, and indigo accent support focus, contrast, and clear state separation.
-Type rationale: legible sans-serif with tabular numerals for dates and times; limited weights preserve compact hierarchy.
-Layout rules: place title and date context first; keep the primary action nearby; use an agenda as the main column; place secondary overview in a restrained side panel; collapse to one column below 960px.
-Motion intent: use short opacity and position transitions for filtering and panel reveal; honor reduced-motion preferences.
-Avoided traps: dashboard overload; decorative charts; hidden actions; color-only urgency; excessive badges; dense ungrouped lists.
+Positioning:
+Calm command surface for organizing priorities, dates, dependencies, and next actions.
+
+Palette rationale:
+Warm off-white canvas #F7F7F4, charcoal text #202124, slate surfaces #E8EBEF, blue accent #2457D6, and labeled semantic colors. The palette supports focus without decorative urgency.
+
+Type rationale:
+Neutral sans-serif with clear numeral forms, 16px base size, 1.5 line height, three-step heading scale, and tabular numerals for dates and quantities.
+
+Layout rules:
+Persistent primary navigation; title and primary action first; summary strip before detail; two-column desktop composition; stacked mobile flow; one dominant action per region.
+
+Motion intent:
+Use brief 120–180ms fades and positional transitions for panel changes; avoid loops; honor reduced-motion settings.
+
+Avoided traps:
+Dashboard overload, calendar-only views, hidden dependencies, excessive badges, ambiguous completion states, and irreversible actions without recovery.
 
 ===DIRECTION_B===
-Positioning: Structured command surface for dense schedules and rapid prioritization.
-Palette rationale: cool gray foundation, teal accent, and amber exception state create crisp distinction without excessive saturation.
-Type rationale: neutral sans-serif with compact labels, strong numeric alignment, and clear metadata-to-action contrast.
-Layout rules: use a filter rail on wide screens; center the grouped timeline or list; reveal details in a side panel; stack rail and details below 960px.
-Motion intent: favor immediate state changes and minimal sliding; use motion only to preserve spatial continuity.
-Avoided traps: over-compressed rows; icon-dependent meaning; nested panels; unbounded scrolling; ambiguous selected states; excessive filter controls.
+Positioning:
+Editorial planning surface that turns complex information into a clear sequence of decisions.
+
+Palette rationale:
+Paper #FCFBF8, ink #171717, muted clay #D9D0C5, deep green accent #275C4B, and restrained semantic colors. The warmer foundation supports extended reading while preserving contrast.
+
+Type rationale:
+High-legibility serif for titles paired with neutral sans-serif for controls and metadata; generous line height, short measure, and clear weight contrast.
+
+Layout rules:
+Wide reading column with narrow context rail; section dividers instead of dense cards; summaries before progressive detail; single ordered stream on small screens.
+
+Motion intent:
+Use quiet secondary-detail reveals up to 160ms; avoid parallax; provide static equivalence for reduced motion.
+
+Avoided traps:
+Styling that obscures actions, low-contrast text, ornamental imagery, oversized headings, long unstructured pages, and position-dependent navigation.
 
 ===DIRECTION_C===
-Positioning: Content-led planning surface that makes upcoming priorities easy to scan.
-Palette rationale: soft stone, ink, pale blue, and restrained coral for exceptions add warmth while preserving semantic clarity.
-Type rationale: readable sans-serif body with modest display scale for dates; avoid decorative type that weakens scanning.
-Layout rules: use an asymmetric but bounded composition; feature the next priority first; group supporting items in cards; preserve source order when collapsing to one column.
-Motion intent: use subtle emphasis transitions when date or priority changes; avoid parallax and auto-rotation.
-Avoided traps: fragmented magazine composition; oversized hero areas; novelty interactions; low-contrast captions; decoration competing with schedule content.
+Positioning:
+Compact operational canvas for comparing priorities, monitoring change, and resolving exceptions.
+
+Palette rationale:
+Cool gray canvas #F1F4F7, near-black text #14191F, white panels #FFFFFF, violet accent #6845C5, and labeled semantic colors. The system supports precision and higher information density.
+
+Type rationale:
+Neutral sans-serif optimized for tables, compact labels, and numeric alignment; 14px dense mode, 16px comfortable mode, and explicit density control.
+
+Layout rules:
+Resizable summary rail; filter row above results; table-to-labeled-list transformation on small screens; sticky context only when non-obstructive; inline comparison affordances.
+
+Motion intent:
+Use 100–150ms feedback for filtering and sorting; show subtle change indicators; avoid animated charts; use instant updates with reduced motion.
+
+Avoided traps:
+Color-saturated metrics, unreadable microcopy, focus-trapping sticky regions, uncontrolled table width, alert fatigue, and motion as the sole status signal.
 
 ===DIRECTION_SELECTION===
 Selected direction: Direction A.
-Rationale: best balance of clarity, accessibility, responsive stability, repeated-use efficiency, and broad reuse.
-Secondary reference: Direction B may inform dense lists, filters, and priority states.
-Limited use: Direction C may support content-led surfaces but is not the default visual expression.
-Decision lock: retain Direction A through the current cycle; reassess only after hierarchy, narrow-screen flow, focus order, and status comprehension are validated.
+Rationale:
+Direction A offers the strongest balance of clarity, reuse, accessibility, and responsive behavior while expressing the selected planning workspace without relying on imagery or specialized conventions.
+
+Fallback sequence:
+Use Direction B for reading-heavy content and Direction C for comparison-heavy content while preserving the selected domain and shared DNA.
 
 ===CHANGELOG_ENTRY===
-2026-12-19 | project-001 | Added pattern inventory, evidence summary, six candidate domains, weighted scoring matrix, selected schedule-planning domain, three design directions, Direction A selection, cycle lock, fallback rule, accessibility baseline, and responsive constraints.
+2026-12-25 | project-001 | Added pattern synthesis, evidence summary, candidate-domain scoring, three directions, selection rationale, cycle lock, and fallback rule. Selected Direction A for balanced hierarchy, reuse, accessibility, and responsive fit.
