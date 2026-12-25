@@ -1,11 +1,14 @@
-Target: WCAG 2.2 Level AA.
-- Contrast: body text at least 4.5:1; large text at least 3:1; UI boundaries and focus indicators at least 3:1.
-- Keyboard: all functions available by keyboard; logical DOM order; visible 2px focus ring with 2px offset; Escape closes overlays.
-- Focus: opening an overlay moves focus inside; focus is trapped while modal; closing restores focus to the invoking control.
-- Targets: at least 44x44 CSS pixels on touch layouts; at least 24x24 pixels on desktop, with adequate separation.
-- Semantics: use header, nav, main, aside, button, link, form labels, table/list semantics, and dialog roles as appropriate.
-- Forms: visible labels, required state, input descriptions, linked errors, aria-invalid only when invalid.
-- Updates: polite live region for filter counts and save status; alert role for blocking errors.
-- Status: never rely on color alone; pair color with text and a distinct icon or shape.
-- Zoom/reflow: support 200% text zoom and 400% viewport zoom at 320px CSS width without loss of function.
-- Motion: honor prefers-reduced-motion; avoid flashing content and unnecessary animation.
+# Accessibility targets
+- Meet WCAG 2.2 AA for applicable interface content.
+- Support complete keyboard operation and visible focus.
+- Maintain 3:1 focus-indicator contrast against adjacent colors.
+- Maintain 4.5:1 normal-text contrast and 3:1 large-text contrast.
+- Do not use color as the sole status, error, or selection signal.
+- Use semantic landmarks, headings, labels, descriptions, and relationships.
+- Support 200% zoom and reflow at 320 CSS px without loss of function.
+- Announce dynamic status, validation, loading completion, and errors appropriately.
+- Trap focus in open modal surfaces and restore focus on close.
+- Provide accessible names for icon-only controls and alternatives for meaningful imagery.
+- Respect reduced-motion preferences and prevent flashing content.
+- Keep targets at least 44×44px with adequate spacing.
+- Make time limits discoverable, adjustable, or avoidable where applicable.
