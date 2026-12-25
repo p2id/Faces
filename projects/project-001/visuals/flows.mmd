@@ -1,12 +1,25 @@
-flowchart TD
-  A[Open product view] --> B{Content available?}
-  B -->|Yes| C[Review primary content]
-  C --> D{Action required?}
-  D -->|Yes| E[Complete focused action]
-  E --> F[Show confirmation and context]
-  D -->|No| G[Continue or leave]
-  B -->|No| H[Show empty state and next step]
-  B -->|Unavailable| I[Show recovery guidance]
-  I --> J[Retry or return]
-  H --> J
-  F --> G
+# Experience flows
+
+Project: `project-001` | Date: `2026-12-25`
+
+flowchart LR
+  A[Idle] --> B[Focused]
+  B --> C[Processing]
+  C --> D[Complete]
+  C --> E[Error]
+  E --> B
+  D --> A
+
+Representation rationale: state-based notation exposes entry, transition, recovery, and completion paths without implementation detail.
+
+Quality gates:
+- Every primary action has a visible result.
+- Processing prevents ambiguous repeated submission.
+- Error states provide cause and recovery.
+- Completion confirms the resulting state.
+- Keyboard, narrow-width, contrast, focus, and reduced-motion checks cover every state.
+- No path depends on hidden context.
+
+Writing rules: use verbs for actions; use outcome plus next step for feedback; avoid blame, urgency, and unexplained codes.
+
+Publishing rules: keep one source flow per experience; update the flow and state matrix together; publish under `/projects/project-001/`.
