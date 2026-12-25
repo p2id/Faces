@@ -1,16 +1,21 @@
-flowchart LR
-  A[Design tokens] --> B[Color]
-  A --> C[Type]
-  A --> D[Spacing]
-  A --> E[Shape]
-  A --> F[Motion]
-  B --> B1[Primary #2864DC]
-  B --> B2[Surface #FFFFFF]
-  B --> B3[Text #25324A]
-  B --> B4[Muted #667085]
-  C --> C1[System sans]
-  C --> C2[12/16 14/20 16/24 24/32]
-  D --> D1[4px base]
-  D --> D2[8 16 24 32]
-  E --> E1[Radius 6 8 12]
-  F --> F1[150ms ease-out]
+# Token map
+
+Project: `project-001` | Date: `2026-12-25`
+
+| Category | Token | Value | Rationale |
+|---|---|---:|---|
+| Color | `surface` / `canvas` | `#FFFFFF` / `#F7F8FA` | Clear surface separation |
+| Color | `text` / `muted` | `#17212B` / `#5A6872` | Legible hierarchy |
+| Color | `action` / `success` / `error` | `#165DCC` / `#16794C` / `#B42318` | Consistent feedback semantics |
+| Space | `space-1/2/3/4` | `4/8/16/24px` | Predictable rhythm |
+| Radius | `small/medium` | `4/8px` | Controlled softness |
+| Type | `body/label/title` | `14/12/20px` | Compact hierarchy |
+| Motion | `standard` | `160ms` | Brief, nonessential transition |
+
+Representation rationale: semantic tokens separate intent from implementation and support replacement without structural changes.
+
+Quality gates: contrast, spacing, hierarchy, state parity, visible focus, reduced-motion fallback, naming consistency, and unused-token review.
+
+Writing rules: use neutral concise labels; describe status before action; avoid blame, ambiguity, urgency, and unsupported claims.
+
+Publishing rules: validate references, preserve token names, record revisions, and publish only from `/projects/project-001/`.
