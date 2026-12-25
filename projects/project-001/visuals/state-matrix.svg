@@ -1,14 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" role="img" aria-labelledby="title desc">
-<title id="title">Interface state matrix</title>
-<desc id="desc">Default, loading, empty, error, and complete states with cues, actions, and quality checks.</desc>
-<rect width="1000" height="560" fill="#FFF"/>
-<g fill="#F9FAFB" stroke="#98A2B3" stroke-width="2"><rect x="32" y="32" width="936" height="496"/><path d="M32 108h936M32 188h936M32 268h936M32 348h936M32 428h936M240 32v496M480 32v496M720 32v496"/></g>
-<g font-family="Arial,sans-serif" font-size="17" fill="#101828">
-<text x="56" y="82">State</text><text x="272" y="82">Cue</text><text x="512" y="82">Available action</text><text x="752" y="82">Gate</text>
-<text x="56" y="155">Default</text><text x="272" y="155">Content visible</text><text x="512" y="155">Start or continue</text><text x="752" y="155">Hierarchy</text>
-<text x="56" y="235">Loading</text><text x="272" y="235">Stable reserved areas</text><text x="512" y="235">Wait without confusion</text><text x="752" y="235">Stability</text>
-<text x="56" y="315">Empty</text><text x="272" y="315">Clear explanation</text><text x="512" y="315">Create or retry</text><text x="752" y="315">Recovery</text>
-<text x="56" y="395">Error</text><text x="272" y="395">Specific feedback</text><text x="512" y="395">Revise or retry</text><text x="752" y="395">Clarity</text>
-<text x="56" y="475">Complete</text><text x="272" y="475">Outcome confirmed</text><text x="512" y="475">Continue or close</text><text x="752" y="475">Closure</text>
-</g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="300" viewBox="0 0 760 300" role="img" aria-label="State matrix">
+<rect width="760" height="300" fill="#FFF"/><g font-family="Arial,sans-serif" font-size="12" fill="#17212B">
+<text x="24" y="26" font-size="16" font-weight="700">State matrix</text>
+<g stroke="#CBD3DA" fill="#FFF"><rect x="24" y="44" width="712" height="224"/><path d="M24 84H736M24 124H736M24 164H736M24 204H736M24 244H736M164 44V268M300 44V268M438 44V268M586 44V268"/></g>
+<g font-weight="700"><text x="38" y="69">State</text><text x="180" y="69">Entry</text><text x="316" y="69">Visible response</text><text x="454" y="69">Allowed action</text><text x="602" y="69">Exit</text></g>
+<text x="38" y="109">Idle</text><text x="180" y="109">Initial view</text><text x="316" y="109">Stable content</text><text x="454" y="109">Select</text><text x="602" y="109">Focused</text>
+<text x="38" y="149">Focused</text><text x="180" y="149">Selection</text><text x="316" y="149">Emphasis and guidance</text><text x="454" y="149">Apply / clear</text><text x="602" y="149">Processing</text>
+<text x="38" y="189">Processing</text><text x="180" y="189">Apply</text><text x="316" y="189">Progress indicator</text><text x="454" y="189">Wait / cancel</text><text x="602" y="189">Complete / error</text>
+<text x="38" y="229">Complete</text><text x="180" y="229">Successful result</text><text x="316" y="229">Confirmation and next step</text><text x="454" y="229">Return / continue</text><text x="602" y="229">Idle</text>
+<text x="38" y="259">Error</text><text x="180" y="259">Unsuccessful result</text><text x="316" y="259">Cause and recovery</text><text x="454" y="259">Retry / revise</text><text x="602" y="259">Focused</text></g></svg>
