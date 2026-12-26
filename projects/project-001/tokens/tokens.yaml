@@ -1,49 +1,60 @@
 color:
-  surface:
-    canvas: "#FFFFFF"
-    raised: "#F8FAFC"
-    inverse: "#0F172A"
+  bg:
+    canvas: "#F7F8FA"
+    surface: "#FFFFFF"
+    subtle: "#EEF1F4"
+    inverse: "#17202A"
   text:
-    primary: "#0F172A"
-    secondary: "#475569"
-    muted: "#64748B"
+    primary: "#17202A"
+    secondary: "#52606D"
+    muted: "#697586"
     inverse: "#FFFFFF"
-    link: "#1D4ED8"
+    link: "#155EEF"
   border:
-    default: "#CBD5E1"
-    strong: "#94A3B8"
-    focus: "#2563EB"
-  action:
-    primary: "#2563EB"
-    primaryHover: "#1D4ED8"
-    secondary: "#E2E8F0"
-    danger: "#B91C1C"
-  state:
-    success: "#15803D"
-    warning: "#A16207"
-    error: "#B91C1C"
-    info: "#0369A1"
-    selected: "#DBEAFE"
+    default: "#D0D5DD"
+    strong: "#98A2B3"
+    focus: "#155EEF"
+    danger: "#D92D20"
+  accent:
+    default: "#155EEF"
+    hover: "#004EEB"
+    subtle: "#E8F1FF"
+  success:
+    text: "#067647"
+    bg: "#ECFDF3"
+    border: "#ABEFC6"
+  warning:
+    text: "#B54708"
+    bg: "#FFFAEB"
+    border: "#FEDF89"
+  danger:
+    text: "#B42318"
+    bg: "#FEF3F2"
+    border: "#FECDCA"
+  info:
+    text: "#175CD3"
+    bg: "#EFF8FF"
+    border: "#B2DDFF"
 typography:
   fontFamily:
-    sans: "system-ui, sans-serif"
-    mono: "ui-monospace, monospace"
-  fontSize:
+    sans: "Inter, system-ui, sans-serif"
+    mono: "ui-monospace, SFMono-Regular, monospace"
+  size:
     xs: "0.75rem"
     sm: "0.875rem"
     md: "1rem"
     lg: "1.125rem"
     xl: "1.5rem"
-    2xl: "2rem"
-  fontWeight:
+    display: "2rem"
+  lineHeight:
+    tight: "1.2"
+    normal: "1.5"
+    relaxed: "1.7"
+  weight:
     regular: 400
     medium: 500
     semibold: 600
     bold: 700
-  lineHeight:
-    tight: 1.2
-    normal: 1.5
-    relaxed: 1.7
 spacing:
   "0": "0"
   "1": "0.25rem"
@@ -53,57 +64,55 @@ spacing:
   "6": "1.5rem"
   "8": "2rem"
   "12": "3rem"
-  "16": "4rem"
 radius:
   sm: "0.25rem"
   md: "0.5rem"
   lg: "0.75rem"
   pill: "999px"
 border:
-  width:
-    thin: "1px"
-    thick: "2px"
-  style: solid
+  thin: "1px"
+  medium: "2px"
 shadow:
   none: "none"
-  sm: "0 1px 2px rgb(15 23 42 / 0.08)"
-  md: "0 4px 12px rgb(15 23 42 / 0.12)"
-  lg: "0 12px 32px rgb(15 23 42 / 0.16)"
+  sm: "0 1px 2px rgb(16 24 40 / 8%)"
+  md: "0 4px 12px rgb(16 24 40 / 12%)"
+  focus: "0 0 0 3px #B2DDFF"
 opacity:
   disabled: 0.5
   muted: 0.7
   overlay: 0.6
 motion:
-  duration:
-    fast: "120ms"
-    normal: "200ms"
-    slow: "300ms"
-  easing:
-    standard: "cubic-bezier(0.2, 0, 0, 1)"
-    entrance: "cubic-bezier(0, 0, 0.2, 1)"
-  state:
-    reduced: "0ms"
+  fast: "100ms"
+  normal: "180ms"
+  slow: "260ms"
+  easing: "cubic-bezier(0.2, 0, 0, 1)"
+  reduced: "0ms"
 layout:
-  contentMax: "1200px"
-  textMax: "70ch"
-  gutter: "{spacing.4}"
-  sectionGap: "{spacing.8}"
+  contentMax: "90rem"
+  readingMax: "45rem"
+  navWidth: "15rem"
+  detailWidth: "22.5rem"
+  pagePadding: "clamp(1rem, 3vw, 2rem)"
 size:
   controlHeight: "2.75rem"
-  controlHeightSmall: "2.25rem"
-  icon: "1.25rem"
+  iconSm: "1rem"
+  iconMd: "1.25rem"
+  iconLg: "1.5rem"
   touchTarget: "2.75rem"
-  headerHeight: "4rem"
 zIndex:
   base: 0
   sticky: 10
   dropdown: 20
-  overlay: 30
+  toast: 30
   modal: 40
-  toast: 50
+  tooltip: 50
 state:
-  focusRing: "0 0 0 3px rgb(37 99 235 / 0.35)"
+  hoverOverlay: "rgb(21 94 239 / 8%)"
+  pressedOverlay: "rgb(21 94 239 / 16%)"
+  selectedBg: "{color.accent.subtle}"
+  disabledText: "{color.text.muted}"
   disabledOpacity: "{opacity.disabled}"
-  selectedSurface: "{color.state.selected}"
-  errorBorder: "{color.state.error}"
-  successText: "{color.state.success}"
+  focusRing: "{shadow.focus}"
+  loadingOpacity: "0.65"
+  errorBorder: "{color.border.danger}"
+  successBorder: "{color.success.border}"
