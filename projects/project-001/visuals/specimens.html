@@ -1,15 +1,11 @@
 <!doctype html>
 <html lang="en">
-<head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Generic product specimens</title>
-<style>
-:root{--surface:#fff;--canvas:#f7f8fa;--text:#17212b;--muted:#5a6872;--action:#165dcc;--border:#cbd3da}
-*{box-sizing:border-box}body{margin:0;background:var(--canvas);color:var(--text);font:14px/1.45 Arial,sans-serif}main{max-width:760px;margin:auto;padding:24px}section{background:var(--surface);border:1px solid var(--border);border-radius:8px;padding:20px;margin:12px 0}h1{font-size:20px;margin:0 0 4px}h2{font-size:16px;margin:0 0 12px}.muted{color:var(--muted)}.row{display:flex;gap:12px;align-items:end}.row>*{flex:1}input{width:100%;padding:9px;border:1px solid var(--border);border-radius:4px;font:inherit}button{background:var(--action);border:0;border-radius:4px;color:#fff;padding:9px 16px;font:inherit}button:focus-visible,input:focus-visible{outline:3px solid #8bb8ff;outline-offset:2px}.notice{padding:12px;background:#eaf2ff;border-left:4px solid var(--action)}@media(max-width:599px){main{padding:16px}.row{display:block}.row>*{display:block;margin-top:8px}}
-</style>
-</head>
+<head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Generic product specimens</title><style>
+:root{--canvas:#f7f8fa;--surface:#fff;--ink:#202938;--muted:#657184;--accent:#315efb;--line:#d9dee7;--critical:#c43d4b}*{box-sizing:border-box}body{margin:0;background:var(--canvas);color:var(--ink);font:16px/1.5 system-ui,sans-serif}main{max-width:960px;margin:auto;padding:32px}section{background:var(--surface);border:1px solid var(--line);border-radius:8px;padding:24px;margin:16px 0}label{display:block;font-weight:650;margin-bottom:6px}input{width:100%;padding:12px;border:1px solid var(--line);border-radius:6px;font:inherit}button{padding:12px 18px;border:0;border-radius:6px;background:var(--accent);color:#fff;font:inherit;font-weight:650}button:focus,input:focus{outline:2px solid var(--accent);outline-offset:2px}.notice{border-left:4px solid var(--critical);padding:12px 16px;background:#fff4f5}.muted{color:var(--muted)}@media(max-width:639px){main{padding:16px}}
+</style></head>
 <body><main>
-<h1>Product experience</h1><div class="muted">Reusable interface specimens for project-001.</div>
-<section><h2>Input and primary action</h2><div class="row"><label>Selection<input aria-label="Selection" placeholder="Choose an option"></label><button type="button">Apply</button></div></section>
-<section><h2>Feedback</h2><div class="notice" role="status">Status is clear and the next step is available.</div></section>
+<h1>Overview</h1><p class="muted">Reusable neutral patterns for product surfaces.</p>
+<section><h2>Primary content</h2><p>Clear hierarchy, concise context, and one visible primary action.</p><label for="sample">Sample field</label><input id="sample" placeholder="Enter a value"><p><button type="button">Continue</button></p></section>
+<section class="notice" role="alert"><strong>Review required</strong><br>Provide a valid value before continuing.</section>
+<section><h2>Empty state</h2><p class="muted">No content is available yet. Use the primary action to begin.</p><button type="button">Start</button></section>
 </main></body></html>
