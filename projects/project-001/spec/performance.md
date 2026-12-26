@@ -1,14 +1,14 @@
-# Performance budgets
-- First Contentful Paint: ≤1.8s.
-- Largest Contentful Paint: ≤2.5s.
-- Initial rendered content: ≤2.0s on a representative mobile connection.
-- Interaction to Next Paint: ≤200ms for common actions.
+Budgets:
+- Critical CSS: ≤35 KB compressed.
+- Initial JavaScript: ≤180 KB compressed.
+- Initial transfer: ≤500 KB compressed, excluding requested content.
+- Largest Contentful Paint: ≤2.5 s on representative mobile conditions.
+- Interaction to Next Paint: ≤200 ms for primary interactions.
 - Cumulative Layout Shift: ≤0.1.
-- Initial JavaScript: ≤170KB compressed.
-- Initial CSS: ≤40KB compressed.
-- Critical fonts: ≤100KB and no more than two families.
-- Above-the-fold media: ≤200KB total where practical.
-- Reserve dimensions for media, fonts, alerts, and navigation.
-- Defer non-critical content and motion.
-- Virtualize lists exceeding 100 rendered rows.
-- Keep filtering, sorting, and validation responsive.
+- First Contentful Paint: ≤1.8 s.
+- Fonts: ≤100 KB compressed; maximum two families.
+- Images: responsive formats, lazy-load below fold, reserve dimensions.
+- Results: virtualize lists above 100 visible records; paginate larger sets.
+- Loading feedback: show skeleton or progress within 200 ms.
+- Slow or failed loading must preserve layout and readable content.
+- Transitions: normally under 200 ms; disable or simplify for reduced motion.
