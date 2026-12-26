@@ -1,16 +1,18 @@
-# Breakpoints
-- 0–479px: single column, 16px gutters, stacked controls, full-width primary actions.
-- 480–767px: single column; two-up cards only when readable.
-- 768–1023px: optional two-column layout; secondary navigation may collapse.
-- 1024–1439px: 24px gutters; two- or three-column grid.
-- 1440px and above: 1200px content maximum; readable text line length.
+Breakpoints:
+- xs: 0–479px
+- sm: 480–767px
+- md: 768–1023px
+- lg: 1024–1439px
+- xl: 1440px and above
 
-## Rules
-- Collapse header actions below 768px.
-- Use drawer or disclosure navigation below 1024px.
-- Reflow cards 3/2/1 columns across large/medium/small widths.
-- Use one-column forms below 768px; two columns for independent fields above it.
-- Prioritize table columns; move secondary data into detail views.
-- Make drawers full-screen below 480px.
-- Maintain 44×44px minimum touch targets.
-- Do not hide essential information behind hover.
+Responsive rules:
+- Use fluid page padding from 16px xs to 32px xl.
+- xs: single column; hide secondary navigation; stack heading actions; full-width controls; stacked cards; table becomes cards; near-full-width dialogs.
+- sm: single column; two-column controls where suitable; cards may use two columns.
+- md: show navigation rail; two-column summary; wrapped controls; use cards when table width is constrained.
+- lg: show full navigation; three-column summary; use table; optional 360px detail panel.
+- xl: cap content at 1440px; preserve readable line length; allow four-column summary.
+- Preserve labels and icons; never use color alone for state.
+- Maintain 44px minimum interactive targets.
+- Permit horizontal scrolling only for dense tables with an accessible overflow label.
+- Reflow at 200% zoom without loss of information or action access.
