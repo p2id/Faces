@@ -1,25 +1,15 @@
-# Experience flows
-
-Project: `project-001` | Date: `2026-12-25`
-
-flowchart LR
-  A[Idle] --> B[Focused]
-  B --> C[Processing]
-  C --> D[Complete]
-  C --> E[Error]
-  E --> B
-  D --> A
-
-Representation rationale: state-based notation exposes entry, transition, recovery, and completion paths without implementation detail.
-
-Quality gates:
-- Every primary action has a visible result.
-- Processing prevents ambiguous repeated submission.
-- Error states provide cause and recovery.
-- Completion confirms the resulting state.
-- Keyboard, narrow-width, contrast, focus, and reduced-motion checks cover every state.
-- No path depends on hidden context.
-
-Writing rules: use verbs for actions; use outcome plus next step for feedback; avoid blame, urgency, and unexplained codes.
-
-Publishing rules: keep one source flow per experience; update the flow and state matrix together; publish under `/projects/project-001/`.
+graph TD
+A[Entry]-->B[Overview]
+B-->C[Inspect content]
+C-->D{Input complete?}
+D--No-->E[Show field guidance]
+E-->C
+D--Yes-->F[Review summary]
+F-->G{Confirm?}
+G--No-->C
+G--Yes-->H[Completion state]
+H-->I[Next relevant action]
+B-->J[Empty state]
+J-->K[Guided first action]
+C-->L[Error notice]
+L-->C
