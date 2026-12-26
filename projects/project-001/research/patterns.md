@@ -1,58 +1,53 @@
 Project: project-001
-Date: 2026-12-25
+Date: 2026-12-26
 
-Dominant patterns:
-- Clear shell with persistent navigation, page title, primary action, and content-first hierarchy.
-- Modular cards, tables, summaries, filters, and detail panels for scanning and comparison.
-- Neutral surfaces, restrained accent color, 8px spacing rhythm, medium radii, and low elevation.
-- Inline validation, visible status, progressive disclosure, and reversible changes.
+DOMINANT PATTERNS
+- Calm, high-contrast surfaces with generous spacing and clear grouping.
+- Persistent navigation, visible location state, concise labels, and card-based summaries.
+- Progressive disclosure, inline feedback, and reversible consequential actions.
 
-Emerging patterns:
-- Plain-language command search and compound filtering.
-- Adjustable density modes for compact, comfortable, and presentation views.
-- Status labels paired with color, icons, or text.
-- Contextual side panels that preserve the primary view.
+EMERGING PATTERNS
+- Shared design tokens for color, spacing, radius, type, and elevation.
+- Contextual filters paired with result summaries.
+- Density preferences, reduced-motion support, and inline validation.
 
-Deprecated patterns:
-- Unprioritized dashboard walls, hover-only controls, hidden navigation, modal stacking, autoplay motion, and color-only status.
-- Decorative gradients, excessive glass effects, and ambiguous icon-only actions.
+DEPRECATED PATTERNS
+- Low-contrast text, dense data walls, decorative gradients, hidden navigation, auto-advancing content, ambiguous icon-only actions, and unconfirmed destructive actions.
 
-Outlier patterns:
-- Single-canvas direct manipulation.
-- Editorial typography with sparse structured data.
-- Timeline or spatial views used as secondary interpretations.
+OUTLIER PATTERNS
+- Near-monochrome layouts with one functional accent.
+- Split-view comparison layouts.
+- Optional dense mode separated from the default low-density mode.
 
-Visual DNA:
-- Calm neutral canvas, high-contrast text, one primary accent, semantic status set, thin dividers, consistent spacing, moderate radius, restrained elevation.
-Interactional DNA:
-- Predictable focus order, immediate feedback, safe inline editing, confirmation for consequential changes, undo or cancel, and preserved context.
-Accessibility DNA:
-- WCAG 2.2 AA target, visible keyboard focus, 44px minimum touch targets, semantic landmarks, explicit labels, reduced-motion support, and non-color status cues.
-Responsive DNA:
-- Single column below 720px, two columns from 960px, optional three columns above 1280px, persistent primary action, collapsible secondary panels, and tables reflowing into labeled rows.
+EXTRACTED DNA
+Visual: Neutral surfaces, one accent color, 8px spacing rhythm, moderate radius, thin dividers, restrained elevation.
+Interactional: One clear primary action, predictable focus order, visible state changes, undo or confirmation, persistent orientation.
+Accessibility: WCAG-aligned contrast, visible keyboard focus, semantic labels, non-color status cues, reduced-motion behavior, minimum 44px touch targets.
+Responsive: Fluid containers, readable measure, stacked content below tablet width, collapsed navigation, preserved action priority, no horizontal scrolling for primary tasks.
 
-Candidate product domains:
-1. Planning workspace: Organizes priorities, dates, dependencies, and progress in one structured surface.
-2. Resource catalog: Supports browsing, filtering, comparison, and maintenance of reusable items.
-3. Quality review console: Presents findings, evidence, status, and resolution paths with low visual load.
-4. Learning library: Supports discovery, sequencing, progress, and reference access through modular content.
-5. Operations monitor: Surfaces signals, trends, exceptions, and follow-up actions in a responsive overview.
-6. Configuration center: Groups preferences, rules, and previewable settings into progressive sections.
+CANDIDATE DOMAINS
+1. Personal planning: Organizes priorities, schedules, and progress in a structured workspace.
+2. Learning library: Supports discovery, reading, saved content, and progress tracking.
+3. Household services: Coordinates recurring requests, schedules, statuses, and confirmations.
+4. Financial overview: Presents balances, activity, goals, and alerts with strong clarity.
+5. Wellness tracking: Shows routines, trends, reminders, and private progress summaries.
+6. Inventory catalog: Supports browsing, filtering, comparison, and item-state management.
 
-Weighted scoring matrix (1–5; weighted total / 5):
-Criteria: clarity 25%, reuse 20%, accessibility 20%, responsive fit 15%, distinction 10%, extensibility 10%.
-Planning workspace: 5,5,5,5,4,5 = 4.85
-Resource catalog: 5,5,5,5,4,5 = 4.85
-Quality review console: 4,4,5,4,4,4 = 4.20
-Learning library: 4,5,5,4,4,5 = 4.55
-Operations monitor: 4,4,4,4,5,4 = 4.05
-Configuration center: 4,4,5,4,3,4 = 4.05
+WEIGHTED SCORING MATRIX
+Weights: Clarity 25%, Accessibility 20%, Responsive fit 20%, Reusability 20%, Expression 15%; scores 1–5.
+Domain                 C  A  R  U  E  Result
+Personal planning      5  5  5  5  4  4.80
+Learning library       5  5  4  5  4  4.65
+Household services     4  4  5  5  3  4.20
+Financial overview     5  5  4  4  3  4.35
+Wellness tracking      4  4  5  4  4  4.20
+Inventory catalog      4  4  4  5  4  4.20
 
-Selected domain rationale:
-Planning workspace is selected for its highest balanced score and broad support for hierarchy, filtering, status, responsive structure, and reversible interaction. Its structure remains adaptable across product categories.
+SELECTED DOMAIN
+Personal planning. It exercises hierarchy, status, responsive composition, accessibility, and reusable interaction patterns without requiring specialized visual conventions.
 
-Cycle lock:
-Lock the selected domain, DNA, scoring weights, and direction set for the 2026-12-25 cycle under project-001. Allow only clarity, accessibility, and responsive corrections.
+CYCLE LOCK
+Retain the selected domain, extracted DNA, and 2026-12-26 basis for this cycle. Change core tokens or domain only for a critical usability or accessibility issue.
 
-Fallback rule:
-If planning becomes unsuitable or evidence confidence falls below medium, use Resource catalog while retaining the locked DNA and accessibility requirements.
+FALLBACK RULE
+If the selected domain is unsuitable, use Learning library while preserving hierarchy, navigation, accessibility, and responsive rules.
