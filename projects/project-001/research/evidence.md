@@ -1,8 +1,7 @@
-Supporting evidence summary:
-- Consistent hierarchy, visible status, predictable navigation, and progressive disclosure improve scanning and comprehension.
-- Separating summaries, filters, primary actions, and detailed inspection reduces cognitive load.
-- Text-plus-color status, keyboard-complete interaction, visible focus, reduced-motion support, and adequate touch targets improve access.
-- Responsive reflow and prioritization outperform compressed desktop layouts on small screens.
-- Visible system state, inline validation, recovery paths, and reversible changes improve clarity and confidence.
-- Neutral foundations with one restrained accent support extensibility across content types and semantic states.
-- Confidence is high for hierarchy, spacing, contrast, feedback, and responsive reflow; medium for domain-specific density and motion intensity.
+Evidence summary for project-001, 2026-12-26:
+- Common interface patterns favor low-noise surfaces, strong hierarchy, concise labels, and explicit state feedback.
+- Responsive conventions favor fluid containers, stacking, progressive disclosure, and preserved primary actions.
+- Accessibility requirements favor contrast, visible focus, semantic labels, non-color status indicators, reduced motion, and large touch targets.
+- Scoring favors Personal planning because it covers broad reusable patterns with limited domain-specific bias.
+- No supporting basis favors ornamental complexity, auto-advancing content, hidden navigation, or ambiguous destructive actions.
+- Confidence: directional; validate task clarity, keyboard access, contrast, motion behavior, and narrow-screen layouts.
