@@ -1,6 +1,3 @@
-Selected direction: Direction A.
-Rationale:
-Direction A offers the strongest balance of clarity, reuse, accessibility, and responsive behavior while expressing the selected planning workspace without relying on imagery or specialized conventions.
-
-Fallback sequence:
-Use Direction B for reading-heavy content and Direction C for comparison-heavy content while preserving the selected domain and shared DNA.
+Selected direction: A.
+Rationale: Best balance of calm utility, broad reuse, hierarchy, responsive behavior, and accessibility. Direction B is the focused fallback; Direction C is reserved for evidence that historical reflection is central.
+Preserve the selected domain, extracted DNA, and cycle lock. Validate direction A for task clarity, keyboard flow, contrast, reduced motion, and narrow-screen behavior.
