@@ -1,24 +1,28 @@
-# Product experience specification
-Date: 2026-12-25
-Stable project id: project-001
+Product: Generic responsive information workspace
+Project ID: project-001
+Date: 2026-12-26
 
-## Surfaces
-- Overview: summary metrics, recent activity, filters, primary action.
-- Detail: title, status, metadata, content, related actions.
-- Preferences: display, notification, and interaction settings.
-- Feedback: loading, empty, error, confirmation, and success messages.
+Surfaces:
+- Workspace: overview, controls, summary, results.
+- Detail: selected record, metadata, related information.
+- Overlay: dialog, contextual help, alerts, transient notices.
 
-## Sections
-1. Header: product label, page title, contextual actions.
-2. Summary: “Completion 82%”, “Open items 12”, “Updated 25 Dec 2026”.
-3. Content list: search, filter, sort, status, rows, pagination.
-4. Detail panel: “Quarterly summary”, “In progress”, “Last updated 25 Dec 2026”.
-5. Action area: “Save changes”, “Cancel”, “View details”.
-6. Feedback region: “Changes saved”, “No results found”, “Unable to load content”.
+Sections:
+1. Header: product label, navigation, utility actions.
+2. Page heading: title, description, update text, primary action.
+3. Controls: search, date range, status, sort, clear-all.
+4. Summary: metric cards with label, value, supporting context.
+5. Results: table on wide screens; stacked cards on narrow screens.
+6. Feedback: loading, empty, no-match, error, success.
 
-## Content rules
-- Use concise sentence-case labels and neutral messages.
-- Keep one primary action per region.
-- Pair status color with text or an icon.
-- Preserve entered values during recoverable errors.
-- Confirm destructive or irreversible actions.
+Real content examples:
+- Title: "Overview"
+- Description: "Review recent activity and current status."
+- Update text: "Updated 26 Dec 2026"
+- Search placeholder: "Search records"
+- Filters: "Date range", "Status", "Sort by"
+- Statuses: "All", "Active", "Paused", "Complete"
+- Actions: "Apply filters", "Clear all", "View details", "Export"
+- Metrics: "Total records — 248", "Active — 132", "Completed — 96"
+- Empty message: "No records match the selected filters."
+- Error message: "Content could not be loaded. Try again."
