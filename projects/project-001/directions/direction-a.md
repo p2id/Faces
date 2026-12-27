@@ -1,6 +1,6 @@
-Positioning: Calm structured planning space that turns priorities into visible next steps.
-Palette rationale: Warm off-white base, charcoal text, muted slate support, and one blue-green accent for focus and progress.
-Type rationale: Neutral sans-serif with clear numerals, compact labels, and generous line height for scanning.
-Layout rules: Persistent wide-screen navigation; summary strip above primary content; two-column workspace above tablet width; stacked cards below it; primary action remains visible.
-Motion intent: Subtle state and entrance transitions under 180ms; motion explains change only; honor reduced-motion settings.
-Avoided traps: Gamified urgency, excessive badges, decorative dashboards, hidden actions, low-contrast text, and unconfirmed irreversible actions.
+Positioning: Quiet precision for fast scanning, filtering, and comparison.
+Palette rationale: Soft neutral canvas, light surfaces, charcoal text, blue-green accent, and amber/red semantic states; accent is reserved for action and selection.
+Type rationale: Legible neutral sans-serif, high x-height, compact numerals, two primary weights, restrained scale.
+Layout rules: Fluid centered container; toolbar above results; filter rail on wide screens and drawer on narrow screens; consistent card ratios; one primary action per view.
+Motion intent: 120–180ms opacity, color, and elevation transitions; immediate selection feedback; no looping motion; honor reduced motion.
+Avoided traps: overloaded filters, tiny metadata, inconsistent cards, hidden selection, color-only status, and obstructive sticky controls.
