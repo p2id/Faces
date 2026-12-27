@@ -1,53 +1,31 @@
-Project: project-001
-Date: 2026-12-26
+Date: 2026-12-27 | Project: project-001
 
-DOMINANT PATTERNS
-- Calm, high-contrast surfaces with generous spacing and clear grouping.
-- Persistent navigation, visible location state, concise labels, and card-based summaries.
-- Progressive disclosure, inline feedback, and reversible consequential actions.
+Dominant: modular cards; clear hierarchy; compact toolbars; neutral surfaces; one primary action; progressive disclosure.
+Emerging: density controls; contextual actions; inline validation; reversible states; reduced-motion defaults.
+Deprecated: purposeless gradients; icon-only actions; clipped labels; auto-advancing content; low-contrast text; persistent decorative motion.
+Outlier: editorial grid within a utility interface; monochrome base with one accent; timeline or spatial view as a secondary representation.
 
-EMERGING PATTERNS
-- Shared design tokens for color, spacing, radius, type, and elevation.
-- Contextual filters paired with result summaries.
-- Density preferences, reduced-motion support, and inline validation.
+Visual DNA: neutral canvas; white or near-white surfaces; charcoal text; one controlled accent; semantic status colors; 1px separators; 10–14px radius; restrained elevation; 4px/8px spacing.
+Interactional DNA: predictable navigation; explicit labels; one primary action per surface; inline feedback; reversible changes; confirmation only for irreversible actions; visible selection and focus.
+Accessibility DNA: strong contrast; 44px minimum touch targets; logical focus order; semantic headings; keyboard-complete controls; text-plus-color status; adjacent error messages; reduced-motion support.
+Responsive DNA: mobile-first stacking; fluid containers; content-based breakpoints; adaptive grid-to-list/table conversion; filter rail to drawer; persistent primary action; no essential content hidden.
 
-DEPRECATED PATTERNS
-- Low-contrast text, dense data walls, decorative gradients, hidden navigation, auto-advancing content, ambiguous icon-only actions, and unconfirmed destructive actions.
+Candidate domains:
+1. Asset catalog — Browse, filter, compare, and organize reusable items.
+2. Configuration center — Manage settings, rules, validation, and grouped options.
+3. Document review workspace — Inspect, annotate, compare, and approve structured content.
+4. Resource planning board — Allocate capacity across time, categories, and constraints.
+5. Metrics dashboard — Compare indicators, trends, summaries, and filtered views.
+6. System status console — Inspect conditions, alerts, availability, and current state.
 
-OUTLIER PATTERNS
-- Near-monochrome layouts with one functional accent.
-- Split-view comparison layouts.
-- Optional dense mode separated from the default low-density mode.
+Weighted matrix: criteria = reusability 25, clarity 20, responsive fit 15, accessibility fit 15, visual range 10, neutrality 15; scores are weighted averages on a 0–5 scale.
+Asset catalog: 4.55
+Configuration center: 4.35
+System status console: 4.20
+Metrics dashboard: 4.15
+Document review workspace: 4.00
+Resource planning board: 3.90
 
-EXTRACTED DNA
-Visual: Neutral surfaces, one accent color, 8px spacing rhythm, moderate radius, thin dividers, restrained elevation.
-Interactional: One clear primary action, predictable focus order, visible state changes, undo or confirmation, persistent orientation.
-Accessibility: WCAG-aligned contrast, visible keyboard focus, semantic labels, non-color status cues, reduced-motion behavior, minimum 44px touch targets.
-Responsive: Fluid containers, readable measure, stacked content below tablet width, collapsed navigation, preserved action priority, no horizontal scrolling for primary tasks.
-
-CANDIDATE DOMAINS
-1. Personal planning: Organizes priorities, schedules, and progress in a structured workspace.
-2. Learning library: Supports discovery, reading, saved content, and progress tracking.
-3. Household services: Coordinates recurring requests, schedules, statuses, and confirmations.
-4. Financial overview: Presents balances, activity, goals, and alerts with strong clarity.
-5. Wellness tracking: Shows routines, trends, reminders, and private progress summaries.
-6. Inventory catalog: Supports browsing, filtering, comparison, and item-state management.
-
-WEIGHTED SCORING MATRIX
-Weights: Clarity 25%, Accessibility 20%, Responsive fit 20%, Reusability 20%, Expression 15%; scores 1–5.
-Domain                 C  A  R  U  E  Result
-Personal planning      5  5  5  5  4  4.80
-Learning library       5  5  4  5  4  4.65
-Household services     4  4  5  5  3  4.20
-Financial overview     5  5  4  4  3  4.35
-Wellness tracking      4  4  5  4  4  4.20
-Inventory catalog      4  4  4  5  4  4.20
-
-SELECTED DOMAIN
-Personal planning. It exercises hierarchy, status, responsive composition, accessibility, and reusable interaction patterns without requiring specialized visual conventions.
-
-CYCLE LOCK
-Retain the selected domain, extracted DNA, and 2026-12-26 basis for this cycle. Change core tokens or domain only for a critical usability or accessibility issue.
-
-FALLBACK RULE
-If the selected domain is unsuitable, use Learning library while preserving hierarchy, navigation, accessibility, and responsive rules.
+Selected domain rationale: Asset catalog ranks highest because it supports reusable modules, clear filtering, comparison, responsive transformation, accessible states, and domain-neutral presentation.
+Cycle lock: Lock asset catalog, extracted DNA, matrix weights, and three directions for 2026-12-27.
+Fallback rule: If catalog evidence is insufficient, use configuration center while preserving the DNA and matrix weights, then re-score.
