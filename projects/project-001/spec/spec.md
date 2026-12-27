@@ -1,28 +1,23 @@
-Product: Generic responsive information workspace
-Project ID: project-001
-Date: 2026-12-26
+# Product Experience Specification
+Date: 2026-12-27
+Project: project-001
 
-Surfaces:
-- Workspace: overview, controls, summary, results.
-- Detail: selected record, metadata, related information.
-- Overlay: dialog, contextual help, alerts, transient notices.
+## Surfaces
+- Overview: summary, activity, quick actions.
+- Detail: title, status, metadata, content, related information.
+- Search: query, filters, results, pagination.
+- Settings: grouped preferences, save and reset actions.
+- Feedback: inline messages, banners, toasts, confirmations.
 
-Sections:
-1. Header: product label, navigation, utility actions.
-2. Page heading: title, description, update text, primary action.
-3. Controls: search, date range, status, sort, clear-all.
-4. Summary: metric cards with label, value, supporting context.
-5. Results: table on wide screens; stacked cards on narrow screens.
-6. Feedback: loading, empty, no-match, error, success.
+## Sections and content examples
+- Header: “Overview”, “Search records”, “Create item”.
+- Summary cards: “Open items — 24”, “Completed — 86”, “Needs review — 7”.
+- Activity: “Item updated”, “Review required”, “Configuration saved”.
+- Detail: “Item summary”, “Status: In progress”, “Last updated: 27 Dec 2026”.
+- Filters: “All statuses”, “Updated recently”, “Clear filters”.
+- Empty state: “No matching items. Try a different search or remove a filter.”
+- Error: “Content could not be loaded. Try again.”
+- Confirmation: “Delete this item? This action cannot be undone.”
+- Success: “Changes saved.”
 
-Real content examples:
-- Title: "Overview"
-- Description: "Review recent activity and current status."
-- Update text: "Updated 26 Dec 2026"
-- Search placeholder: "Search records"
-- Filters: "Date range", "Status", "Sort by"
-- Statuses: "All", "Active", "Paused", "Complete"
-- Actions: "Apply filters", "Clear all", "View details", "Export"
-- Metrics: "Total records — 248", "Active — 132", "Completed — 96"
-- Empty message: "No records match the selected filters."
-- Error message: "Content could not be loaded. Try again."
+Content rules: use sentence case, explicit labels, actionable errors, consistent terminology, and status text in addition to color.
