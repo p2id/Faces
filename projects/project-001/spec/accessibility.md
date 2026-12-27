@@ -1,16 +1,15 @@
-Targets:
-- WCAG 2.2 AA.
-- All controls keyboard accessible with logical order, visible focus, and no keyboard trap.
-- Focus indicator: minimum 2px outline with sufficient contrast and offset.
-- Contrast: 4.5:1 normal text; 3:1 large text and graphical controls.
-- Interactive targets: minimum 44×44 CSS px.
-- Use landmarks, one page heading, native controls, table headers, and explicit relationships.
-- Give every control a visible or programmatic accessible name.
-- Announce loading, success, error, and validation states with suitable live-region behavior.
-- Identify invalid fields, explain the issue, and provide recovery guidance.
-- Dialogs label title and description, move focus on open, trap focus, and restore focus on close.
-- Respect prefers-reduced-motion and preserve meaning without animation.
-- Support 200% zoom and 400% reflow where practical.
-- Hide decorative icons from assistive technology; label meaningful icons.
-- Provide text summaries and equivalent accessible data for visualizations.
-- Do not convey meaning through color alone.
+# Accessibility Targets
+
+- Meet WCAG 2.2 AA.
+- Provide keyboard access to every function and a visible focus indicator with at least 3:1 contrast.
+- Use 44×44px minimum targets.
+- Meet 4.5:1 contrast for normal text, 3:1 for large text, and 3:1 for essential non-text boundaries.
+- Use semantic landmarks, one primary heading, logical heading order, and descriptive accessible names.
+- Prefer native semantics; expose dynamic state changes through appropriate announcements.
+- Associate labels, hints, and errors programmatically with controls.
+- Provide actionable validation messages and preserve entered values.
+- Trap focus in open dialogs, support Escape where appropriate, and restore focus on close.
+- Implement expected keyboard patterns for menus, tabs, listboxes, comboboxes, and disclosures.
+- Do not use color, position, or sound as the sole status indicator.
+- Support text resize, high-contrast modes, reduced motion, and screen-reader announcements.
+- Avoid autoplay, flashing, unexpected focus movement, and unextendable time limits.
