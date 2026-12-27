@@ -1,14 +1,17 @@
-Budgets:
-- Critical CSS: ≤35 KB compressed.
-- Initial JavaScript: ≤180 KB compressed.
-- Initial transfer: ≤500 KB compressed, excluding requested content.
-- Largest Contentful Paint: ≤2.5 s on representative mobile conditions.
-- Interaction to Next Paint: ≤200 ms for primary interactions.
+# Performance Budgets
+
+- Initial route JavaScript: ≤170 KB compressed.
+- Initial route CSS: ≤45 KB compressed.
+- Critical fonts: ≤2 files and ≤120 KB total.
+- First Contentful Paint: ≤1.8s.
+- Largest Contentful Paint: ≤2.5s.
+- Interaction to Next Paint: ≤200ms.
 - Cumulative Layout Shift: ≤0.1.
-- First Contentful Paint: ≤1.8 s.
-- Fonts: ≤100 KB compressed; maximum two families.
-- Images: responsive formats, lazy-load below fold, reserve dimensions.
-- Results: virtualize lists above 100 visible records; paginate larger sets.
-- Loading feedback: show skeleton or progress within 200 ms.
-- Slow or failed loading must preserve layout and readable content.
-- Transitions: normally under 200 ms; disable or simplify for reduced motion.
+- Primary action usable: ≤3s on representative mobile conditions.
+- Above-fold image payload: ≤250 KB.
+- Above-fold requests: ≤30, excluding required platform requests.
+- Reserve dimensions for media and asynchronous content.
+- Lazy-load noncritical media and below-fold regions.
+- Virtualize lists exceeding 100 visible records.
+- Use skeletons for expected waits over 300ms and recovery messaging after 2s.
+- Check bundle size, Web Vitals, long tasks, failed loads, and accessibility regressions before release.
