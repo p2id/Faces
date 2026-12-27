@@ -1,6 +1,6 @@
-Positioning: Focused daily planning surface that minimizes choices and foregrounds the next useful action.
-Palette rationale: Cool gray canvas, white panels, dark navy text, and amber reserved for attention states.
-Type rationale: Readable sans-serif with strong x-height and distinct numeric forms for compact rows.
-Layout rules: Single dominant content column with optional contextual rail; grouped sections use clear headers; filters stay near results; narrow layouts remove the rail before compressing primary content.
-Motion intent: Quiet list updates, inline completion feedback, and short focus transitions; no looping or attention-seeking animation.
-Avoided traps: Overloaded sidebars, excessive customization, hidden filters, ambiguous completion states, and color-only priority signals.
+Positioning: Structured discovery with stronger visual emphasis for featured and comparable items.
+Palette rationale: Warm neutral base, deep ink text, muted violet accent, and low-saturation semantic colors; decoration never replaces contrast.
+Type rationale: Neutral sans-serif for controls and metadata with restrained display styling for section titles; stable numerals and short line lengths.
+Layout rules: Feature region followed by regular grid; one emphasis level; aligned metadata baselines; single-column collapse on narrow screens.
+Motion intent: 180–240ms crossfades and small positional shifts for filtering and sorting; no parallax or auto-advance.
+Avoided traps: oversized titles, uneven card heights, ambiguous sorting, decorative hierarchy, and low-contrast captions.
