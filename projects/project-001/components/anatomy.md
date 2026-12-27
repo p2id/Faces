@@ -1,49 +1,41 @@
-Page anatomy:
-- App shell: header, navigation, main region, optional detail region, notification layer.
-- Header: product label, navigation toggle, utility actions.
-- Main: breadcrumb, heading, controls, summary, results, pagination.
-- Detail region: title, metadata, status, primary action, related information.
-- Notification layer: alerts near affected content; toasts outside reading flow.
-- Overlay layer: backdrop, dialog surface, title, body, actions.
+# Surface Anatomy
 
-Variants:
-- Overview: summary plus results.
-- Filtered: active filter summary plus matching results.
-- Empty: explanation plus next action.
-- Error: recovery message plus retry.
-- Detail: focused content with return path.
-- Compact: reduced navigation and stacked content.
+## Page shell
+- Anatomy: skip link, header, navigation, main landmark, optional aside, footer.
+- Variants: full navigation, compact navigation, detail layout.
+- States: default, loading, empty, error, offline.
+- Usage: establish predictable landmarks and preserve primary actions.
+- Anti-patterns: repeated page headings, hover-only navigation, inaccessible collapsed menus.
+- Accessibility: skip link, labelled landmarks, logical focus order, persistent page title.
 
-States:
-- Loading: preserve layout with skeletons and progress.
-- Ready: show complete content and available actions.
-- Empty: explain absence and provide a useful next step.
-- No-match: preserve criteria and provide "Clear all".
-- Error: identify scope, recovery guidance, and retry.
-- Disabled: retain label and explain unavailable action when needed.
-- Offline or delayed: show non-blocking status without implying completion.
-- Success: confirm completion with concise status text.
+## Overview
+- Anatomy: title block, action group, summary cards, filters, activity list.
+- Variants: default, filtered, empty, loading.
+- States: ready, loading, partial, empty, error.
+- Usage: present status and next actions.
+- Anti-patterns: ungrouped metrics, unexplained abbreviations, focus-moving auto-refresh.
+- Accessibility: region headings, list/table semantics, non-disruptive announcements.
 
-Usage:
-- Use one page heading and clear section headings.
-- Keep primary actions near related content.
-- Use progressive disclosure for secondary details.
-- Preserve entered values during validation and loading.
-- Keep labels stable across responsive layouts.
+## Detail
+- Anatomy: breadcrumb, title, status, metadata, primary action, content sections, related content.
+- Variants: read-only, editable, compact.
+- States: loading, ready, invalid, saving, saved, error.
+- Usage: provide context before actions and separate destructive actions.
+- Anti-patterns: color-only status, hidden metadata, ambiguous destructive actions.
+- Accessibility: descriptive title, text status, grouped fields, announced save result.
 
-Anti-patterns:
-- Competing headings or duplicated navigation.
-- Essential actions available only on hover.
-- Layout shifts from late content, validation, or icons.
-- Dense controls without grouping or spacing.
-- State conveyed only by hue, animation, or position.
-- Destructive actions adjacent to primary actions without separation.
-- Empty screens without explanation or recovery.
+## Search and filters
+- Anatomy: search field, filter controls, active chips, result summary, result list, pagination.
+- Variants: simple search, advanced filter, no-filter state.
+- States: idle, typing, loading, results, no-results, error.
+- Usage: retain query and filters while navigating results.
+- Anti-patterns: icon-only search, filters without reset, silent result replacement.
+- Accessibility: labelled search landmark, announced result count, keyboard-accessible filters, managed focus.
 
-Accessibility:
-- Use semantic landmarks and logical heading order.
-- Maintain keyboard access and visible focus on every surface.
-- Provide equivalent table, card, visual, and text representations.
-- Meet WCAG 2.2 AA contrast and target-size requirements.
-- Respect zoom, reduced motion, forced colors, and assistive-technology announcements.
-- Ensure overlays restore focus and never strand keyboard navigation.
+## Feedback
+- Anatomy: status marker, message, optional action, dismiss control.
+- Variants: inline, banner, toast, dialog.
+- States: info, success, warning, error, dismissing.
+- Usage: place feedback near affected content; reserve toasts for nonblocking confirmation.
+- Anti-patterns: transient critical errors, jargon, competing toasts, color-only meaning.
+- Accessibility: suitable live-region priority, adequate duration, dismissal control, persistent critical errors.
