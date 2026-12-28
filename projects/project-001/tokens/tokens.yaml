@@ -1,53 +1,39 @@
-meta:
-  name: semantic
-  version: 1.0.0
-  date: 2026-12-27
-  project: project-001
 color:
   background:
-    canvas: "{color.base.white}"
-    surface: "{color.base.gray50}"
-    raised: "{color.base.white}"
-    inverse: "{color.base.gray900}"
+    canvas: "#F7F8FA"
+    surface: "#FFFFFF"
+    subtle: "#EEF1F4"
+    inverse: "#17202A"
   text:
-    primary: "{color.base.gray900}"
-    secondary: "{color.base.gray600}"
-    muted: "{color.base.gray500}"
-    inverse: "{color.base.white}"
-    link: "{color.base.blue600}"
+    primary: "#17202A"
+    secondary: "#52606D"
+    muted: "#6B7785"
+    inverse: "#FFFFFF"
+    link: "#2457A6"
   border:
-    default: "{color.base.gray300}"
-    strong: "{color.base.gray400}"
-    focus: "{color.base.blue600}"
-    error: "{color.base.red600}"
-  action:
-    primary: "{color.base.blue600}"
-    primaryHover: "{color.base.blue700}"
-    secondary: "{color.base.white}"
-    danger: "{color.base.red600}"
+    default: "#CBD2D9"
+    strong: "#9AA6B2"
+    subtle: "#E3E7EB"
+    focus: "#2457A6"
+  accent:
+    primary: "#2457A6"
+    primaryHover: "#1D4687"
   status:
-    success: "{color.base.green700}"
-    warning: "{color.base.amber700}"
-    error: "{color.base.red600}"
-    info: "{color.base.blue700}"
-    disabled: "{color.base.gray400}"
-  base:
-    white: "#FFFFFF"
-    gray50: "#F7F8FA"
-    gray300: "#D0D5DD"
-    gray400: "#98A2B3"
-    gray500: "#697586"
-    gray600: "#52606D"
-    gray900: "#17202A"
-    blue600: "#155EEF"
-    blue700: "#004EEB"
-    red600: "#D92D20"
-    green700: "#067647"
-    amber700: "#B54708"
+    info: "#2457A6"
+    success: "#237A57"
+    warning: "#9A6700"
+    error: "#B42318"
+  state:
+    hover: "#F0F4FA"
+    active: "#E3ECFA"
+    selected: "#E3ECFA"
+    disabled: "#F2F4F6"
+    error: "#FDECEC"
+    success: "#EAF7F0"
 typography:
   family:
-    sans: 'system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif'
-    mono: "ui-monospace, SFMono-Regular, Menlo, monospace"
+    sans: "system-ui, sans-serif"
+    mono: "ui-monospace, monospace"
   size:
     xs: "0.75rem"
     sm: "0.875rem"
@@ -55,15 +41,15 @@ typography:
     lg: "1.125rem"
     xl: "1.5rem"
     xxl: "2rem"
+  weight:
+    regular: "400"
+    medium: "500"
+    semibold: "600"
+    bold: "700"
   lineHeight:
     tight: "1.2"
     normal: "1.5"
-    loose: "1.7"
-  weight:
-    regular: 400
-    medium: 500
-    semibold: 600
-    bold: 700
+    relaxed: "1.65"
 spacing:
   "0": "0"
   "1": "0.25rem"
@@ -75,25 +61,23 @@ spacing:
   "8": "2rem"
   "10": "2.5rem"
   "12": "3rem"
-  "16": "4rem"
 radius:
-  none: "0"
   sm: "0.25rem"
   md: "0.5rem"
   lg: "0.75rem"
   pill: "999px"
 border:
   thin: "1px"
-  medium: "2px"
+  focus: "2px"
 shadow:
   none: "none"
-  sm: "0 1px 2px rgb(16 24 40 / 0.08)"
-  md: "0 4px 12px rgb(16 24 40 / 0.12)"
-  lg: "0 12px 24px rgb(16 24 40 / 0.16)"
+  sm: "0 1px 2px rgb(23 32 42 / 0.08)"
+  md: "0 4px 12px rgb(23 32 42 / 0.12)"
+  lg: "0 12px 32px rgb(23 32 42 / 0.16)"
 opacity:
-  disabled: "0.5"
-  muted: "0.7"
-  overlay: "0.6"
+  disabled: "0.48"
+  muted: "0.72"
+  overlay: "0.56"
 motion:
   duration:
     fast: "120ms"
@@ -105,28 +89,26 @@ motion:
   reduced: "0ms"
 layout:
   contentMax: "75rem"
-  readingMax: "50rem"
-  gutterSmall: "1rem"
-  gutterMedium: "1.5rem"
-  gutterLarge: "2rem"
-  gridGap: "1.5rem"
+  navWidth: "15rem"
+  headerHeight: "4rem"
+  gutter: "{spacing.4}"
 size:
-  targetMin: "2.75rem"
   controlHeight: "2.75rem"
-  iconSmall: "1rem"
-  iconMedium: "1.25rem"
-  iconLarge: "1.5rem"
+  touchTarget: "2.75rem"
+  iconSm: "1rem"
+  iconMd: "1.25rem"
+  iconLg: "1.5rem"
 zIndex:
-  base: 0
-  sticky: 10
-  dropdown: 100
-  overlay: 200
-  modal: 300
-  toast: 400
+  base: "0"
+  sticky: "10"
+  drawer: "30"
+  popover: "40"
+  modal: "50"
+  toast: "60"
 state:
-  focusRing: "0 0 0 3px rgb(21 94 239 / 0.28)"
-  hoverBackground: "{color.base.gray50}"
-  pressedBackground: "{color.base.gray300}"
-  selectedBackground: "#EEF4FF"
-  loadingOpacity: "{opacity.muted}"
-  disabledCursor: "not-allowed"
+  focusRing: "0 0 0 {border.focus} {color.border.focus}"
+  disabledOpacity: "{opacity.disabled}"
+  hoverTransition: "{motion.duration.fast} {motion.easing.standard}"
+  selectedBackground: "{color.state.selected}"
+  errorBackground: "{color.state.error}"
+  successBackground: "{color.state.success}"
