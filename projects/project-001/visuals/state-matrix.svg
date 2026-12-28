@@ -1,7 +1,15 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1040 470" role="img" aria-labelledby="t">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="t d">
 <title id="t">Interface state matrix</title>
-<rect width="1040" height="470" fill="#F7F8FA"/>
-<g font-family="Arial,sans-serif" font-size="15" fill="#263244"><text x="24" y="34" font-size="22" font-weight="700">State matrix</text><text x="32" y="72">Component</text><text x="240" y="72">Default</text><text x="400" y="72">Focus</text><text x="560" y="72">Disabled</text><text x="720" y="72">Error</text><text x="880" y="72">Empty</text></g>
-<g fill="#FFF" stroke="#D9DEE7"><path d="M24 88h992v60H24zM24 148h992v60H24zM24 208h992v60H24zM24 268h992v60H24zM24 328h992v60H24zM24 388h992v60H24z"/></g>
-<g font-family="Arial,sans-serif" font-size="14" fill="#374151"><text x="40" y="124">Navigation</text><text x="40" y="184">Action</text><text x="40" y="244">Field</text><text x="40" y="304">Card</text><text x="40" y="364">List</text><text x="40" y="424">Notice</text><text x="240" y="124">Visible</text><text x="400" y="124">Outline</text><text x="560" y="124">Muted</text><text x="720" y="124">Message</text><text x="880" y="124">Prompt</text><text x="240" y="184">Primary</text><text x="400" y="184">Ring</text><text x="560" y="184">Muted</text><text x="720" y="184">—</text><text x="880" y="184">—</text><text x="240" y="244">Editable</text><text x="400" y="244">Ring</text><text x="560" y="244">Read-only</text><text x="720" y="244">Inline</text><text x="880" y="244">Hint</text><text x="240" y="304">Content</text><text x="400" y="304">Outline</text><text x="560" y="304">Muted</text><text x="720" y="304">—</text><text x="880" y="304">Placeholder</text><text x="240" y="364">Rows</text><text x="400" y="364">Outline</text><text x="560" y="364">Muted</text><text x="720" y="364">Message</text><text x="880" y="364">Prompt</text><text x="240" y="424">Neutral</text><text x="400" y="424">—</text><text x="560" y="424">Muted</text><text x="720" y="424">Alert</text><text x="880" y="424">—</text></g>
-</svg>
+<desc id="d">Coverage for primary surfaces and common interface states.</desc>
+<rect width="900" height="360" fill="#fff"/>
+<g font-family="system-ui,sans-serif" font-size="15" fill="#17202a">
+<rect x="24" y="24" width="852" height="48" fill="#17202a"/>
+<g fill="#fff"><text x="42" y="55">Surface</text><text x="220" y="55">Loading</text><text x="335" y="55">Empty</text><text x="445" y="55">Ready</text><text x="555" y="55">Invalid</text><text x="675" y="55">Error</text><text x="785" y="55">Disabled</text></g>
+<g fill="none" stroke="#c9d1d9"><rect x="24" y="72" width="852" height="216"/><path d="M200 72v216M315 72v216M425 72v216M535 72v216M655 72v216M765 72v216M24 126h852M24 180h852M24 234h852"/></g>
+<g><text x="42" y="106">Overview</text><text x="42" y="160">Detail</text><text x="42" y="214">Input</text><text x="42" y="268">Notice</text>
+<text x="220" y="106">Skeleton</text><text x="335" y="106">Guidance</text><text x="445" y="106">Content</text><text x="555" y="106">—</text><text x="675" y="106">Retry</text><text x="785" y="106">—</text>
+<text x="220" y="160">Placeholder</text><text x="335" y="160">Guidance</text><text x="445" y="160">Content</text><text x="555" y="160">—</text><text x="675" y="160">Retry</text><text x="785" y="160">—</text>
+<text x="220" y="214">Progress</text><text x="335" y="214">Optional</text><text x="445" y="214">Editable</text><text x="555" y="214">Inline help</text><text x="675" y="214">Recovery</text><text x="785" y="214">Unavailable</text>
+<text x="220" y="268">—</text><text x="335" y="268">Explain</text><text x="445" y="268">Confirm</text><text x="555" y="268">Explain</text><text x="675" y="268">Explain</text><text x="785" y="268">Explain</text></g>
+<text x="24" y="330" fill="#5b6673">Gate: each primary surface has a visible, understandable, recoverable state.</text>
+</g></svg>
