@@ -1,6 +1,6 @@
-Positioning: Structured discovery with stronger visual emphasis for featured and comparable items.
-Palette rationale: Warm neutral base, deep ink text, muted violet accent, and low-saturation semantic colors; decoration never replaces contrast.
-Type rationale: Neutral sans-serif for controls and metadata with restrained display styling for section titles; stable numerals and short line lengths.
-Layout rules: Feature region followed by regular grid; one emphasis level; aligned metadata baselines; single-column collapse on narrow screens.
-Motion intent: 180–240ms crossfades and small positional shifts for filtering and sorting; no parallax or auto-advance.
-Avoided traps: oversized titles, uneven card heights, ambiguous sorting, decorative hierarchy, and low-contrast captions.
+Positioning: Focused and efficient; useful controls appear close to the decision point.
+Palette rationale: Cool gray foundation, near-black text, white surfaces, and restrained green-blue accent create crisp separation.
+Type rationale: Legible sans-serif with strong distinction between headings, labels, and values supports compact controls.
+Layout rules: Utility rail on large screens, collapsible navigation on small screens, breathable rows, contextual sticky primary action only when necessary.
+Motion intent: Fast transitions for filtering, sorting, and expansion; movement should explain spatial relationships.
+Avoided traps: Tiny controls, rail-dependent navigation, excessive shortcuts, persistent sticky elements, and touch-incompatible density.
