@@ -1,31 +1,60 @@
-Date: 2026-12-27 | Project: project-001
+Project: project-001
+Date: 2026-12-28
+Scope: Generic, reusable product experience.
 
-Dominant: modular cards; clear hierarchy; compact toolbars; neutral surfaces; one primary action; progressive disclosure.
-Emerging: density controls; contextual actions; inline validation; reversible states; reduced-motion defaults.
-Deprecated: purposeless gradients; icon-only actions; clipped labels; auto-advancing content; low-contrast text; persistent decorative motion.
-Outlier: editorial grid within a utility interface; monochrome base with one accent; timeline or spatial view as a secondary representation.
+DOMINANT PATTERNS
+- Clear hierarchy with one primary action per view.
+- Modular surfaces using sections, cards, lists, and grouped controls.
+- Calm density with concise labels, consistent spacing, and restrained decoration.
+- Explicit states for active, loading, empty, success, warning, and error conditions.
 
-Visual DNA: neutral canvas; white or near-white surfaces; charcoal text; one controlled accent; semantic status colors; 1px separators; 10–14px radius; restrained elevation; 4px/8px spacing.
-Interactional DNA: predictable navigation; explicit labels; one primary action per surface; inline feedback; reversible changes; confirmation only for irreversible actions; visible selection and focus.
-Accessibility DNA: strong contrast; 44px minimum touch targets; logical focus order; semantic headings; keyboard-complete controls; text-plus-color status; adjacent error messages; reduced-motion support.
-Responsive DNA: mobile-first stacking; fluid containers; content-based breakpoints; adaptive grid-to-list/table conversion; filter rail to drawer; persistent primary action; no essential content hidden.
+EMERGING PATTERNS
+- Inline filtering, sorting, search, and removable criteria.
+- Expandable summaries that reveal detail progressively.
+- Responsive split views that become ordered sections.
+- Semantic color paired with text or icon labels.
+- Motion used for confirmation and orientation rather than decoration.
 
-Candidate domains:
-1. Asset catalog — Browse, filter, compare, and organize reusable items.
-2. Configuration center — Manage settings, rules, validation, and grouped options.
-3. Document review workspace — Inspect, annotate, compare, and approve structured content.
-4. Resource planning board — Allocate capacity across time, categories, and constraints.
-5. Metrics dashboard — Compare indicators, trends, summaries, and filtered views.
-6. System status console — Inspect conditions, alerts, availability, and current state.
+DEPRECATED PATTERNS
+- Low-contrast decorative gradients and excessive shadows.
+- Hidden primary actions, ambiguous icon-only controls, and nested modal chains.
+- Dense tables without prioritization or small-screen alternatives.
+- Auto-advancing content and uninterruptible animation.
 
-Weighted matrix: criteria = reusability 25, clarity 20, responsive fit 15, accessibility fit 15, visual range 10, neutrality 15; scores are weighted averages on a 0–5 scale.
-Asset catalog: 4.55
-Configuration center: 4.35
-System status console: 4.20
-Metrics dashboard: 4.15
-Document review workspace: 4.00
-Resource planning board: 3.90
+OUTLIER PATTERNS
+- Nearly monochrome systems with one semantic accent.
+- Edge-to-edge content with minimal framing.
+- Compact command areas paired with plain-language guidance.
+- Asymmetric layouts where hierarchy remains immediately clear.
 
-Selected domain rationale: Asset catalog ranks highest because it supports reusable modules, clear filtering, comparison, responsive transformation, accessible states, and domain-neutral presentation.
-Cycle lock: Lock asset catalog, extracted DNA, matrix weights, and three directions for 2026-12-27.
-Fallback rule: If catalog evidence is insufficient, use configuration center while preserving the DNA and matrix weights, then re-score.
+EXTRACTED DNA
+Visual: neutral base, one restrained accent, high-contrast text, 8-point spacing, medium-radius surfaces, thin borders, minimal shadow, geometric icons, no decorative character imagery.
+Interactional: direct manipulation, predictable focus order, visible status, inline validation, reversible actions, progressive disclosure, keyboard-complete controls.
+Accessibility: WCAG 2.2 AA target, 4.5:1 normal-text contrast, visible focus, 44px minimum touch targets, non-color state cues, reduced-motion support, semantic headings, actionable error guidance.
+Responsive: fluid containers, single-column small screens, two-region medium screens, bounded multi-column large screens, priority-based reordering, persistent primary action only when essential.
+
+CANDIDATE PRODUCT DOMAINS
+1. Planning workspace: organize tasks, dates, status, notes, and progress.
+2. Learning library: browse, filter, save, and resume structured content.
+3. Resource dashboard: monitor summaries, metrics, alerts, and details.
+4. Comparison catalog: evaluate options across consistent criteria.
+5. Routine tracker: record recurring activities, progress, reminders, and history.
+6. Reference hub: search, classify, annotate, and revisit information.
+
+WEIGHTED SCORING MATRIX
+Weights: Reusability 25, clarity 20, responsive fit 15, accessibility 15, visual flexibility 15, neutrality 10. Scores 1–5; total /5.
+Planning workspace: 5,5,5,5,5,5 = 5.00
+Learning library: 4,4,5,5,4,4 = 4.30
+Resource dashboard: 4,4,4,4,5,5 = 4.20
+Comparison catalog: 4,4,4,4,4,5 = 4.10
+Routine tracker: 4,4,5,5,4,4 = 4.30
+Reference hub: 5,4,5,5,5,5 = 4.80
+
+SELECTED DOMAIN AND RATIONALE
+Selected: Planning workspace. It supports the broadest reusable set of list, detail, status, filtering, progress, empty, and responsive patterns while remaining category-neutral.
+
+CYCLE LOCK
+Locked baseline: planning workspace, calm neutral visual system, explicit states, content-first responsiveness, and reduced-motion support. Lock date: 2026-12-28. Change only for demonstrated accessibility or comprehension failure.
+
+FALLBACK RULE
+If the selected domain lacks sufficient evidence or compromises neutrality, use Reference hub while retaining the extracted DNA.
