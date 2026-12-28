@@ -1,6 +1,6 @@
-Positioning: High-signal control for dense inspection and precise state management.
-Palette rationale: Cool-gray surfaces, near-black text, cyan accent, and explicit amber/red states; every color state also has text, icon, or pattern.
-Type rationale: Highly legible sans-serif, tabular numerals, compact labels, and clear weight contrast for quantities and states.
-Layout rules: Summary strip above compact filters; grid-to-table at wide widths; prioritized columns become stacked rows on small screens; secondary actions use overflow.
-Motion intent: 100–160ms state transitions, restrained row highlighting, and clear loading placeholders; motion never implies urgency.
-Avoided traps: excessive density, undisclosed truncation, hidden bulk actions, alert overload, and equal emphasis for every field.
+Positioning: Content-led and measured; context is available without overwhelming the primary task.
+Palette rationale: Soft neutral background, deep ink text, muted violet accent, and low-saturation semantic colors provide warmth with restraint.
+Type rationale: Readable sans-serif with clear title contrast supports short labels and explanatory content.
+Layout rules: Wide reading column with compact context panel, generous rhythm, progressive disclosure, section anchors, single-column mobile order.
+Motion intent: Gentle detail reveals and completion feedback; avoid parallax, auto-advance, and reading-disruptive movement.
+Avoided traps: Excessive whitespace without orientation, ornamental type, hidden completion criteria, long unbroken pages, and color-only progress.
