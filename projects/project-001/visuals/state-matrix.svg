@@ -1,15 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-labelledby="t d">
-<title id="t">Interface state matrix</title>
-<desc id="d">Coverage for primary surfaces and common interface states.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-label="Interface state matrix">
+<title>State coverage matrix</title>
 <rect width="900" height="360" fill="#fff"/>
-<g font-family="system-ui,sans-serif" font-size="15" fill="#17202a">
-<rect x="24" y="24" width="852" height="48" fill="#17202a"/>
-<g fill="#fff"><text x="42" y="55">Surface</text><text x="220" y="55">Loading</text><text x="335" y="55">Empty</text><text x="445" y="55">Ready</text><text x="555" y="55">Invalid</text><text x="675" y="55">Error</text><text x="785" y="55">Disabled</text></g>
-<g fill="none" stroke="#c9d1d9"><rect x="24" y="72" width="852" height="216"/><path d="M200 72v216M315 72v216M425 72v216M535 72v216M655 72v216M765 72v216M24 126h852M24 180h852M24 234h852"/></g>
-<g><text x="42" y="106">Overview</text><text x="42" y="160">Detail</text><text x="42" y="214">Input</text><text x="42" y="268">Notice</text>
-<text x="220" y="106">Skeleton</text><text x="335" y="106">Guidance</text><text x="445" y="106">Content</text><text x="555" y="106">—</text><text x="675" y="106">Retry</text><text x="785" y="106">—</text>
-<text x="220" y="160">Placeholder</text><text x="335" y="160">Guidance</text><text x="445" y="160">Content</text><text x="555" y="160">—</text><text x="675" y="160">Retry</text><text x="785" y="160">—</text>
-<text x="220" y="214">Progress</text><text x="335" y="214">Optional</text><text x="445" y="214">Editable</text><text x="555" y="214">Inline help</text><text x="675" y="214">Recovery</text><text x="785" y="214">Unavailable</text>
-<text x="220" y="268">—</text><text x="335" y="268">Explain</text><text x="445" y="268">Confirm</text><text x="555" y="268">Explain</text><text x="675" y="268">Explain</text><text x="785" y="268">Explain</text></g>
-<text x="24" y="330" fill="#5b6673">Gate: each primary surface has a visible, understandable, recoverable state.</text>
-</g></svg>
+<g stroke="#64748b" fill="none">
+<path d="M20 20H880M20 70H880M20 120H880M20 170H880M20 220H880M20 270H880M20 320H880"/>
+<path d="M20 20V320M190 20V320M360 20V320M530 20V320M700 20V320M880 20V320"/>
+</g>
+<g font-family="sans-serif" font-size="14" fill="#0f172a">
+<text x="35" y="51">Surface</text><text x="205" y="51">Loading</text><text x="375" y="51">Ready</text><text x="545" y="51">Empty</text><text x="715" y="51">Error</text>
+<text x="35" y="101">Overview</text><text x="205" y="101">Skeleton</text><text x="375" y="101">Content</text><text x="545" y="101">Guidance</text><text x="715" y="101">Retry</text>
+<text x="35" y="151">Collection</text><text x="205" y="151">Skeleton rows</text><text x="375" y="151">Rows + filter</text><text x="545" y="151">Create prompt</text><text x="715" y="151">Inline notice</text>
+<text x="35" y="201">Detail</text><text x="205" y="201">Placeholder</text><text x="375" y="201">Sections</text><text x="545" y="201">Missing state</text><text x="715" y="201">Recovery</text>
+<text x="35" y="251">Form</text><text x="205" y="251">Disabled</text><text x="375" y="251">Editable</text><text x="545" y="251">Prompt</text><text x="715" y="251">Field errors</text>
+<text x="35" y="301">Global</text><text x="205" y="301">Progress</text><text x="375" y="301">Stable</text><text x="545" y="301">Not applicable</text><text x="715" y="301">Alert + action</text>
+</g>
+</svg>
