@@ -1,4 +1,5 @@
-Selected direction: Direction A.
-Rationale: It best supports the locked planning workspace, balances clarity and warmth, scales across dense and spacious states, and provides the strongest neutral accessibility baseline.
-Secondary influence: Use Direction B’s efficient filtering and control placement where task frequency justifies it.
-Decision rule: Preserve Direction A’s palette, hierarchy, and motion restraint; introduce alternatives only when they improve comprehension, accessibility, or responsive completion.
+Selected direction: Direction A — Quiet precision.
+Rationale: Best balance of reuse, scanability, responsive flexibility, accessibility, and low visual fatigue for a neutral resource catalog.
+Secondary influence: Use Direction B’s preview readability and Direction C’s comparison density only where supporting evidence justifies them.
+Lock: Preserve Direction A’s palette roles, hierarchy, navigation model, and restrained motion during this cycle.
+Fallback: If catalog comprehension is weak, move toward Direction B; if repeated comparison dominates, move toward Direction C.
