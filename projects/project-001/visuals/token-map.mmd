@@ -1,23 +1,32 @@
-graph LR
-A[Foundation]-->B[Color]
-A-->C[Type]
-A-->D[Space]
-A-->E[Shape]
-A-->F[Motion]
-B-->B1[canvas #F7F8FA]
-B-->B2[surface #FFFFFF]
-B-->B3[ink #202938]
-B-->B4[accent #315EFB]
-B-->B5[critical #C43D4B]
-C-->C1[base 16px]
-C-->C2[title 28px/1.2]
-C-->C3[body 16px/1.5]
-D-->D1[4 8 12 16 24 32]
-E-->E1[radius 8px]
-E-->E2[focus 2px]
-F-->F1[120ms ease-out]
-F-->F2[reduced-motion alternative]
-B1-->G[Component tokens]
-B2-->G
-B3-->G
-B4-->G
+mindmap
+  root((Project 001 tokens))
+    Color
+      Canvas: #FFFFFF
+      Surface: #F8FAFC
+      Text: #0F172A
+      Muted: #64748B
+      Accent: #2563EB
+      Danger: #DC2626
+      Border: #CBD5E1
+    Type
+      Sans: system-ui
+      Body: 16px/1.5
+      Heading: 24px/1.2
+      Label: 14px/1.3
+    Space
+      Unit: 4px
+      Compact: 8px
+      Standard: 16px
+      Section: 24px
+      Page: 32px
+    Shape
+      Radius: 8px
+      Control: 44px minimum
+    Motion
+      Duration: 160ms
+      Easing: ease-out
+      Reduced motion: none
+    Rationale
+      Role-based names reduce drift
+      Neutral values support reuse
+      Scales preserve visual rhythm
