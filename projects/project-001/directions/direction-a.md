@@ -1,6 +1,6 @@
-Positioning: Calmly capable, structured, and dependable; complex information remains manageable.
-Palette rationale: Warm off-white base, charcoal text, slate secondary tones, and muted blue accent support long sessions and semantic clarity.
-Type rationale: Neutral sans-serif with distinct weights, compact labels, and generous line height improves scanning.
-Layout rules: Fluid centered container, 12-column large layout, two-region detail view, stacked small-screen flow, 8-point spacing, one dominant action per surface.
-Motion intent: Brief opacity and position changes for state transitions; no decorative motion; support reduced motion.
-Avoided traps: Weak contrast, excessive cards, hidden hierarchy, dense dashboards, color-only status, and modal-first flows.
+Positioning: Quiet precision for fast scanning and confident selection.
+Palette rationale: Warm-neutral canvas, charcoal text, muted blue accent, and restrained semantic states reduce visual noise.
+Type rationale: Neutral sans-serif, strong x-height, 1.4–1.6 line height, tabular numerals where comparison matters, and three size tiers.
+Layout rules: Persistent wide-screen navigation, compact utility row, 12-column content grid, summary strip above results, collapsible filter rail, consistent metadata order.
+Motion intent: Brief opacity and position transitions for filtering, sorting, and panel changes; preserve spatial continuity; honor reduced-motion settings.
+Avoided traps: Ornamental gradients, hidden filter state, color-only status, crowded cards, destructive controls beside primary selection.
