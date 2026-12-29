@@ -1,15 +1,13 @@
-# Accessibility Targets
+Targets:
 - Meet WCAG 2.2 AA.
-- Provide keyboard access, logical focus order, and no keyboard traps.
-- Use visible focus indicators with at least 3:1 contrast.
-- Maintain 4.5:1 contrast for normal text, 3:1 for large text and non-text controls.
-- Never communicate meaning through color alone.
-- Use native landmarks, headings, buttons, links, lists, tables, and form controls.
-- Give every control an accessible name; label icon-only controls.
-- Associate labels, descriptions, required state, and errors programmatically.
-- Announce loading, validation, status, and error changes through suitable live regions.
-- Manage dialog focus on open, constrain focus while open, and restore focus on close.
-- Support Escape and keyboard navigation for menus, popovers, and dialogs.
-- Expose table headers, sort direction, selection state, and overflow guidance.
-- Support 200% zoom, reflow, high contrast, screen readers, keyboard, magnification, and touch.
-- Honor reduced motion and avoid animation as the sole state signal.
+- Text contrast: at least 4.5:1 normal and 3:1 large text.
+- Non-text boundaries and focus indicators: at least 3:1.
+- All functionality works by keyboard with logical order, no trap, and visible focus.
+- Interactive targets are at least 44x44 CSS pixels where practical.
+- Use native semantics, one page title, logical headings, landmarks, labels, and descriptions.
+- Associate required, invalid, hint, and error text programmatically.
+- Announce loading, success, and error changes with appropriate live regions.
+- Dialogs move focus on open, contain focus, restore focus on close, and support Escape when safe.
+- Tables expose headers and relationships; provide a usable narrow-screen alternative.
+- Respect prefers-reduced-motion and never flash content.
+- Test keyboard, screen readers, zoom, reflow, high contrast, and reduced motion.
