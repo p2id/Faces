@@ -1,28 +1,18 @@
-# Component Inventory and States
-- Shell: default, compact, drawer open, drawer closed, status visible.
-- Header: default, back action, action focused, action disabled, overflow open.
-- Navigation item: default, hover, focus-visible, active, disabled.
-- Breadcrumb: default, truncated, focus-visible.
-- Heading: default, with description, loading.
-- Button: default, hover, active, focus-visible, disabled, loading, destructive, quiet.
-- Icon button: default, hover, pressed, focus-visible, disabled, tooltip visible.
-- Link: default, hover, visited, focus-visible, disabled.
-- Tabs: default, hover, active, focus-visible, disabled, overflow.
-- Summary card: default, hover, focused, loading, unavailable.
-- Notice: info, success, warning, error, dismissible, dismissed.
-- Search field: empty, populated, focused, invalid, disabled, loading.
-- Text field: empty, populated, focused, invalid, valid, disabled, read-only.
-- Select: closed, open, highlighted, selected, invalid, disabled.
+Component inventory:
+- Button: default, hover, focus-visible, pressed, disabled, loading, success, destructive.
+- Icon button: default, hover, focus-visible, pressed, selected, disabled, loading.
+- Text input: empty, filled, hover, focus, read-only, disabled, invalid, valid, loading.
+- Search field: empty, filled, focused, loading, no-results, invalid, disabled.
+- Select: closed, hover, focused, open, selected, disabled, invalid.
 - Checkbox: unchecked, checked, indeterminate, focused, disabled, invalid.
-- Switch: off, on, focused, disabled, loading.
-- Date field: empty, populated, focused, invalid, disabled.
-- Date picker: closed, open, date hovered, date selected, range selected, unavailable date.
-- Filter chip: default, selected, removable, focused, disabled.
-- Table: loading, populated, ascending, descending, row focused, row selected, empty, error.
-- Pagination: default, current, previous disabled, next disabled, loading.
-- Modal: closed, opening, open, validation error, submitting, success, closing.
-- Tooltip: hidden, visible, delayed, repositioned.
-- Toast: hidden, entering, visible, dismissing, success, warning, error.
-- Progress: determinate, indeterminate, complete, error.
-- Skeleton: loading, loaded, failed.
-- Form: pristine, edited, submitting, invalid, saved, save error.
+- Radio group: unselected, selected, focused, disabled, invalid.
+- Tabs: inactive, hover, focused, active, disabled.
+- Card: default, hover, focused, selected, disabled, loading, error.
+- Badge: neutral, informative, positive, caution, negative, disabled.
+- Table: loading, populated, empty, filtered-empty, row-hover, row-selected, error.
+- Pagination: default, current, hover, focused, disabled, loading.
+- Modal: opening, open, submitting, validation-error, success, closing.
+- Toast: informative, success, caution, error, dismissing.
+- Tooltip: hidden, visible, delayed, unavailable.
+- Skeleton: loading, loaded, error.
+- Form: pristine, dirty, submitting, success, invalid, error, disabled.
