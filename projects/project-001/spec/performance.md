@@ -1,13 +1,15 @@
-# Performance Budgets
-- Initial HTML: ≤100 KB compressed.
-- Critical CSS: ≤50 KB compressed.
-- Initial JavaScript: ≤170 KB compressed.
-- Fonts: ≤100 KB compressed; maximum two families and three weights.
-- Largest Contentful Paint: ≤2.5s on mid-tier mobile conditions.
-- Interaction to Next Paint: ≤200ms for common actions.
-- Cumulative Layout Shift: ≤0.1.
-- Time to first interaction: ≤3.5s on a mid-tier mobile device.
-- Above-fold images: ≤200 KB total with fixed dimensions.
-- Initial DOM: ≤1,500 nodes where practical.
-- Defer noncritical icons, secondary surfaces, and below-fold content.
-- Reserve loading dimensions and avoid blocking media or nonessential animation.
+Budgets:
+- First contentful paint: <=1.5s.
+- Largest contentful paint: <=2.5s.
+- Interaction to next paint: <=200ms.
+- Cumulative layout shift: <=0.1.
+- Initial JavaScript: <=170KB compressed.
+- Initial CSS: <=50KB compressed.
+- Initial transfer: <=500KB compressed, excluding optional media.
+- Critical image: <=150KB each.
+- No blocking optional resources on the critical path.
+- Reserve media and dynamic-region space.
+- Defer offscreen media and noncritical modules.
+- Paginate or virtualize lists over 100 visible records.
+- Render loading, empty, and error states without layout jumps.
+- Test on low-end mobile hardware and throttled networks.
