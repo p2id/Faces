@@ -1,57 +1,23 @@
-# Interface Anatomy
+Page shell
+- Anatomy: skip link, header, navigation, main landmark, title, sections, footer.
+- Variants: standard, detail, empty, dense.
+- States: loading, populated, empty, filtered-empty, error, success.
+- Usage: present one clear task with consistent section order.
+- Anti-patterns: multiple page titles, unexplained abbreviations, hidden primary action.
+- Accessibility: landmarks, heading hierarchy, skip link, readable focus order.
 
-## App Shell
-- Anatomy: navigation, header, main landmark, status region.
-- Variants: expanded, compact, mobile drawer.
-- States: default, drawer open, drawer closed, status visible.
-- Usage: preserve navigation and page context.
-- Anti-patterns: duplicate navigation, hidden page title, obscured content.
-- Accessibility: landmarks, skip link, heading hierarchy, managed drawer focus.
+Form surface
+- Anatomy: title, instructions, field groups, help, validation summary, actions.
+- Variants: single-column, two-column, compact, read-only.
+- States: pristine, dirty, submitting, invalid, success, error, disabled.
+- Usage: group related fields; validate near fields and summarize when needed.
+- Anti-patterns: unexplained required fields, premature errors, destructive reset as primary action.
+- Accessibility: visible labels, fieldset and legend for groups, error associations, complete keyboard operation.
 
-## Page Header
-- Anatomy: breadcrumb, title, description, primary action, overflow action.
-- Variants: title-only, descriptive, back-action.
-- States: default, loading, action disabled, overflow open.
-- Usage: establish location and next action.
-- Anti-patterns: competing primary actions, truncated critical titles, unexplained icons.
-- Accessibility: one clear heading, named actions, visible focus, logical reading order.
-
-## Summary Card
-- Anatomy: label, value, supporting detail, optional action.
-- Variants: metric, status, linked.
-- States: default, hover, focus, loading, unavailable.
-- Usage: show high-level information before detail.
-- Anti-patterns: decorative overload, unexplained abbreviations, color-only status.
-- Accessibility: meaningful reading order, text equivalents, sufficient contrast.
-
-## Filter Bar
-- Anatomy: search, filters, selected chips, clear action.
-- Variants: inline, stacked, collapsible.
-- States: empty, active, expanded, invalid, loading.
-- Usage: expose frequent filters and active criteria.
-- Anti-patterns: hidden active filters, unclear clearing, irreversible changes.
-- Accessibility: labelled controls, announced result changes, keyboard-operable popovers.
-
-## Records Table
-- Anatomy: caption, toolbar, headers, rows, status cells, actions, pagination.
-- Variants: standard, sortable, selectable, empty.
-- States: loading, populated, sorted, selected, empty, error.
-- Usage: enable scanning, comparison, and row actions.
-- Anti-patterns: unlabeled actions, ambiguous statuses, hidden columns.
-- Accessibility: semantic table, header associations, explicit sort and selection announcements.
-
-## Form Section
-- Anatomy: heading, description, fields, validation, action group.
-- Variants: single-column, two-column, read-only.
-- States: pristine, edited, invalid, submitting, saved, save error.
-- Usage: group related settings and preserve completion order.
-- Anti-patterns: unrelated fields, late validation, unconfirmed reset.
-- Accessibility: fieldset and legend where suitable, adjacent announced errors, exposed save status.
-
-## Overlay
-- Anatomy: surface, title, content, close or action control, optional backdrop.
-- Variants: tooltip, popover, modal, toast.
-- States: hidden, opening, visible, submitting, dismissing.
-- Usage: add context without obscuring essential content.
-- Anti-patterns: clipped content, hover-only essential information, focus theft.
-- Accessibility: correct role, keyboard dismissal, sufficient contrast, usable at zoom and reflow.
+Feedback surface
+- Anatomy: status indicator, message, optional detail, recovery action.
+- Variants: inline, banner, toast, empty state, skeleton.
+- States: informative, loading, success, caution, error, dismissed.
+- Usage: explain what happened, meaning, and next safe action.
+- Anti-patterns: blame-oriented copy, vague errors, flashing alerts, color-only status.
+- Accessibility: appropriate status or alert semantics, text alternatives, reduced motion, persistent critical errors.
