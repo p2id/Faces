@@ -1,41 +1,31 @@
-# Component Contracts
+Button
+- Anatomy: label, optional icon, focus ring, loading indicator.
+- Variants: primary, secondary, quiet, danger, icon-only.
+- States: default, hover, focus-visible, pressed, disabled, loading, success, destructive.
+- Usage: one primary action per region; use outcome-based labels such as “Create item”.
+- Anti-patterns: vague labels, unnamed icon-only controls, unexplained disabled controls, competing primary actions.
+- Accessibility: native button semantics, keyboard activation, 44px target, announced loading and completion.
 
-## Button
-- Anatomy: label, optional icon, focus ring.
-- Variants: primary, secondary, quiet, destructive, icon-only.
-- States: default, hover, active, focus-visible, disabled, loading.
-- Usage: trigger a clear action such as “Save changes”.
-- Anti-patterns: vague labels, competing primary actions, icon-only actions without names.
-- Accessibility: native button, accessible name, 44px target, announced loading state.
+Input and select
+- Anatomy: label, control, hint, required marker, validation message.
+- Variants: text, search, select, multiline, compact.
+- States: empty, filled, hover, focus, open, read-only, disabled, invalid, valid, loading.
+- Usage: keep labels visible; use hint text for examples.
+- Anti-patterns: placeholder-only labels, silent validation, clearing values on error, ambiguous units.
+- Accessibility: programmatic label, hint, and error relations; preserve focus; support autocomplete where appropriate.
 
-## Field
-- Anatomy: label, control, hint, required marker, error.
-- Variants: text, search, select, date, checkbox, switch.
-- States: empty, populated, focused, valid, invalid, disabled, read-only.
-- Usage: explain format and constraints before submission.
-- Anti-patterns: placeholder-only labels, silent validation, color-only errors.
-- Accessibility: associated label and description, invalid state, error association, logical tab order.
+Card and table
+- Anatomy: heading, supporting text, content region, action, status.
+- Variants: static, interactive, selected, compact, bordered.
+- States: default, hover, focus, selected, loading, empty, error, disabled.
+- Usage: cards group related content; tables compare records with stable columns.
+- Anti-patterns: nested interactive controls, decorative overload, color-only status.
+- Accessibility: headings, focus indication, table headers, announced selection and status.
 
-## Table
-- Anatomy: caption, toolbar, headers, rows, cells, status, pagination.
-- Variants: standard, compact, sortable, selectable.
-- States: loading, populated, ascending, descending, selected, empty, error.
-- Usage: support scanning and comparison with stable columns.
-- Anti-patterns: unreadable density, unlabeled row actions, inaccessible overflow.
-- Accessibility: table semantics, scoped headers, announced sort and selection state.
-
-## Notice and Toast
-- Anatomy: status indicator, message, optional action, dismiss control.
-- Variants: info, success, warning, error.
-- States: entering, visible, dismissing, dismissed.
-- Usage: place feedback near its source or in a live region.
-- Anti-patterns: auto-dismiss critical errors, excessive stacking, color-only meaning.
-- Accessibility: appropriate role, urgency, accessible dismiss control.
-
-## Modal
-- Anatomy: title, description, content, actions, close control.
-- Variants: confirmation, form, informational.
-- States: closed, opening, open, validation error, submitting, success, closing.
-- Usage: interrupt only for focused decisions or required information.
-- Anti-patterns: nested dialogs, missing close path, destructive default action.
-- Accessibility: dialog semantics, labelled title, focus containment, Escape support, focus restoration.
+Modal and toast
+- Anatomy: title, description, content, actions, close control; toast adds status and dismiss control.
+- Variants: confirmation, form, informational; informative, success, caution, error.
+- States: opening, open, submitting, validation-error, success, closing, dismissing.
+- Usage: use modals for focused decisions and toasts for brief nonblocking feedback.
+- Anti-patterns: modal for simple information, automatic destructive action, toast-only errors, disappearing critical content.
+- Accessibility: labelled dialog, focus management, Escape handling, live-region status, adequate duration.
