@@ -1,8 +1,7 @@
-Evidence summary, 2026-12-28:
-- Pattern review favors clear hierarchy, modular organization, explicit states, and responsive prioritization.
-- Accessibility guidance favors visible focus, non-color cues, adequate targets, semantic structure, and reduced motion.
-- Comprehension guidance favors concise labels, one primary action, progressive disclosure, and reversible interaction.
-- Responsive guidance favors fluid containers, single-column small screens, and priority-based ordering.
-- Recurring risks include decorative density, hidden actions, ambiguous icons, unsolicited motion, and weak contrast.
-- Weighted scoring selects Planning workspace at 5.00/5.00; Reference hub is the fallback at 4.80/5.00.
-- Confidence is moderate because no category-specific evidence was supplied; the baseline is intentionally adaptable.
+# Evidence summary
+- Current date context: 2026-12-29; project id: project-001.
+- No product-specific research or behavioral dataset was supplied.
+- Direction is therefore grounded in reusable interface conventions: hierarchy, scanability, semantic feedback, progressive disclosure, keyboard access, and resilient responsive structure.
+- Selection evidence: Resource catalog leads the weighted matrix at 4.70/5 and supports the widest set of generic browsing, filtering, comparison, and organization patterns.
+- Risk evidence: Unbounded metadata, overuse of status color, dense mobile tables, and unclear empty states are primary usability risks.
+- Validation focus: task discoverability, filter comprehension, focus visibility, content density, narrow-screen action priority, and reduced-motion behavior.
