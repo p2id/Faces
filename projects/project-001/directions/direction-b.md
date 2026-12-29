@@ -1,6 +1,6 @@
-Positioning: Focused and efficient; useful controls appear close to the decision point.
-Palette rationale: Cool gray foundation, near-black text, white surfaces, and restrained green-blue accent create crisp separation.
-Type rationale: Legible sans-serif with strong distinction between headings, labels, and values supports compact controls.
-Layout rules: Utility rail on large screens, collapsible navigation on small screens, breathable rows, contextual sticky primary action only when necessary.
-Motion intent: Fast transitions for filtering, sorting, and expansion; movement should explain spatial relationships.
-Avoided traps: Tiny controls, rail-dependent navigation, excessive shortcuts, persistent sticky elements, and touch-incompatible density.
+Positioning: Structured clarity that makes each catalog item understandable before interaction.
+Palette rationale: Soft neutral surface, dark ink tones, one teal accent, and pale semantic tints support reading and comparison.
+Type rationale: Neutral sans-serif with moderate display scale, controlled line length, clear metadata contrast, and generous body spacing.
+Layout rules: Wide content column with optional index, summary before grouped lists, preview beside results on wide screens, stacked preview on narrow screens.
+Motion intent: Gentle reveal for previews and inline expansion; no looping motion; preserve focus and clearly expose state changes.
+Avoided traps: Oversized hero regions, carousel dependence, ambiguous icon-only controls, excessive introductory copy, hidden preview context.
