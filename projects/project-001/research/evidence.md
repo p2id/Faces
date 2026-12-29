@@ -1,7 +1,5 @@
-# Evidence summary
-- Current date context: 2026-12-29; project id: project-001.
-- No product-specific research or behavioral dataset was supplied.
-- Direction is therefore grounded in reusable interface conventions: hierarchy, scanability, semantic feedback, progressive disclosure, keyboard access, and resilient responsive structure.
-- Selection evidence: Resource catalog leads the weighted matrix at 4.70/5 and supports the widest set of generic browsing, filtering, comparison, and organization patterns.
-- Risk evidence: Unbounded metadata, overuse of status color, dense mobile tables, and unclear empty states are primary usability risks.
-- Validation focus: task discoverability, filter comprehension, focus visibility, content density, narrow-screen action priority, and reduced-motion behavior.
+EVIDENCE
+Project: project-001
+Date: 2026-12-29
+
+No product-specific research or behavioral dataset was supplied. The direction uses established reusable interface principles: hierarchy, scanability, semantic feedback, progressive disclosure, keyboard access, visible focus, and resilient responsive structure. Resource catalog scored highest at 4.70/5 because it supports varied content structures without requiring specialized visual language. Primary risks are excessive metadata, color-only status, dense narrow-screen data, unclear empty states, and hidden filter state. Validation priorities are task discoverability, filter comprehension, content density, focus visibility, action priority on narrow screens, and reduced-motion behavior.
