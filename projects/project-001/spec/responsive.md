@@ -1,17 +1,17 @@
-# Breakpoints
-- Base: 0–479px.
-- Small: 480–767px.
-- Medium: 768–1199px.
-- Large: 1200px and above.
+Breakpoints:
+- xs: 0–479px
+- sm: 480–767px
+- md: 768–1023px
+- lg: 1024–1439px
+- xl: 1440px and above
 
-## Rules
-- Use a 4px spacing scale and minimum 16px page gutters.
-- Base: one column, full-width controls, stacked cards, horizontally scrollable tables.
-- Small: two-column cards when space permits; forms remain stacked.
-- Medium: persistent navigation, two-column settings, visible table actions.
-- Large: 1200px maximum content width, three-column summary cards, optional secondary panel.
-- Below 768px, navigation becomes a drawer and header actions use overflow.
-- Modal width is viewport minus 32px on narrow screens and max 560px otherwise.
-- Preserve readable table columns; do not reduce text below minimum size.
-- Maintain 44×44px minimum touch targets and 8px pointer spacing.
-- Respect reduced-motion preferences at all widths.
+Rules:
+- Support widths from 320px upward; use base-first styles.
+- xs/sm: one column, 16px page padding, full-width primary actions, stacked fields, scrollable tables with overflow cues.
+- md: optional two-column detail layout, 24px page padding, inline action groups where space permits.
+- lg/xl: 1200px content maximum, 32px page padding, 2–4 column grids when readable.
+- Collapse navigation below md and provide an accessible menu control.
+- Dialogs are near-full width below sm and max 560px otherwise.
+- Do not hide required actions or information at smaller widths.
+- Support 200% zoom and 400% text reflow.
+- Preserve readable line lengths and avoid horizontal page scrolling.
