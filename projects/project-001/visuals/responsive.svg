@@ -1,8 +1,24 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="270" viewBox="0 0 960 270" role="img" aria-label="Responsive layout rules">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-label="Responsive layout behavior">
 <title>Responsive layout rules</title>
-<rect width="960" height="270" fill="#F7F8FA"/>
-<g fill="#FFFFFF" stroke="#D9DEE7"><rect x="32" y="48" width="250" height="180" rx="8"/><rect x="355" y="48" width="250" height="180" rx="8"/><rect x="678" y="48" width="250" height="180" rx="8"/></g>
-<g font-family="sans-serif" fill="#202938"><text x="32" y="30" font-size="20" font-weight="700">Responsive rules</text>
-<text x="56" y="80" font-size="16" font-weight="700">Compact ≤639</text><text x="56" y="108" font-size="13">Single column</text><text x="56" y="132" font-size="13">Collapsed navigation</text><text x="56" y="156" font-size="13">16px gutters</text><text x="56" y="180" font-size="13">Reachable actions</text>
-<text x="379" y="80" font-size="16" font-weight="700">Medium 640–1023</text><text x="379" y="108" font-size="13">Priority two-column grid</text><text x="379" y="132" font-size="13">Flexible cards</text><text x="379" y="156" font-size="13">24px gutters</text><text x="379" y="180" font-size="13">Preserved context</text>
-<text x="702" y="80" font-size="16" font-weight="700">Wide ≥1024</text><text x="702" y="108" font-size="13">Sidebar plus content</text><text x="702" y="132" font-size="13">Maximum 1200px content</text><text x="702" y="156" font-size="13">32px gutters</text><text x="702" y="180" font-size="13">Stable scan order</text></g></svg>
+<g fill="none" stroke="#334155" stroke-width="2">
+<rect x="20" y="40" width="220" height="250" rx="8"/>
+<rect x="270" y="40" width="300" height="250" rx="8"/>
+<rect x="600" y="40" width="340" height="250" rx="8"/>
+<rect x="40" y="80" width="180" height="34" rx="4"/>
+<rect x="40" y="130" width="180" height="110" rx="6"/>
+<rect x="290" y="80" width="80" height="180" rx="6"/>
+<rect x="390" y="80" width="160" height="80" rx="6"/>
+<rect x="390" y="180" width="160" height="80" rx="6"/>
+<rect x="620" y="80" width="300" height="34" rx="4"/>
+<rect x="620" y="130" width="220" height="130" rx="6"/>
+<rect x="860" y="130" width="60" height="130" rx="6"/>
+</g>
+<g font-family="sans-serif" font-size="15" fill="#0f172a">
+<text x="40" y="65">Compact: ≤599px</text>
+<text x="290" y="65">Medium: 600–959px</text>
+<text x="620" y="65">Wide: ≥960px</text>
+<text x="40" y="280">Stack; collapse secondary panel</text>
+<text x="290" y="280">Condense navigation; preserve hierarchy</text>
+<text x="620" y="280">Use three regions; cap content width</text>
+</g>
+</svg>
