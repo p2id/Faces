@@ -1,24 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 330" role="img" aria-label="Responsive layout behavior">
-<title>Responsive layout rules</title>
-<g fill="none" stroke="#334155" stroke-width="2">
-<rect x="20" y="40" width="220" height="250" rx="8"/>
-<rect x="270" y="40" width="300" height="250" rx="8"/>
-<rect x="600" y="40" width="340" height="250" rx="8"/>
-<rect x="40" y="80" width="180" height="34" rx="4"/>
-<rect x="40" y="130" width="180" height="110" rx="6"/>
-<rect x="290" y="80" width="80" height="180" rx="6"/>
-<rect x="390" y="80" width="160" height="80" rx="6"/>
-<rect x="390" y="180" width="160" height="80" rx="6"/>
-<rect x="620" y="80" width="300" height="34" rx="4"/>
-<rect x="620" y="130" width="220" height="130" rx="6"/>
-<rect x="860" y="130" width="60" height="130" rx="6"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" role="img" aria-label="Responsive layout specimens">
+<rect width="960" height="430" fill="#F7F8FA"/>
+<g fill="#FFF" stroke="#AEB7C1">
+<rect x="40" y="40" width="260" height="330" rx="12"/><rect x="350" y="40" width="260" height="330" rx="12"/><rect x="660" y="40" width="260" height="330" rx="12"/>
 </g>
-<g font-family="sans-serif" font-size="15" fill="#0f172a">
-<text x="40" y="65">Compact: ≤599px</text>
-<text x="290" y="65">Medium: 600–959px</text>
-<text x="620" y="65">Wide: ≥960px</text>
-<text x="40" y="280">Stack; collapse secondary panel</text>
-<text x="290" y="280">Condense navigation; preserve hierarchy</text>
-<text x="620" y="280">Use three regions; cap content width</text>
+<g fill="#DDE3E9">
+<rect x="60" y="66" width="220" height="34" rx="5"/><rect x="370" y="66" width="220" height="34" rx="5"/><rect x="680" y="66" width="220" height="34" rx="5"/>
+<rect x="60" y="124" width="220" height="180" rx="6"/><rect x="370" y="124" width="220" height="92" rx="6"/><rect x="370" y="232" width="220" height="72" rx="6"/><rect x="680" y="124" width="220" height="54" rx="6"/><rect x="680" y="194" width="105" height="110" rx="6"/><rect x="795" y="194" width="105" height="110" rx="6"/>
 </g>
+<g font-family="Arial" font-size="16" fill="#27313B"><text x="112" y="342">Compact</text><text x="426" y="342">Medium</text><text x="742" y="342">Wide</text></g>
 </svg>
