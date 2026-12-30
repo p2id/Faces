@@ -1,6 +1,6 @@
-Positioning: Dense efficiency for repeated review, filtering, and comparison.
-Palette rationale: Cool gray base, high-contrast ink, amber attention accent, and explicit text-backed semantic states.
-Type rationale: Compact neutral sans-serif, aligned numerals, tight headings, readable small text, and limited monospace use for reference values.
-Layout rules: Compact search-and-filter toolbar, table-first wide view, stacked record rows on narrow screens, non-obstructive headers, secondary bulk controls.
-Motion intent: Minimal motion for selection, sorting, and confirmation; immediate feedback for frequent actions; avoid layout shifts.
-Avoided traps: Spreadsheet overload, tiny targets, obstructive sticky controls, hover dependence, excessive alert saturation.
+Positioning: Compact operational surface for rapid comparison, filtering, and status review.
+Palette rationale: Cool-gray foundation, high-contrast ink, sparing amber or violet accent, and explicit status labels or shapes support density without noise.
+Type rationale: Compact sans-serif with strong x-height, 14–16px body size, tabular numerals, and monospace limited to technical values.
+Layout rules: Dense but readable table or list core; pinned primary identifiers; visible filter bar; 8px spacing base; collapsible secondary regions; prioritized rows or cards on narrow layouts.
+Motion intent: Fast functional feedback for sorting, filtering, selection, and inline updates while preserving position.
+Avoided traps: Tiny targets, clipped values, endless horizontal scrolling, ambiguous state changes, uncontrolled density, hover dependence, and flashing updates.
