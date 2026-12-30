@@ -1,5 +1,4 @@
-Selected direction: Direction A — Quiet precision.
-Rationale: Best balance of reuse, scanability, responsive flexibility, accessibility, and low visual fatigue for a neutral resource catalog.
-Secondary influence: Use Direction B’s preview readability and Direction C’s comparison density only where supporting evidence justifies them.
-Lock: Preserve Direction A’s palette roles, hierarchy, navigation model, and restrained motion during this cycle.
-Fallback: If catalog comprehension is weak, move toward Direction B; if repeated comparison dominates, move toward Direction C.
+Selected direction: A
+Rationale: Direction A best balances neutrality, scanability, responsive adaptability, accessibility, and cross-domain reuse without forcing an editorial or highly operational aesthetic.
+Secondary guidance: Use Direction B’s reading measure for explanatory areas and Direction C’s density controls for tables or lists.
+Lock: Use Direction A as the visual baseline for project-001 on 2026-12-30. Reconsider only when evidence contradicts hierarchy, accessibility, or responsive assumptions.
