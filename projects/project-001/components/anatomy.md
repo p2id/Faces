@@ -1,23 +1,44 @@
-Page shell
-- Anatomy: skip link, header, navigation, main landmark, title, sections, footer.
-- Variants: standard, detail, empty, dense.
-- States: loading, populated, empty, filtered-empty, error, success.
-- Usage: present one clear task with consistent section order.
-- Anti-patterns: multiple page titles, unexplained abbreviations, hidden primary action.
-- Accessibility: landmarks, heading hierarchy, skip link, readable focus order.
+Shared anatomy:
+- Page: shell, landmark navigation, title block, action region, content region, feedback region.
+- Form: field group, label, control, hint, validation message, action group.
+- Collection: title, description, search/filter toolbar, result summary, data region, pagination, empty/error state.
+- Detail: title, metadata, grouped fields, related content, action region.
 
-Form surface
-- Anatomy: title, instructions, field groups, help, validation summary, actions.
-- Variants: single-column, two-column, compact, read-only.
-- States: pristine, dirty, submitting, invalid, success, error, disabled.
-- Usage: group related fields; validate near fields and summarize when needed.
-- Anti-patterns: unexplained required fields, premature errors, destructive reset as primary action.
-- Accessibility: visible labels, fieldset and legend for groups, error associations, complete keyboard operation.
+Variants:
+- Density: comfortable, compact.
+- Layout: single-column, split-column, stacked-mobile.
+- Emphasis: neutral, accent, status-specific.
+- Content: short, long, empty, error, loading.
 
-Feedback surface
-- Anatomy: status indicator, message, optional detail, recovery action.
-- Variants: inline, banner, toast, empty state, skeleton.
-- States: informative, loading, success, caution, error, dismissed.
-- Usage: explain what happened, meaning, and next safe action.
-- Anti-patterns: blame-oriented copy, vague errors, flashing alerts, color-only status.
-- Accessibility: appropriate status or alert semantics, text alternatives, reduced motion, persistent critical errors.
+States:
+- Ready: complete content and available actions.
+- Loading: stable placeholders with announced progress.
+- Empty: explain absence and provide the next useful action.
+- Error: identify scope, preserve context, provide retry or recovery.
+- Disabled: explain unavailable action when relevant.
+- Success: confirm completion without unnecessary interruption.
+
+Usage:
+- Establish hierarchy before controls.
+- Place instructions beside the task.
+- Group related information and keep actions near affected content.
+- Use progressive disclosure for optional detail.
+- Preserve context during filtering, pagination, dialogs, and validation.
+
+Anti-patterns:
+- Ambiguous labels such as “Submit” when a specific action is available.
+- Multiple competing primary actions.
+- Dense layouts without grouping or whitespace.
+- Placeholder text as the only instruction.
+- Infinite scrolling without position or recovery.
+- Status communicated only by color.
+- Motion that blocks reading or cannot be paused.
+- Hidden errors, disappearing feedback, or irreversible actions without confirmation.
+
+Accessibility:
+- Use semantic landmarks and one clear page heading.
+- Maintain heading order and readable line length.
+- Associate labels, hints, errors, table headers, and status messages programmatically.
+- Support keyboard, pointer, touch, zoom, forced colors, and reduced motion.
+- Keep focus visible and preserve focus context after updates.
+- Give every actionable icon an accessible name and every meaningful image a text alternative.
