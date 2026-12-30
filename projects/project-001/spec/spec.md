@@ -1,23 +1,32 @@
-Product: Generic product experience
-Date: 2026-12-29
+Product: generic reusable interface
+Date: 2026-12-30
 Project: project-001
 
 Surfaces:
-- Workspace: header, navigation, summary, filters, records, pagination.
-- Detail: title, metadata, description, activity, actions.
-- Overlay: dialog, confirmation, contextual feedback.
-- Empty: explanation, recovery action, optional creation action.
+- Application shell: header, navigation, content, footer.
+- Collection: title, search, filters, results, pagination.
+- Detail: title, metadata, grouped fields, actions.
+- Feedback: loading, empty, validation, success, and error messaging.
 
 Sections:
-- Header: “Overview”, “Create item”.
-- Summary: “12 items”, “3 require attention”, “Updated today”.
-- Records: “Name”, “Status”, “Updated”, “Actions”.
-- Empty state: “No items match your filters.”, “Clear filters”.
-- Detail: “Item details”, “In progress”, “Updated today”.
-- Footer: “Showing 1–10 of 12”.
+1. Header: product label, page title, primary action.
+2. Navigation: current location and available destinations.
+3. Content: task controls, results, details, and related actions.
+4. Footer: supporting links and status information.
+
+Real content examples:
+- Title: “Items”
+- Description: “Review and manage available items.”
+- Search label: “Search items”
+- Filter label: “Status”
+- Options: “All”, “Active”, “Archived”
+- Primary action: “Add item”
+- Columns: “Name”, “Status”, “Updated”, “Actions”
+- Empty message: “No items match these filters.”
+- Error message: “Items could not be loaded. Try again.”
+- Success message: “Item archived.”
 
 Content rules:
-- Use concise sentence-case labels.
-- Use neutral examples such as “Quarterly review” and “In progress”.
-- Pair destructive actions with confirmation.
-- Do not rely on color alone for meaning.
+- Use sentence case, specific labels, concise helper text, and actionable errors.
+- Preserve entered values after recoverable errors.
+- Never use color as the only status signal.
