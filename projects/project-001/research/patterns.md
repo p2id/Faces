@@ -1,36 +1,66 @@
-PATTERNS
-Project: project-001
-Date: 2026-12-29
-Cycle: 2026-12-29
+A — Pattern inventory
+Date: 2026-12-30 | Project ID: project-001 | Cycle lock: 2026-12-30
 
-Dominant patterns: Clear hierarchy, persistent navigation, grouped cards, concise status labels, direct primary actions.
-Emerging patterns: Progressive disclosure, contextual filtering, persistent search state, responsive data lists, reduced-motion support.
-Deprecated patterns: Decorative gradients, hidden critical actions, stacked modal flows, low-contrast labels, hover-only controls.
-Outlier patterns: Editorial spacing with oversized section titles and compact detail controls; suitable for overview states when density remains manageable.
+Dominant patterns:
+- Clear hierarchy with stable navigation, primary content, contextual actions, and explicit status.
+- Modular surfaces using cards, tables, tabs, filters, summaries, and empty states.
+- Progressive disclosure for advanced controls and secondary detail.
+- Tokenized spacing, color, radius, elevation, typography, and focus behavior.
 
-Visual DNA: Neutral canvas, one controlled accent, thin borders, moderate radii, restrained elevation, semantic status colors.
-Interactional DNA: Stable navigation, visible state, reversible actions, inline validation, progressive disclosure, keyboard-complete controls.
-Accessibility DNA: Strong contrast, visible focus, semantic landmarks, text-plus-color status, 44px minimum targets, logical reading order, reduced motion.
-Responsive DNA: Mobile-first stacking, fluid type, two-column wide layouts, one-column narrow layouts, scrollable data regions, preserved action priority, no essential hover behavior.
+Emerging patterns:
+- Command-style search and filtering.
+- Adjustable density, column visibility, and content prioritization.
+- Inline validation, reversible actions, and preserved filter context.
+- Responsive panels that become ordered mobile sections.
+- Motion used for state feedback and spatial continuity.
 
-Candidate domains:
-1. Resource catalog — Browse, filter, compare, and organize structured reference materials.
-2. Operations overview — Review schedules, capacity, status, and exceptions in one workspace.
-3. Asset register — Maintain equipment records, conditions, classifications, and history.
-4. Energy insights — Compare usage periods, targets, trends, and alerts.
-5. Inventory planner — Review quantities, thresholds, priorities, and locations.
-6. Document workspace — Search, preview, classify, and organize reference files.
+Deprecated patterns:
+- Decorative gradients without semantic purpose.
+- Nested modal stacks and hidden navigation.
+- Dense full-width tables without prioritization.
+- Color-only status indicators.
+- Auto-advancing or looping animation.
 
-Weighted scoring: Weights = clarity 25%, reuse 20%, responsive fit 20%, accessibility 15%, distinctiveness 10%, neutrality 10%. Scores are 1–5.
-Domain                  Clarity Reuse Responsive Access Distinct Neutral Total
-Resource catalog         5       5     5          5      3         5       4.70
-Operations overview      5       4     5          4      4         4       4.45
-Asset register           4       5     4          5      3         5       4.35
-Energy insights          4       4     4          4      5         4       4.10
-Inventory planner        4       4     5          4      3         4       4.05
-Document workspace       5       4     4          5      3         5       4.35
+Outlier patterns:
+- Persistent split-view inspection.
+- Keyboard-first command access.
+- Timeline or activity views as secondary representations.
+- Configurable density and column visibility.
 
-Selected domain: Resource catalog.
-Selected-domain rationale: Highest balanced score, broadest reusable information structure, and strong support for browsing, filtering, comparison, and organization.
-Cycle lock: Keep the selected domain, navigation model, semantic color roles, accessibility baseline, and responsive rules fixed for this cycle.
-Fallback rule: If evidence weakens the browsing model, use Document workspace while retaining the same visual, interactional, accessibility, and responsive DNA.
+Visual DNA:
+- Neutral foundation, one restrained accent, high-contrast text, quiet borders, moderate radius, low elevation, consistent icon geometry, semantic status colors.
+
+Interactional DNA:
+- One primary action per surface; predictable navigation; immediate feedback; undo where practical; keyboard support for navigation, search, selection, and dismissal.
+
+Accessibility DNA:
+- WCAG-aligned contrast; visible focus; logical reading order; semantic labels; minimum 44px targets; non-color status cues; adjacent error text; reduced-motion support.
+
+Responsive DNA:
+- Wide: persistent navigation and multi-column content.
+- Medium: condensed navigation and two-column priority layout.
+- Narrow: stacked content, drawer or bottom navigation, compressed controls, and horizontal overflow only for essential structured data.
+
+Candidate product domains:
+1. Analytics workspace — Reviews trends, metrics, filters, comparisons, and prioritized status.
+2. Document workspace — Browses, organizes, inspects, and revises structured content.
+3. Inventory catalog — Searches and compares items, attributes, availability, and lifecycle state.
+4. Scheduling board — Views and adjusts planned items across time-based layouts.
+5. Configuration console — Manages settings, validation, permissions, and operational state.
+
+Weighted scoring matrix:
+Criteria: Reusability 25%, information clarity 25%, responsive fit 20%, interaction depth 15%, visual neutrality 15%.
+Analytics workspace: 5, 5, 4, 5, 4 = 4.65
+Document workspace: 5, 4, 5, 4, 5 = 4.60
+Inventory catalog: 4, 5, 4, 4, 5 = 4.40
+Configuration console: 4, 4, 4, 4, 5 = 4.20
+Scheduling board: 4, 4, 3, 5, 4 = 3.95
+
+Selected domain rationale:
+Analytics workspace provides the broadest reusable test of hierarchy, dense information, filtering, responsive restructuring, accessibility states, and purposeful motion without imposing a specialized visual language.
+
+Cycle lock:
+Use Analytics workspace as the reference domain for this cycle. Preserve the extracted DNA, scoring assumptions, and responsive model unless evidence shows a fundamental usability conflict.
+
+Fallback rule:
+If the selected domain fails clear responsive behavior or accessible information hierarchy, use Document workspace while preserving the extracted DNA.
