@@ -1,5 +1,9 @@
-EVIDENCE
-Project: project-001
-Date: 2026-12-29
-
-No product-specific research or behavioral dataset was supplied. The direction uses established reusable interface principles: hierarchy, scanability, semantic feedback, progressive disclosure, keyboard access, visible focus, and resilient responsive structure. Resource catalog scored highest at 4.70/5 because it supports varied content structures without requiring specialized visual language. Primary risks are excessive metadata, color-only status, dense narrow-screen data, unclear empty states, and hidden filter state. Validation priorities are task discoverability, filter comprehension, content density, focus visibility, action priority on narrow screens, and reduced-motion behavior.
+B — Evidence summary
+- Stable navigation, clear hierarchy, semantic status treatment, and progressive disclosure support comprehension across generic product experiences.
+- Dense information performs better when grouped by priority with visible filtering, sorting, and density controls.
+- Responsive quality improves when desktop layouts are transformed into ordered mobile priorities rather than proportionally scaled.
+- Accessibility evidence supports persistent focus visibility, sufficient contrast, logical reading order, adequate target sizes, and non-color status cues.
+- Purposeful motion is most effective for state change, completion feedback, and spatial continuity; ornamental motion increases distraction.
+- Neutral foundations with one restrained accent improve reuse, theming, and content emphasis.
+- Analytics workspace is selected because it exercises the widest range of reusable patterns without requiring specialized domain assumptions.
+- Confidence is high for hierarchy, accessibility, responsive, and motion principles; medium for exact density, radius, and accent values pending visual validation.
