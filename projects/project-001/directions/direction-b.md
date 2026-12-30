@@ -1,6 +1,6 @@
-Positioning: Structured clarity that makes each catalog item understandable before interaction.
-Palette rationale: Soft neutral surface, dark ink tones, one teal accent, and pale semantic tints support reading and comparison.
-Type rationale: Neutral sans-serif with moderate display scale, controlled line length, clear metadata contrast, and generous body spacing.
-Layout rules: Wide content column with optional index, summary before grouped lists, preview beside results on wide screens, stacked preview on narrow screens.
-Motion intent: Gentle reveal for previews and inline expansion; no looping motion; preserve focus and clearly expose state changes.
-Avoided traps: Oversized hero regions, carousel dependence, ambiguous icon-only controls, excessive introductory copy, hidden preview context.
+Positioning: Spacious editorial workspace that turns complex information into a readable sequence.
+Palette rationale: Soft ivory or light-gray base, deep ink text, restrained green-blue accent, and quiet semantic tones support prolonged reading.
+Type rationale: Humanist sans-serif or neutral grotesk with generous line height, clear weight contrast, and restrained display sizing.
+Layout rules: Narrow reading measure for explanatory content; modular sections; asymmetric emphasis blocks; persistent context rail on wide layouts; single-column priority stack on narrow layouts.
+Motion intent: Gentle reveals, anchor-preserving transitions, and clear expansion states without looping or attention-seeking movement.
+Avoided traps: Excessive whitespace, ornamental cards, long unbroken text, weak heading structure, hover-only meaning, and fragile horizontal layouts.
