@@ -1,15 +1,14 @@
 Budgets:
-- First contentful paint: <=1.5s.
-- Largest contentful paint: <=2.5s.
-- Interaction to next paint: <=200ms.
-- Cumulative layout shift: <=0.1.
-- Initial JavaScript: <=170KB compressed.
-- Initial CSS: <=50KB compressed.
-- Initial transfer: <=500KB compressed, excluding optional media.
-- Critical image: <=150KB each.
-- No blocking optional resources on the critical path.
-- Reserve media and dynamic-region space.
-- Defer offscreen media and noncritical modules.
-- Paginate or virtualize lists over 100 visible records.
-- Render loading, empty, and error states without layout jumps.
-- Test on low-end mobile hardware and throttled networks.
+- Critical CSS: ≤50 KB compressed.
+- Initial JavaScript: ≤170 KB compressed.
+- Route JavaScript: ≤100 KB compressed.
+- Fonts: ≤100 KB compressed; maximum two families and three weights.
+- Largest Contentful Paint: ≤2.5s on a representative mobile connection.
+- First Contentful Paint: ≤1.8s.
+- Interaction to Next Paint: ≤200ms for common actions.
+- Cumulative Layout Shift: ≤0.1.
+- Initial image payload: ≤250 KB using responsive modern formats.
+- Reserve dimensions for deferred content and media.
+- Paginate or virtualize large collections; render only visible rows when practical.
+- Prefer transform and opacity animation; avoid repeated layout measurement.
+- Defer noncritical content until idle.
