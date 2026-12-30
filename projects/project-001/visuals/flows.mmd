@@ -1,15 +1,19 @@
-graph TD
-A[Entry]-->B[Overview]
-B-->C[Inspect content]
-C-->D{Input complete?}
-D--No-->E[Show field guidance]
-E-->C
-D--Yes-->F[Review summary]
-F-->G{Confirm?}
-G--No-->C
-G--Yes-->H[Completion state]
-H-->I[Next relevant action]
-B-->J[Empty state]
-J-->K[Guided first action]
-C-->L[Error notice]
-L-->C
+# Interaction flows
+
+Date: 2026-12-30
+Project: project-001
+
+```mermaid
+flowchart TD
+  A[Open experience] --> B[View overview]
+  B --> C{Select area}
+  C -->|Available| D[View detail]
+  C -->|Unavailable| E[Show empty state]
+  D --> F{Submit input}
+  F -->|Valid| G[Show confirmation]
+  F -->|Invalid| H[Show inline guidance]
+  H --> F
+  G --> I[Return to overview]
+```
+
+Rules: preserve context, expose one clear primary action, place guidance beside the affected control, and provide reversible recovery. Scope excludes backend behavior and identity assumptions.
