@@ -1,12 +1,23 @@
-<section aria-label="Generic interface specimens">
-<header class="topbar"><strong>Product overview</strong><nav aria-label="Primary"><a href="#overview">Overview</a><a href="#details">Details</a><button type="button">Primary action</button></nav></header>
-<main id="overview"><h1>Clear product experience</h1><p>Use concise content, visible status, and predictable actions.</p>
-<section class="grid"><article><h2>Summary</h2><p>Key information appears first.</p><button type="button">View details</button></article><article><h2>Next step</h2><label for="sample">Input label</label><input id="sample" aria-describedby="hint" placeholder="Enter a value"><small id="hint">Supporting guidance appears before submission.</small><button type="button">Continue</button></article></section></main>
-</section>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Generic product specimens</title>
 <style>
-:root{--canvas:#f7f8fa;--surface:#fff;--text:#27313b;--muted:#66727f;--action:#2368d1;--space:16px}
-*{box-sizing:border-box}body{margin:0;background:var(--canvas);color:var(--text);font:16px/1.5 system-ui,sans-serif}
-.topbar,main{max-width:1120px;margin:auto;padding:var(--space)}.topbar{display:flex;justify-content:space-between;gap:var(--space);background:var(--surface)}
-nav{display:flex;gap:12px;align-items:center}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:var(--space)}
-article{background:var(--surface);padding:24px;border:1px solid #d7dce2;border-radius:8px}button{background:var(--action);color:#fff;border:0;border-radius:6px;padding:10px 16px}input{display:block;width:100%;padding:10px;margin:6px 0 4px;border:1px solid #9da8b3;border-radius:6px}small{color:var(--muted);display:block}@media(max-width:640px){.topbar{display:block}nav{margin-top:12px;flex-wrap:wrap}.grid{grid-template-columns:1fr}}
+:root{--canvas:#f6f7f9;--surface:#fff;--text:#20252b;--muted:#66717f;--accent:#2266cc;--error:#b42318}
+body{margin:0;padding:24px;background:var(--canvas);color:var(--text);font:16px/1.5 system-ui,sans-serif}
+main{max-width:760px;margin:auto}section{background:var(--surface);border:1px solid #c9ced6;border-radius:8px;padding:20px;margin:16px 0}
+label{display:block;font-weight:600;margin-bottom:6px}input,button{font:inherit;border-radius:6px;padding:10px 12px}input{width:calc(100% - 26px);border:1px solid #8b949e}input:focus{outline:3px solid #b9d0f5;border-color:var(--accent)}button{border:0;background:var(--accent);color:#fff;cursor:pointer}.muted{color:var(--muted)}.error{color:var(--error)}
 </style>
+</head>
+<body>
+<main>
+<h1>Overview</h1>
+<p class="muted">A reusable specimen set for a neutral product experience.</p>
+<section aria-labelledby="action"><h2 id="action">Primary action</h2><button type="button">Continue</button></section>
+<section aria-labelledby="field"><h2 id="field">Validated field</h2><label for="value">Value</label><input id="value" aria-describedby="value-error" aria-invalid="true"><p id="value-error" class="error">Enter a valid value.</p></section>
+<section aria-labelledby="empty"><h2 id="empty">Empty state</h2><p>No items are available.</p><button type="button">Add item</button></section>
+</main>
+</body>
+</html>
