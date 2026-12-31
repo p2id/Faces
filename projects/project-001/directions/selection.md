@@ -1,4 +1,4 @@
-Selected direction: A
-Rationale: Direction A best balances neutrality, scanability, responsive adaptability, accessibility, and cross-domain reuse without forcing an editorial or highly operational aesthetic.
-Secondary guidance: Use Direction B’s reading measure for explanatory areas and Direction C’s density controls for tables or lists.
-Lock: Use Direction A as the visual baseline for project-001 on 2026-12-30. Reconsider only when evidence contradicts hierarchy, accessibility, or responsive assumptions.
+Selected direction: Direction A
+Rationale: It best expresses the locked DNA through calm hierarchy, accessible state visibility, responsive priority order, and broad reuse across planning, monitoring, and review surfaces.
+Secondary fit: Direction B suits detail-heavy review; Direction C suits density-focused scanning.
+Decision constraints: Retain Direction A’s neutral palette, semantic accent, visible focus, minimum target sizing, reduced-motion behavior, and stacked narrow-layout rule.
