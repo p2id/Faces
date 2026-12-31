@@ -3,28 +3,33 @@ color:
     canvas: "#FFFFFF"
     surface: "#F7F8FA"
     raised: "#FFFFFF"
-    inverse: "#18202A"
+    inverse: "#17202A"
   text:
-    primary: "#18202A"
-    secondary: "#536171"
+    primary: "#17202A"
+    secondary: "#52606D"
     muted: "#697586"
     inverse: "#FFFFFF"
-    link: "#145DB8"
-    onAccent: "#FFFFFF"
+    link: "#155EEF"
   border:
-    default: "#D5DAE1"
-    strong: "#9AA5B1"
-    focus: "#145DB8"
+    default: "#D0D5DD"
+    strong: "#98A2B3"
+    subtle: "#EAECF0"
+  action:
+    default: "#155EEF"
+    hover: "#004EEB"
+    pressed: "#003AB7"
+    onAction: "#FFFFFF"
+  state:
+    focus: "#155EEF"
+    success: "#067647"
+    successSurface: "#ECFDF3"
+    warning: "#B54708"
+    warningSurface: "#FFFAEB"
     error: "#B42318"
-  accent:
-    default: "#145DB8"
-    hover: "#0D4A96"
-    subtle: "#E8F1FC"
-  status:
-    info: "#145DB8"
-    success: "#16794A"
-    warning: "#9A6700"
-    error: "#B42318"
+    errorSurface: "#FEF3F2"
+    info: "#175CD3"
+    infoSurface: "#EFF8FF"
+    disabled: "#98A2B3"
 typography:
   fontFamily:
     sans: "system-ui, sans-serif"
@@ -33,18 +38,18 @@ typography:
     xs: "0.75rem"
     sm: "0.875rem"
     md: "1rem"
-    lg: "1.25rem"
+    lg: "1.125rem"
     xl: "1.5rem"
-    display: "2rem"
+    2xl: "2rem"
+  lineHeight:
+    tight: "1.2"
+    normal: "1.5"
+    relaxed: "1.7"
   weight:
     regular: 400
     medium: 500
     semibold: 600
     bold: 700
-  lineHeight:
-    tight: 1.2
-    normal: 1.5
-    relaxed: 1.65
 spacing:
   "0": "0"
   "1": "0.25rem"
@@ -66,32 +71,35 @@ border:
   thick: "2px"
 shadow:
   none: "none"
-  sm: "0 1px 2px rgba(24,32,42,0.08)"
-  md: "0 4px 12px rgba(24,32,42,0.12)"
-  lg: "0 12px 32px rgba(24,32,42,0.16)"
+  sm: "0 1px 2px rgb(16 24 40 / 0.06)"
+  md: "0 4px 12px rgb(16 24 40 / 0.10)"
+  lg: "0 12px 32px rgb(16 24 40 / 0.14)"
 opacity:
   disabled: 0.5
   muted: 0.7
   overlay: 0.6
 motion:
   duration:
-    fast: "100ms"
+    instant: "0ms"
+    fast: "120ms"
     normal: "200ms"
     slow: "300ms"
   easing:
-    standard: "cubic-bezier(0.2,0,0,1)"
-    exit: "cubic-bezier(0.4,0,1,1)"
+    standard: "cubic-bezier(0.2, 0, 0, 1)"
+    emphasized: "cubic-bezier(0.2, 0, 0, 1)"
   reduced: "0ms"
 layout:
-  contentMax: "75rem"
-  textMax: "45rem"
-  pagePadding: "{spacing.4}"
-  gap: "{spacing.6}"
+  contentMax: "1200px"
+  readingMax: "720px"
+  gutter: "{spacing.4}"
+  sectionGap: "{spacing.8}"
 size:
   controlHeight: "2.75rem"
-  icon: "1.25rem"
+  compactControlHeight: "2.25rem"
   touchTarget: "2.75rem"
-  focusRing: "0.125rem"
+  iconSm: "1rem"
+  iconMd: "1.25rem"
+  iconLg: "1.5rem"
 zIndex:
   base: 0
   sticky: 10
@@ -100,9 +108,10 @@ zIndex:
   dialog: 40
   toast: 50
 state:
-  focusRing: "0 0 0 {size.focusRing} {color.border.focus}"
+  focusRingWidth: "{border.thick}"
+  focusRingOffset: "{spacing.1}"
   disabledOpacity: "{opacity.disabled}"
-  hoverSurface: "{color.accent.subtle}"
-  errorText: "{color.status.error}"
-  successText: "{color.status.success}"
+  hoverTransition: "{motion.duration.fast}"
   loadingOpacity: "{opacity.muted}"
+  errorBorder: "{color.state.error}"
+  successBorder: "{color.state.success}"
