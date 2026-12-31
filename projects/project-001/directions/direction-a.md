@@ -1,6 +1,6 @@
-Positioning: Calm, precise information workspace optimized for scanning and confident decisions.
-Palette rationale: Warm-neutral canvas, graphite text, muted blue accent, and low-saturation semantic tones provide trust and restrained emphasis.
-Type rationale: Neutral sans-serif, strong numerals, compact headings, 1.45–1.6 body line height, and tabular figures for comparison.
-Layout rules: Persistent navigation; 12-column wide layout; summary row above primary content; 24px outer spacing; 16px surface spacing; one dominant action per view.
-Motion intent: Short fades and positional transitions for filtering, loading, selection, and panel changes; fully respect reduced motion.
-Avoided traps: Overfilled dashboards, excessive accent use, ambiguous icon-only controls, hidden filters, decorative animation, and color-only alerts.
+Positioning: Calm operational clarity for structured planning and fast prioritization.
+Palette rationale: Warm off-white canvas, white surfaces, charcoal text, slate secondary text, and restrained blue accent separate structure from action.
+Type rationale: Neutral sans serif with strong tabular numerals, clear x-height, and three compact weights for hierarchy.
+Layout rules: Persistent slim navigation; summary strip first; two-column wide layout; primary list left and contextual detail right; stack by priority below medium width; keep primary action visible.
+Motion intent: Short fades and 120–180ms positional transitions for state confirmation; honor reduced motion and avoid attention-seeking movement.
+Avoided traps: Decorative gradients, hidden filters, color-only states, oversized navigation, modal-first editing, and dense ungrouped tables.
