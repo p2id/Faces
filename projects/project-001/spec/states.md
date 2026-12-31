@@ -1,28 +1,32 @@
 Component inventory and states:
-- Application shell: default, loading, offline, error, reduced-navigation.
-- Header: default, compact, scrolled, disabled-action.
-- Navigation: default, active, hover, focus-visible, pressed, expanded, collapsed, disabled.
-- Button: default, hover, focus-visible, pressed, loading, disabled, destructive, success.
-- Icon button: default, hover, focus-visible, pressed, loading, disabled, selected.
-- Text input: empty, filled, hover, focus, focus-visible, disabled, read-only, invalid, valid, loading.
-- Select: closed, open, hover, focus-visible, disabled, invalid, loading, no-options.
-- Checkbox: unchecked, checked, indeterminate, hover, focus-visible, disabled, invalid.
-- Radio group: unselected, selected, hover, focus-visible, disabled, invalid.
-- Tabs: inactive, active, hover, focus-visible, disabled, loading.
-- Filter chip: inactive, selected, hover, focus-visible, removable, disabled.
-- Card: default, hover, focus-visible, selected, disabled, loading.
-- Table: default, loading, populated, empty, error, row-hover, row-selected, responsive.
-- Pagination: default, current, hover, focus-visible, disabled, compact.
-- Dialog: closed, opening, open, submitting, validation-error, success, closing.
-- Toast: info, success, warning, error, dismissing.
-- Tooltip: hidden, visible, delayed, suppressed-on-touch.
-- Inline message: info, success, warning, error.
-- Skeleton: loading, loaded, error.
-- Empty state: default, filtered, restricted, error.
-- Progress indicator: determinate, indeterminate, paused, complete, error.
+- App shell: default, loading, offline, constrained, mobile, error
+- Header: default, scrolled, compact, disabled-action, loading
+- Navigation: expanded, collapsed, current, hover, focus-visible, disabled, loading
+- Button: default, hover, focus-visible, pressed, disabled, loading, success, error
+- Icon button: default, hover, focus-visible, pressed, disabled, loading
+- Text input: empty, filled, hover, focus-visible, disabled, read-only, invalid, valid, loading
+- Textarea: empty, filled, hover, focus-visible, disabled, read-only, invalid, valid
+- Select: closed, open, hover, focus-visible, disabled, invalid, loading
+- Checkbox: unchecked, checked, indeterminate, hover, focus-visible, disabled, invalid
+- Radio: unselected, selected, hover, focus-visible, disabled, invalid
+- Switch: off, on, hover, focus-visible, disabled, loading
+- Tabs: inactive, active, hover, focus-visible, disabled, loading
+- Accordion: collapsed, expanded, hover, focus-visible, disabled
+- Card: default, hover, focus-visible, selected, disabled, loading
+- List/table: loading, populated, empty, filtered-empty, error, selected-row, sortable
+- Pagination: default, current-page, hover, focus-visible, disabled, loading
+- Dialog: closed, opening, open, submitting, validation-error, success, closing
+- Alert/toast: info, success, warning, error, dismissing
+- Tooltip: hidden, visible, delayed, dismissed
+- Skeleton: loading, resolved, error
+- Progress: not-started, active, paused, complete, error
+- Empty state: default, filtered, action-focused
+- Error state: recoverable, blocking, retrying, resolved
 
-Universal rules:
-- Focus-visible uses a 2px high-contrast outline.
-- Disabled controls are non-interactive and remain readable.
-- Loading preserves layout and announces status.
-- Errors identify scope and provide recovery guidance.
+Rules:
+- Focus-visible is persistent and high contrast.
+- Disabled controls remain perceivable and non-interactive.
+- Loading preserves layout and indicates completion.
+- Errors identify the affected region and provide recovery.
+- Success is announced and remains visible long enough to understand.
+- Consequential actions require explicit confirmation.
