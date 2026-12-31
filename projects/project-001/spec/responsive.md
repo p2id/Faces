@@ -6,14 +6,13 @@ Breakpoints:
 - xl: 1280px and above
 
 Rules:
-- Use a 4px spacing base and 16px minimum page padding.
-- xs: single column, collapsed navigation, stacked actions, labeled cards or horizontal-scroll tables.
-- sm: single column with two-up fields only where labels remain clear.
-- md: optional two-column detail and form layouts; navigation may remain expanded.
-- lg: centered content up to 1200px with optional side navigation.
-- xl: preserve readable line length; cap text regions at 720px.
-- Keep interactive targets at least 44×44px at all widths.
-- Reflow instead of scaling text; retain at least 16px body text.
-- Dialogs use inset full-width panels below md and constrained panels at md+.
-- Replace hover-only behavior with focus and touch equivalents.
-- Support reflow at 320px CSS width and 200% zoom.
+- Use fluid content with minimum 16px inline padding.
+- xs–sm: single column, collapsed navigation, stacked actions, full-width controls.
+- md: permit two columns; each remains at least 280px wide.
+- lg–xl: show persistent navigation when space permits; cap reading width at 720px and application content at 1200px.
+- Below md, tables scroll horizontally or become prioritized stacked rows.
+- Below sm, dialogs use near-full width; from md, use a capped width.
+- Wrap toolbars before controls become unusable; preserve action order.
+- Keep typography at accessible minimums and support 200% zoom.
+- Touch-oriented layouts use targets of at least 44×44px.
+- Preserve labels, focus, validation, and essential content at every width.
