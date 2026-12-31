@@ -1,20 +1,23 @@
 # Token map
 
-Date: 2026-12-30
-Project: project-001
+Date: 2026-12-31
+Stable project id: project-001
 
-| Layer | Token | Value | Purpose |
+| Group | Token | Value | Purpose |
 |---|---|---|---|
-| Color | `surface` | `#FFFFFF` | Content surfaces |
-| Color | `canvas` | `#F7F8FA` | Page background |
-| Color | `text` | `#27313B` | Primary text |
-| Color | `muted` | `#66727F` | Secondary text |
-| Color | `action` | `#2368D1` | Primary action |
-| Color | `danger` | `#B42318` | Error indication |
-| Space | `space.1–6` | `4,8,12,16,24,32px` | Layout rhythm |
-| Type | `body` | `16/24px` | Reading text |
-| Type | `heading` | `28/36px` | Section emphasis |
-| Shape | `radius.sm/md/lg` | `4/8/12px` | Component geometry |
-| Motion | `duration.standard` | `160ms` | State transition |
+| Color | `canvas` | `#F6F7F9` | Page background |
+| Color | `surface` | `#FFFFFF` | Panels and cards |
+| Color | `text` | `#20252B` | Primary text |
+| Color | `muted` | `#66717F` | Supporting text |
+| Color | `accent` | `#2266CC` | Primary action and focus |
+| Color | `error` | `#B42318` | Validation feedback |
+| Space | `1–6` | `4,8,12,16,24,32px` | Layout rhythm |
+| Type | `body` | `16/24px` | Default text |
+| Type | `heading` | `28/36px` | Page heading |
+| Shape | `control` | `6px` | Controls |
+| Shape | `panel` | `8px` | Panels |
+| Motion | `standard` | `160ms ease-out` | Nonessential transitions |
 
-Rationale: semantic tokens expose reusable intent, reduce visual drift, and make contrast, spacing, and state decisions auditable.
+Representation rationale: semantic tokens support reuse, theme changes, review, and consistent implementation without binding to a specific product.
+
+Quality gates: semantic names; normal-text contrast target 4.5:1; large-text contrast target 3:1; scale-based spacing; no unreviewed raw values.
