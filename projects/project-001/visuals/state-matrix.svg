@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 360" role="img" aria-label="Generic component state matrix">
-<rect width="900" height="360" fill="#FFF"/>
-<g font-family="Arial" font-size="16" fill="#27313B">
-<text x="30" y="34" font-weight="bold">Component state coverage</text>
-<text x="30" y="82">Component</text><text x="230" y="82">Default</text><text x="370" y="82">Focus</text><text x="510" y="82">Loading</text><text x="650" y="82">Error</text><text x="790" y="82">Empty</text>
-<text x="30" y="132">Navigation</text><text x="230" y="132">✓</text><text x="370" y="132">✓</text><text x="510" y="132">—</text><text x="650" y="132">—</text><text x="790" y="132">—</text>
-<text x="30" y="182">Input</text><text x="230" y="182">✓</text><text x="370" y="182">✓</text><text x="510" y="182">✓</text><text x="650" y="182">✓</text><text x="790" y="182">✓</text>
-<text x="30" y="232">Card</text><text x="230" y="232">✓</text><text x="370" y="232">✓</text><text x="510" y="232">✓</text><text x="650" y="232">✓</text><text x="790" y="232">✓</text>
-<text x="30" y="282">Action</text><text x="230" y="282">✓</text><text x="370" y="282">✓</text><text x="510" y="282">✓</text><text x="650" y="282">✓</text><text x="790" y="282">—</text>
-</g>
-<path d="M24 54H876M24 96H876M24 146H876M24 196H876M24 246H876M24 296H876" stroke="#D7DCE2"/>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-label="Component state matrix">
+<title>Component state matrix</title>
+<rect width="900" height="430" fill="#fff"/>
+<g font-family="Arial,sans-serif" font-size="16" fill="#20252b">
+<rect x="24" y="24" width="852" height="52" fill="#e9edf2"/>
+<text x="48" y="57">Component</text><text x="250" y="57">Default</text><text x="410" y="57">Focus</text><text x="570" y="57">Error</text><text x="730" y="57">Disabled</text>
+<g stroke="#c9ced6" fill="none"><path d="M24 24v360M230 24v360M390 24v360M550 24v360M710 24v360M876 24V384M24 76h852M24 152h852M24 228h852M24 304h852M24 384h852"/></g>
+<text x="48" y="122">Field</text><text x="250" y="122">Empty</text><text x="410" y="122">Visible ring</text><text x="570" y="122">Message below</text><text x="730" y="122">Muted surface</text>
+<text x="48" y="198">Action</text><text x="250" y="198">Accent fill</text><text x="410" y="198">Visible ring</text><text x="570" y="198">No change</text><text x="730" y="198">Reduced contrast</text>
+<text x="48" y="274">Panel</text><text x="250" y="274">Content shown</text><text x="410" y="274">Outline</text><text x="570" y="274">Inline alert</text><text x="730" y="274">Unavailable</text>
+<text x="48" y="350">Loading</text><text x="250" y="350">Placeholder</text><text x="410" y="350">Placeholder</text><text x="570" y="350">Retry option</text><text x="730" y="350">Not applicable</text>
+</g></svg>
