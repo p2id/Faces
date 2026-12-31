@@ -1,66 +1,64 @@
-A — Pattern inventory
-Date: 2026-12-30 | Project ID: project-001 | Cycle lock: 2026-12-30
+Date: 2026-12-31
+Project: project-001
 
-Dominant patterns:
-- Clear hierarchy with stable navigation, primary content, contextual actions, and explicit status.
-- Modular surfaces using cards, tables, tabs, filters, summaries, and empty states.
-- Progressive disclosure for advanced controls and secondary detail.
-- Tokenized spacing, color, radius, elevation, typography, and focus behavior.
+DOMINANT PATTERNS
+- Clear hierarchy: concise title, primary status, supporting detail, next action.
+- Modular surfaces: cards, grouped rows, compact filters, persistent context.
+- Calm utility: neutral canvas, restrained accent, high information density.
+- Progressive disclosure: summary first, detail on demand.
+- State visibility: loading, empty, success, warning, and error states are explicit.
 
-Emerging patterns:
-- Command-style search and filtering.
-- Adjustable density, column visibility, and content prioritization.
-- Inline validation, reversible actions, and preserved filter context.
-- Responsive panels that become ordered mobile sections.
-- Motion used for state feedback and spatial continuity.
+EMERGING PATTERNS
+- Inline refinement instead of modal-heavy editing.
+- Adaptive density controls for compact and comfortable views.
+- Contextual summaries with visible source timestamps.
+- Tokenized status colors paired with text and icons.
+- Responsive split views that collapse into ordered panels.
 
-Deprecated patterns:
+DEPRECATED PATTERNS
 - Decorative gradients without semantic purpose.
-- Nested modal stacks and hidden navigation.
-- Dense full-width tables without prioritization.
-- Color-only status indicators.
-- Auto-advancing or looping animation.
+- Hidden navigation and ambiguous icon-only actions.
+- Dense tables without grouping or row emphasis.
+- Motion used for attention rather than orientation.
+- Color-only status communication.
 
-Outlier patterns:
-- Persistent split-view inspection.
-- Keyboard-first command access.
-- Timeline or activity views as secondary representations.
-- Configurable density and column visibility.
+OUTLIER PATTERNS
+- Monochrome interfaces with one high-contrast operational accent.
+- Edge-to-edge detail panels for focused review.
+- Command-like search paired with direct result actions.
+- Deliberate use of oversized numerical summaries in otherwise compact layouts.
 
-Visual DNA:
-- Neutral foundation, one restrained accent, high-contrast text, quiet borders, moderate radius, low elevation, consistent icon geometry, semantic status colors.
+EXTRACTED DNA
+- Visual: soft neutral canvas, crisp surfaces, 1px separators, medium corner radius, one functional accent, strong contrast.
+- Interactional: predictable focus order, immediate feedback, reversible actions, inline controls, persistent navigation context.
+- Accessibility: semantic headings, minimum 44px targets, visible keyboard focus, text-plus-icon status, contrast at or above WCAG AA, reduced-motion support.
+- Responsive: three density tiers; wide layouts use two columns, medium layouts use stacked priority groups, narrow layouts preserve primary action and collapse secondary detail.
 
-Interactional DNA:
-- One primary action per surface; predictable navigation; immediate feedback; undo where practical; keyboard support for navigation, search, selection, and dismissal.
+CANDIDATE DOMAINS
+1. Resource planning: organize capacity, priorities, allocation, and progress in a structured overview.
+2. Document review: compare, annotate, filter, and approve content through focused review surfaces.
+3. Inventory monitoring: inspect quantities, thresholds, movement, and exceptions across a catalog.
+4. Schedule coordination: view time-based commitments, conflicts, availability, and changes.
+5. Learning progress: track modules, completion states, milestones, and recommended next steps.
+6. Service status monitoring: summarize operational conditions, incidents, dependencies, and recovery states.
 
-Accessibility DNA:
-- WCAG-aligned contrast; visible focus; logical reading order; semantic labels; minimum 44px targets; non-color status cues; adjacent error text; reduced-motion support.
+WEIGHTED SCORING MATRIX
+Criteria weights: clarity 25, responsive fit 20, accessibility 20, reuse 20, visual differentiation 15.
+Scores are 1–5; weighted total is normalized to 100.
 
-Responsive DNA:
-- Wide: persistent navigation and multi-column content.
-- Medium: condensed navigation and two-column priority layout.
-- Narrow: stacked content, drawer or bottom navigation, compressed controls, and horizontal overflow only for essential structured data.
+Domain                    Clarity  Responsive  Accessibility  Reuse  Differentiation  Total
+Resource planning         5        5           5               5      4                96
+Document review           4        4           5               5      4                88
+Inventory monitoring      5        4           4               5      3                84
+Schedule coordination     4        5           4               4      4                84
+Learning progress         4        4           5               4      4                84
+Service status monitoring 5        4           4               4      5                87
 
-Candidate product domains:
-1. Analytics workspace — Reviews trends, metrics, filters, comparisons, and prioritized status.
-2. Document workspace — Browses, organizes, inspects, and revises structured content.
-3. Inventory catalog — Searches and compares items, attributes, availability, and lifecycle state.
-4. Scheduling board — Views and adjusts planned items across time-based layouts.
-5. Configuration console — Manages settings, validation, permissions, and operational state.
+SELECTED DOMAIN
+Resource planning is selected because it supports strong hierarchy, modular information architecture, meaningful status states, broad responsive behavior, and reusable patterns without requiring specialized visual language.
 
-Weighted scoring matrix:
-Criteria: Reusability 25%, information clarity 25%, responsive fit 20%, interaction depth 15%, visual neutrality 15%.
-Analytics workspace: 5, 5, 4, 5, 4 = 4.65
-Document workspace: 5, 4, 5, 4, 5 = 4.60
-Inventory catalog: 4, 5, 4, 4, 5 = 4.40
-Configuration console: 4, 4, 4, 4, 5 = 4.20
-Scheduling board: 4, 4, 3, 5, 4 = 3.95
+CYCLE LOCK
+Locked for the 2026-12-31 cycle: selected domain, extracted DNA, accessibility baseline, and neutral visual direction.
 
-Selected domain rationale:
-Analytics workspace provides the broadest reusable test of hierarchy, dense information, filtering, responsive restructuring, accessibility states, and purposeful motion without imposing a specialized visual language.
-
-Cycle lock:
-Use Analytics workspace as the reference domain for this cycle. Preserve the extracted DNA, scoring assumptions, and responsive model unless evidence shows a fundamental usability conflict.
-
-Fallback rule:
-If the selected domain fails clear responsive behavior or accessible information hierarchy, use Document workspace while preserving the extracted DNA.
+FALLBACK RULE
+If resource-planning evidence becomes insufficient, use service-status monitoring as the fallback while retaining the same DNA, accessibility baseline, and responsive rules.
