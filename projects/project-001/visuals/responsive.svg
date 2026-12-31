@@ -1,11 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 430" role="img" aria-label="Responsive layout specimens">
-<rect width="960" height="430" fill="#F7F8FA"/>
-<g fill="#FFF" stroke="#AEB7C1">
-<rect x="40" y="40" width="260" height="330" rx="12"/><rect x="350" y="40" width="260" height="330" rx="12"/><rect x="660" y="40" width="260" height="330" rx="12"/>
-</g>
-<g fill="#DDE3E9">
-<rect x="60" y="66" width="220" height="34" rx="5"/><rect x="370" y="66" width="220" height="34" rx="5"/><rect x="680" y="66" width="220" height="34" rx="5"/>
-<rect x="60" y="124" width="220" height="180" rx="6"/><rect x="370" y="124" width="220" height="92" rx="6"/><rect x="370" y="232" width="220" height="72" rx="6"/><rect x="680" y="124" width="220" height="54" rx="6"/><rect x="680" y="194" width="105" height="110" rx="6"/><rect x="795" y="194" width="105" height="110" rx="6"/>
-</g>
-<g font-family="Arial" font-size="16" fill="#27313B"><text x="112" y="342">Compact</text><text x="426" y="342">Medium</text><text x="742" y="342">Wide</text></g>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 420" role="img" aria-label="Responsive layout comparison">
+<title>Responsive layout comparison</title>
+<rect width="960" height="420" fill="#f6f7f9"/>
+<g font-family="Arial,sans-serif" fill="#20252b">
+<text x="32" y="34" font-size="18">Wide</text><text x="352" y="34" font-size="18">Medium</text><text x="672" y="34" font-size="18">Compact</text>
+<rect x="24" y="52" width="288" height="330" rx="8" fill="#fff" stroke="#c9ced6"/>
+<rect x="344" y="52" width="288" height="330" rx="8" fill="#fff" stroke="#c9ced6"/>
+<rect x="664" y="52" width="192" height="330" rx="8" fill="#fff" stroke="#c9ced6"/>
+<g fill="#dce9ff"><rect x="40" y="76" width="256" height="34" rx="5"/><rect x="360" y="76" width="256" height="34" rx="5"/><rect x="680" y="76" width="160" height="34" rx="5"/></g>
+<g fill="#e9edf2"><rect x="40" y="128" width="70" height="220" rx="5"/><rect x="128" y="128" width="168" height="18" rx="4"/><rect x="128" y="158" width="168" height="18" rx="4"/><rect x="360" y="128" width="256" height="18" rx="4"/><rect x="360" y="158" width="256" height="18" rx="4"/><rect x="680" y="128" width="160" height="18" rx="4"/><rect x="680" y="158" width="160" height="18" rx="4"/><rect x="680" y="204" width="160" height="92" rx="5"/></g>
+<text x="40" y="370" font-size="12">12-column grid</text><text x="360" y="370" font-size="12">8-column grid</text><text x="680" y="370" font-size="12">4-column stack</text>
+</g></svg>
