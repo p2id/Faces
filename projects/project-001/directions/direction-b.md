@@ -1,6 +1,6 @@
-Positioning: Spacious editorial workspace that turns complex information into a readable sequence.
-Palette rationale: Soft ivory or light-gray base, deep ink text, restrained green-blue accent, and quiet semantic tones support prolonged reading.
-Type rationale: Humanist sans-serif or neutral grotesk with generous line height, clear weight contrast, and restrained display sizing.
-Layout rules: Narrow reading measure for explanatory content; modular sections; asymmetric emphasis blocks; persistent context rail on wide layouts; single-column priority stack on narrow layouts.
-Motion intent: Gentle reveals, anchor-preserving transitions, and clear expansion states without looping or attention-seeking movement.
-Avoided traps: Excessive whitespace, ornamental cards, long unbroken text, weak heading structure, hover-only meaning, and fragile horizontal layouts.
+Positioning: Focused review with high signal, low interruption, and deliberate comparison.
+Palette rationale: Cool gray foundation, bright surfaces, deep ink text, and amber accent reserved for exceptions support extended review.
+Type rationale: Neutral sans serif with generous line height, readable metadata, and clear distinction between labels, values, and annotations.
+Layout rules: Wide view uses a review queue beside a detail panel; medium view uses priority groups; narrow view orders queue, summary, detail, then actions; preserve context during transitions.
+Motion intent: Subtle panel reveals, selection emphasis, and location-preserving transitions; avoid parallax, looping motion, and delayed feedback.
+Avoided traps: Excessive borders, hidden comparison state, cramped annotation areas, ambiguous icons, and actions separated from affected content.
