@@ -1,23 +1,28 @@
-# Token map
-
-Date: 2026-12-31
-Stable project id: project-001
-
-| Group | Token | Value | Purpose |
-|---|---|---|---|
-| Color | `canvas` | `#F6F7F9` | Page background |
-| Color | `surface` | `#FFFFFF` | Panels and cards |
-| Color | `text` | `#20252B` | Primary text |
-| Color | `muted` | `#66717F` | Supporting text |
-| Color | `accent` | `#2266CC` | Primary action and focus |
-| Color | `error` | `#B42318` | Validation feedback |
-| Space | `1–6` | `4,8,12,16,24,32px` | Layout rhythm |
-| Type | `body` | `16/24px` | Default text |
-| Type | `heading` | `28/36px` | Page heading |
-| Shape | `control` | `6px` | Controls |
-| Shape | `panel` | `8px` | Panels |
-| Motion | `standard` | `160ms ease-out` | Nonessential transitions |
-
-Representation rationale: semantic tokens support reuse, theme changes, review, and consistent implementation without binding to a specific product.
-
-Quality gates: semantic names; normal-text contrast target 4.5:1; large-text contrast target 3:1; scale-based spacing; no unreviewed raw values.
+flowchart LR
+A[Foundations] --> B[Color]
+A --> C[Type]
+A --> D[Spacing]
+A --> E[Shape]
+A --> F[Motion]
+B --> B1["Primary #1F5EFF"]
+B --> B2["Text #17202A"]
+B --> B3["Surface #FFFFFF"]
+B --> B4["Muted #F3F5F7"]
+B --> B5["Critical #C93434"]
+C --> C1["System sans"]
+C --> C2["Body 16/24"]
+C --> C3["Heading 28/34"]
+D --> D1["Base 4px"]
+D --> D2["4, 8, 12, 16, 24, 32"]
+E --> E1["Radius 6px"]
+E --> E2["Border 1px"]
+F --> F1["150ms ease-out"]
+F --> F2["Reduced motion supported"]
+G[Components] --> G1[Button]
+G --> G2[Input]
+G --> G3[Card]
+G --> G4[Navigation]
+G1 --> B1
+G2 --> B2
+G3 --> E1
+G4 --> D2
