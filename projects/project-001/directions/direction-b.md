@@ -1,6 +1,6 @@
-Positioning: Focused review with high signal, low interruption, and deliberate comparison.
-Palette rationale: Cool gray foundation, bright surfaces, deep ink text, and amber accent reserved for exceptions support extended review.
-Type rationale: Neutral sans serif with generous line height, readable metadata, and clear distinction between labels, values, and annotations.
-Layout rules: Wide view uses a review queue beside a detail panel; medium view uses priority groups; narrow view orders queue, summary, detail, then actions; preserve context during transitions.
-Motion intent: Subtle panel reveals, selection emphasis, and location-preserving transitions; avoid parallax, looping motion, and delayed feedback.
-Avoided traps: Excessive borders, hidden comparison state, cramped annotation areas, ambiguous icons, and actions separated from affected content.
+Positioning: Editorially clear planning with emphasis on sequence, context, and progressive detail.
+Palette rationale: Soft gray foundation, deep ink text, pale blue surfaces, and restrained amber attention states add warmth without losing neutrality.
+Type rationale: Humanist sans-serif with generous line height and clear numeral forms supports long-form scanning and compact labels.
+Layout rules: Establish strong vertical rhythm, place featured priority content first, group related lists, use split panes only at wide widths, and collapse to ordered sections on narrow screens.
+Motion intent: Use gentle reveals and state transitions to clarify spatial relationships; avoid looping and auto-advance.
+Avoided traps: Oversized headlines, excessive editorial styling, hidden secondary information, and color-only differentiation.
