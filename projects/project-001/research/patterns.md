@@ -1,63 +1,61 @@
-Date: 2026-12-31
-Project: project-001
+# Pattern Synthesis
+Date: 2027-01-01
+Project ID: project-001
 
-DOMINANT PATTERNS
-- Clear hierarchy: title, primary status, supporting detail, next action.
-- Modular surfaces: cards, grouped rows, filters, and persistent context.
-- Calm utility: neutral canvas, restrained accent, high information density.
-- Progressive disclosure: summary first, detail on demand.
-- Explicit loading, empty, success, warning, and error states.
+## Dominant patterns
+- Clear hierarchy with one primary action per view.
+- Modular cards, restrained borders, and generous spacing.
+- Neutral foundations with one focused accent.
+- Persistent navigation with explicit active state.
+- Short labels, concise supporting text, and predictable controls.
 
-EMERGING PATTERNS
-- Inline refinement instead of modal-heavy editing.
-- Adjustable compact and comfortable density.
-- Contextual summaries with visible timestamps.
-- Status colors paired with text and icons.
-- Responsive split views collapsing into ordered panels.
+## Emerging patterns
+- Contextual summaries before detailed content.
+- User-controlled density and display preferences.
+- Inline validation and reversible actions.
+- Tokenized color, spacing, radius, and typography systems.
+- Motion used as orientation feedback rather than decoration.
 
-DEPRECATED PATTERNS
-- Decorative gradients without semantic purpose.
-- Hidden navigation and ambiguous icon-only actions.
-- Dense tables without grouping or row emphasis.
-- Motion used for attention rather than orientation.
-- Color-only status communication.
+## Deprecated patterns
+- Dense dashboards without prioritization.
+- Multiple competing primary actions.
+- Decorative gradients that reduce contrast.
+- Hidden navigation or ambiguous icon-only controls.
+- Permanent motion and auto-advancing content.
 
-OUTLIER PATTERNS
-- Monochrome surfaces with one operational accent.
-- Edge-to-edge detail panels for focused review.
-- Command-like search with direct result actions.
-- Oversized numerical summaries within compact layouts.
+## Outlier patterns
+- Editorial layouts inside utility products.
+- Monochrome interfaces with a single high-salience status color.
+- Split-pane views for comparison-heavy tasks.
+- Large empty states used as intentional pacing devices.
 
-EXTRACTED DNA
-- Visual: soft neutral canvas, crisp surfaces, 1px separators, medium radius, one functional accent, strong contrast.
-- Interactional: predictable focus order, immediate feedback, reversible actions, inline controls, persistent context.
-- Accessibility: semantic headings, 44px minimum targets, visible keyboard focus, text-plus-icon status, WCAG AA contrast, reduced-motion support.
-- Responsive: three density tiers; wide layouts use two columns, medium layouts stack priority groups, narrow layouts preserve primary action and collapse secondary detail.
+## Extracted DNA
+Visual: Quiet, structured, low-noise, high-contrast, modular, and surface-led.
+Interactional: Predictable, reversible, progressively disclosed, with visible state changes.
+Accessibility: Keyboard-complete, semantic structure, minimum 4.5:1 body-text contrast, 3:1 large-text/UI contrast, visible focus, reduced-motion support, and non-color status cues.
+Responsive: Mobile-first stacking, fluid type within safe bounds, touch targets at least 44px, compact navigation transformation, and preserved primary-action visibility.
 
-CANDIDATE PRODUCT DOMAINS
-1. Resource planning: organize capacity, priorities, allocation, and progress in a structured overview.
-2. Document review: compare, annotate, filter, and approve content through focused review surfaces.
-3. Inventory monitoring: inspect quantities, thresholds, movement, and exceptions across a catalog.
-4. Schedule coordination: view time-based commitments, conflicts, availability, and changes.
-5. Learning progress: track modules, completion states, milestones, and next steps.
-6. Service status monitoring: summarize conditions, incidents, dependencies, and recovery states.
+## Candidate product domains
+1. Planning workspace: Organizes priorities, schedules, and related details in a focused utility.
+2. Learning library: Presents structured content, progress, and discovery with low cognitive load.
+3. Personal finance overview: Summarizes categories, trends, and next actions without visual excess.
+4. Inventory catalog: Supports browsing, filtering, comparison, and item-state review.
+5. Wellness routine tracker: Presents repeatable routines, status, and lightweight reflection.
+6. Reference knowledge base: Enables fast retrieval, scanning, and cross-linking of information.
 
-WEIGHTED SCORING MATRIX
-Weights: clarity 25, responsive fit 20, accessibility 20, reuse 20, differentiation 15. Scores 1–5; totals normalized to 100.
+## Weighted scoring matrix
+Weights: clarity 30, accessibility 25, responsive fit 20, extensibility 15, visual neutrality 10. Scores are 1–5; weighted total is out of 5.
 
-Domain                    Clarity  Responsive  Accessibility  Reuse  Differentiation  Total
-Resource planning         5        5           5               5      4                96
-Document review           4        4           5               5      4                88
-Inventory monitoring      5        4           4               5      3                84
-Schedule coordination     4        5           4               4      4                84
-Learning progress         4        4           5               4      4                84
-Service status monitoring 5        4           4               4      5                87
+Domain                      Clarity  Access  Responsive  Extensible  Neutrality  Total
+Planning workspace           5        5       5           5           5           5.00
+Learning library             5        5       4           5           5           4.80
+Personal finance overview    4        5       5           4           4           4.55
+Inventory catalog            4        4       5           5           5           4.45
+Wellness routine tracker     4        5       4           4           5           4.35
+Reference knowledge base     5        4       4           5           5           4.65
 
-SELECTED DOMAIN
-Resource planning is selected because it supports strong hierarchy, modular information architecture, explicit state patterns, responsive behavior, and broad reuse without specialized visual language.
+Selected domain rationale: Planning workspace scores highest across clarity, accessibility, responsive behavior, extensibility, and neutral reuse. Its information structure supports a broad product experience without requiring specialized visual language.
 
-CYCLE LOCK
-Locked for 2026-12-31: selected domain, extracted DNA, accessibility baseline, and neutral visual foundation.
+Cycle lock: Use the selected domain, extracted DNA, and Direction A as the default baseline for this cycle dated 2027-01-01 under project-001.
 
-FALLBACK RULE
-If resource-planning evidence is insufficient, use service-status monitoring while retaining the same DNA, accessibility baseline, and responsive rules.
+Fallback rule: If the selected domain cannot support the required content structure, use Reference knowledge base; preserve the same DNA, accessibility thresholds, responsive rules, and neutral visual system.
