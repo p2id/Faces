@@ -5,19 +5,18 @@
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Generic product specimens</title>
 <style>
-:root{--canvas:#f6f7f9;--surface:#fff;--text:#20252b;--muted:#66717f;--accent:#2266cc;--error:#b42318}
-body{margin:0;padding:24px;background:var(--canvas);color:var(--text);font:16px/1.5 system-ui,sans-serif}
-main{max-width:760px;margin:auto}section{background:var(--surface);border:1px solid #c9ced6;border-radius:8px;padding:20px;margin:16px 0}
-label{display:block;font-weight:600;margin-bottom:6px}input,button{font:inherit;border-radius:6px;padding:10px 12px}input{width:calc(100% - 26px);border:1px solid #8b949e}input:focus{outline:3px solid #b9d0f5;border-color:var(--accent)}button{border:0;background:var(--accent);color:#fff;cursor:pointer}.muted{color:var(--muted)}.error{color:var(--error)}
+:root{font:16px/1.5 system-ui,sans-serif;color:#17202a;background:#f7f8fa;--blue:#1f5eff;--line:#d9dee7}
+body{margin:0;padding:32px}main{max-width:920px;margin:auto}section{background:#fff;border:1px solid var(--line);border-radius:8px;padding:24px;margin:16px 0}label{display:block;font-weight:600;margin-bottom:6px}input,select{box-sizing:border-box;width:100%;padding:10px;border:1px solid #aab4c1;border-radius:6px;font:inherit}button{padding:10px 16px;border:0;border-radius:6px;background:var(--blue);color:#fff;font:inherit;font-weight:600}button:focus,input:focus,select:focus{outline:3px solid #b9d0ff;outline-offset:2px}.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{border:1px solid var(--line);border-radius:6px;padding:16px}.muted{color:#596575}.status{padding:12px;border-radius:6px;background:#e9f7ef;color:#176238}@media(max-width:700px){body{padding:16px}.grid{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 <main>
 <h1>Overview</h1>
-<p class="muted">A reusable specimen set for a neutral product experience.</p>
+<p class="muted">A neutral specimen set for common product surfaces.</p>
 <section aria-labelledby="action"><h2 id="action">Primary action</h2><button type="button">Continue</button></section>
-<section aria-labelledby="field"><h2 id="field">Validated field</h2><label for="value">Value</label><input id="value" aria-describedby="value-error" aria-invalid="true"><p id="value-error" class="error">Enter a valid value.</p></section>
-<section aria-labelledby="empty"><h2 id="empty">Empty state</h2><p>No items are available.</p><button type="button">Add item</button></section>
+<section aria-labelledby="form"><h2 id="form">Input group</h2><label for="query">Search</label><input id="query" name="query" placeholder="Enter a term"><p class="muted">Use concise guidance below the field.</p></section>
+<section aria-labelledby="collection"><h2 id="collection">Collection</h2><div class="grid"><article class="card"><h3>Item A</h3><p class="muted">Short supporting description.</p><button type="button">Open</button></article><article class="card"><h3>Item B</h3><p class="muted">Short supporting description.</p><button type="button">Open</button></article><article class="card"><h3>Item C</h3><p class="muted">Short supporting description.</p><button type="button">Open</button></article></div></section>
+<section aria-live="polite" class="status">Action completed.</section>
 </main>
 </body>
 </html>
