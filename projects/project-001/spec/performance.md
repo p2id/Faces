@@ -1,15 +1,14 @@
 Budgets:
-- Largest Contentful Paint: ≤2.5s.
-- Cumulative Layout Shift: ≤0.1.
-- Interaction to Next Paint: ≤200ms for common actions.
-- Initial critical render: ≤2.5s on a mid-tier mobile connection.
-- Interaction readiness: ≤3.5s for the primary surface.
-- First-party JavaScript: ≤170KB compressed initially.
-- First-party CSS: ≤40KB compressed initially.
-- Critical image payload: ≤150KB using responsive modern formats.
-- Fonts: maximum 2 families and 4 critical faces.
-- No layout shift from images, fonts, alerts, or asynchronous content.
-- Defer non-critical media and secondary surface code.
-- Use pagination or virtualization for large collections.
-- Use skeletons only for expected latency; avoid decorative loading animation.
-- Respect reduced-motion and low-bandwidth preferences.
+- First contentful paint: ≤1.5s.
+- Largest contentful paint: ≤2.5s.
+- Interaction to next paint: ≤200ms.
+- Cumulative layout shift: ≤0.1.
+- Initial JavaScript: ≤150KB compressed.
+- Initial CSS: ≤50KB compressed.
+- Above-fold media: ≤200KB total.
+- Initial font payload: ≤100KB; maximum two families and two weights.
+- Long-list scrolling: ≥50 FPS; virtualize collections over 100 visible records.
+- Search and filter feedback: visible within 100ms; update within 500ms when data is available.
+- Reserve space for media, notices, and loading states.
+- Defer non-critical overlays and below-fold content.
+- Show skeletons for waits over 300ms and provide retry for failures.
