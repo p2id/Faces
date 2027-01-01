@@ -1,40 +1,40 @@
-Product: Generic responsive product experience
-Date: 2026-12-31
-Project: project-001
+Product: Generic product experience
+Project ID: project-001
+Date: 2027-01-01
 
 Surfaces:
-- Desktop application shell
-- Mobile application shell
-- Search and results
-- Settings and configuration
-- Detail and edit
-- Feedback and system status
+- Workspace: navigation, header, content, contextual actions.
+- Search: query, filters, sorting, result summary, collection.
+- Detail: title, metadata, structured content, actions.
+- Feedback: validation, notices, confirmation, empty and error states.
+- Overlay: modal, drawer, popover, tooltip.
 
 Sections:
-- Global header: product label, search, utility actions
-- Primary navigation: current section, grouped links, mobile trigger
-- Page header: title, description, primary and secondary actions
-- Content region: cards, forms, lists, tables, filters, pagination
-- Feedback region: validation, alerts, progress, empty and error states
-- Dialog layer: confirmation, focused edit, contextual information
+1. Global navigation
+2. Page header
+3. Summary metrics
+4. Search, filter, and sort controls
+5. Results collection
+6. Detail or edit panel
+7. System feedback
+8. Secondary actions
 
 Real content examples:
-- Title: “Workspace settings”
-- Description: “Review display, notification, and access preferences.”
-- Search placeholder: “Search settings”
-- Primary action: “Save changes”
-- Secondary action: “Cancel”
-- Filter: “Status”; options: “All”, “Active”, “Paused”
-- Table headers: “Name”, “Status”, “Updated”
-- Empty message: “No results match these filters.”
-- Error message: “The content could not be loaded. Try again.”
+- Title: “Workspace overview”
+- Search placeholder: “Search items”
+- Filter: “Status”
+- Options: “All”, “Active”, “Archived”
+- Metric: “Total items — 128”
+- Empty message: “No items match these filters.”
+- Error message: “Content could not be loaded. Try again.”
+- Primary action: “Create item”
+- Secondary action: “Export”
+- Destructive action: “Delete item”
+- Confirmation: “Delete this item? Cancel / Delete”
 - Success message: “Changes saved.”
-- Confirmation: “Discard unsaved changes?”
-- Confirmation action: “Discard changes”
-- Progress label: “Uploading file”
 
 Content rules:
-- Use concise sentence case and explicit action labels.
-- Pair every control with a visible or programmatic label.
-- Preserve entered values during recoverable errors.
-- Use neutral language and explicit confirmation for consequential actions.
+- Use concise, task-oriented labels.
+- Preserve entered values after recoverable errors.
+- Pair actions with visible result feedback.
+- Avoid urgency, persuasion, and ambiguous language.
