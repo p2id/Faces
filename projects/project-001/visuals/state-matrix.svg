@@ -1,12 +1,12 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 430" role="img" aria-label="Component state matrix">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 500" role="img" aria-label="Component state matrix">
 <title>Component state matrix</title>
-<rect width="900" height="430" fill="#fff"/>
-<g font-family="Arial,sans-serif" font-size="16" fill="#20252b">
-<rect x="24" y="24" width="852" height="52" fill="#e9edf2"/>
-<text x="48" y="57">Component</text><text x="250" y="57">Default</text><text x="410" y="57">Focus</text><text x="570" y="57">Error</text><text x="730" y="57">Disabled</text>
-<g stroke="#c9ced6" fill="none"><path d="M24 24v360M230 24v360M390 24v360M550 24v360M710 24v360M876 24V384M24 76h852M24 152h852M24 228h852M24 304h852M24 384h852"/></g>
-<text x="48" y="122">Field</text><text x="250" y="122">Empty</text><text x="410" y="122">Visible ring</text><text x="570" y="122">Message below</text><text x="730" y="122">Muted surface</text>
-<text x="48" y="198">Action</text><text x="250" y="198">Accent fill</text><text x="410" y="198">Visible ring</text><text x="570" y="198">No change</text><text x="730" y="198">Reduced contrast</text>
-<text x="48" y="274">Panel</text><text x="250" y="274">Content shown</text><text x="410" y="274">Outline</text><text x="570" y="274">Inline alert</text><text x="730" y="274">Unavailable</text>
-<text x="48" y="350">Loading</text><text x="250" y="350">Placeholder</text><text x="410" y="350">Placeholder</text><text x="570" y="350">Retry option</text><text x="730" y="350">Not applicable</text>
+<rect width="980" height="500" fill="#FFF"/>
+<g font-family="Arial,sans-serif" font-size="15" fill="#17202A">
+<text x="28" y="34" font-size="19" font-weight="700">State matrix</text>
+<text x="28" y="72">Component</text><text x="220" y="72">Default</text><text x="400" y="72">Focus</text><text x="580" y="72">Disabled</text><text x="760" y="72">Error / empty</text>
+<g stroke="#D9DEE7" fill="none"><path d="M28 88H952M28 168H952M28 248H952M28 328H952M28 408H952"/><path d="M196 52V408M376 52V408M556 52V408M736 52V408"/></g>
+<text x="28" y="128">Input</text><rect x="220" y="108" width="128" height="32" rx="5" fill="#F7F8FA" stroke="#AAB4C1"/><rect x="400" y="108" width="128" height="32" rx="5" fill="#FFF" stroke="#1F5EFF" stroke-width="2"/><rect x="580" y="108" width="128" height="32" rx="5" fill="#EEF1F4" stroke="#D9DEE7"/><rect x="760" y="108" width="128" height="32" rx="5" fill="#FFF5F5" stroke="#C93434"/>
+<text x="28" y="208">Button</text><rect x="220" y="188" width="128" height="32" rx="5" fill="#1F5EFF"/><rect x="400" y="188" width="128" height="32" rx="5" fill="#1749C7"/><rect x="580" y="188" width="128" height="32" rx="5" fill="#B9C2CF"/><rect x="760" y="188" width="128" height="32" rx="5" fill="#FFF" stroke="#AAB4C1"/>
+<text x="28" y="288">Card</text><rect x="220" y="268" width="128" height="32" rx="5" fill="#FFF" stroke="#D9DEE7"/><rect x="400" y="268" width="128" height="32" rx="5" fill="#F5F8FF" stroke="#1F5EFF"/><rect x="580" y="268" width="128" height="32" rx="5" fill="#F3F5F7" stroke="#D9DEE7"/><rect x="760" y="268" width="128" height="32" rx="5" fill="#FFF9E8" stroke="#B77900"/>
+<text x="28" y="368">Feedback</text><rect x="220" y="348" width="128" height="32" rx="5" fill="#E9F7EF" stroke="#2A8A50"/><rect x="400" y="348" width="128" height="32" rx="5" fill="#FFF9E8" stroke="#B77900"/><rect x="580" y="348" width="128" height="32" rx="5" fill="#F3F5F7" stroke="#AAB4C1"/><rect x="760" y="348" width="128" height="32" rx="5" fill="#FFF5F5" stroke="#C93434"/>
 </g></svg>
