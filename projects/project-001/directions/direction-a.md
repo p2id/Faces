@@ -1,6 +1,6 @@
-Positioning: Calm operational clarity for structured planning and fast prioritization.
-Palette rationale: Warm off-white canvas, white surfaces, charcoal text, slate secondary text, and restrained blue accent separate structure from action.
-Type rationale: Neutral sans serif with strong tabular numerals, clear x-height, and three compact weights for hierarchy.
-Layout rules: Persistent slim navigation; summary strip first; two-column wide layout; primary list left and contextual detail right; stack by priority below medium width; keep primary action visible.
-Motion intent: Short fades and 120–180ms positional transitions for state confirmation; honor reduced motion and avoid attention-seeking movement.
-Avoided traps: Decorative gradients, hidden filters, color-only states, oversized navigation, modal-first editing, and dense ungrouped tables.
+Positioning: Calm operational clarity for organizing priorities, context, and next actions.
+Palette rationale: Warm off-white base, charcoal text, cool slate surfaces, and muted cobalt accent create focus and reliable hierarchy.
+Type rationale: Neutral sans-serif with tabular numerals; medium headings and legible regular body text support scanning.
+Layout rules: Use an 8px spacing grid, 12-column wide layout, single-column narrow layout, summary first, primary action before secondary actions, and cards grouped by decision relevance.
+Motion intent: Use short transitions for expansion, confirmation, and navigation; provide reduced-motion alternatives.
+Avoided traps: Dashboard clutter, excessive nesting, ambiguous status color, narrow-screen tables, and decorative motion.
