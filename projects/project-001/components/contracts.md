@@ -1,39 +1,39 @@
-Button
-- Anatomy: label, optional icon, optional loading indicator.
-- Variants: primary, secondary, quiet, destructive, compact.
-- States: default, hover, focus-visible, pressed, disabled, loading, success, error.
-- Usage: use one primary action per region; use verb-led labels.
-- Anti-patterns: unnamed icon-only control; vague labels; unexplained disabled submit; width change during loading.
-- Accessibility: native button semantics, keyboard activation, 44px target, announced loading and result.
+Global component contract:
+- Anatomy: semantic container, label or title, content region, action region, optional status region.
+- Variants: neutral, informative, positive, warning, negative; compact and comfortable.
+- States: default, hover, focus-visible, pressed, selected, disabled, loading, invalid, empty, error.
+- Usage: choose the least complex component that supports the task.
+- Anti-patterns: unlabeled icons, nested controls, hidden errors, hover-only actions, ambiguous destructive actions.
+- Accessibility: native semantics, accessible name, visible focus, keyboard operation, appropriate status announcements.
 
-Field
-- Anatomy: label, control, hint, validation message, required indicator.
-- Variants: input, textarea, select, checkbox, radio, switch.
-- States: empty, filled, focused, disabled, read-only, invalid, valid, loading.
-- Usage: associate instructions with the control and preserve values after failure.
-- Anti-patterns: placeholder as label; color-only validation; clearing content after error.
-- Accessibility: explicit label, description and error association, grouped choices, programmatic required and invalid states.
+Button contract:
+- Anatomy: label, optional icon, optional progress indicator.
+- Variants: primary, secondary, tertiary, destructive, icon-only.
+- States: default, hover, pressed, focus-visible, disabled, loading.
+- Usage: use one primary action per region; reserve destructive styling for irreversible actions.
+- Anti-patterns: vague labels, changing width during loading, competing primary actions.
+- Accessibility: 44px target; icon-only controls have labels; loading remains named.
 
-Navigation
-- Anatomy: landmark, group label, items, current indicator, collapse control.
-- Variants: persistent, collapsible, compact.
-- States: expanded, collapsed, current, hover, focus-visible, disabled, loading.
-- Usage: keep ordering stable and expose current location.
-- Anti-patterns: nested interactive elements; hidden current state; hover-only access.
-- Accessibility: navigation landmark, logical tab order, current state, keyboard-operable collapse.
+Form field contract:
+- Anatomy: label, control, hint, validation message.
+- Variants: text, search, select, checkbox, radio, switch.
+- States: empty, filled, focused, invalid, valid, disabled, read-only, loading.
+- Usage: place instructions before the control and errors adjacent to it.
+- Anti-patterns: placeholder-only labels, color-only validation, clearing values after errors.
+- Accessibility: programmatic label and description; required and invalid states exposed.
 
-Dialog
-- Anatomy: backdrop, title, description, content, actions, close control.
-- Variants: information, form, confirmation, destructive confirmation.
-- States: closed, opening, open, submitting, validation-error, success, closing.
-- Usage: reserve for focused tasks requiring attention; make outcomes explicit.
-- Anti-patterns: dialog for routine navigation; stacked dialogs; destructive default action.
-- Accessibility: accessible name and description, focus trap, Escape handling, restored focus, announced errors.
+Collection contract:
+- Anatomy: heading, controls, summary, collection, pagination, empty/error region.
+- Variants: list, grid, table; dense and comfortable.
+- States: loading, populated, filtered, sorted, empty, error, retrying.
+- Usage: show result count and preserve filter context.
+- Anti-patterns: incorrect table semantics, silent filter changes, unlabeled pagination.
+- Accessibility: correct semantics, item names, keyboard access, announced updates.
 
-Feedback
-- Anatomy: marker, title or message, optional action, dismiss control.
-- Variants: inline, banner, toast, empty, error, progress.
-- States: info, success, warning, error, loading, complete, dismissing.
-- Usage: place feedback beside its source and provide recovery.
-- Anti-patterns: disappearing critical errors; ambiguous status; excessive toast stacking.
-- Accessibility: suitable status or alert semantics, text beyond color or icon, named dismiss control.
+Overlay contract:
+- Anatomy: backdrop when needed, title, description, content, close action, action footer.
+- Variants: modal, drawer, popover, tooltip.
+- States: closed, opening, open, submitting, validation-error, closing.
+- Usage: modal for focused decisions, drawer for contextual work, tooltip for supplemental information.
+- Anti-patterns: nested dialogs, context-free destructive confirmation, essential tooltip-only content.
+- Accessibility: focus management, escape handling where appropriate, labeled region, focus restoration.
