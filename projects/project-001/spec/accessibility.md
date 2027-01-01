@@ -1,15 +1,14 @@
 Targets:
-- Conform to WCAG 2.2 AA.
-- Every interactive function is keyboard accessible.
-- Focus indicators have at least 3:1 contrast against adjacent colors.
-- Normal text contrast is at least 4.5:1; large text and graphical controls at least 3:1.
-- Never convey meaning by color alone.
-- Minimum touch target is 44×44 CSS pixels.
-- Use semantic landmarks, logical headings, labels, descriptions, and grouped controls.
-- Announce dynamic status, validation, loading completion, and errors appropriately.
-- Dialogs have an accessible name, trapped focus while open, Escape handling, and focus restoration.
-- Respect reduced-motion preferences; animation is never essential to comprehension.
-- Support 200% zoom and reflow at 320px CSS width.
-- Provide meaningful alternative text; mark decorative imagery as decorative.
-- Avoid unexplained time limits and support pointer cancellation.
-- Preserve clear reading order and recovery instructions without visual styling.
+- Meet WCAG 2.2 AA.
+- Provide keyboard access, logical order, and visible focus for all controls.
+- Maintain 4.5:1 contrast for normal text and 3:1 for large text and applicable boundaries.
+- Provide minimum 44×44px targets.
+- Support 200% zoom and responsive reflow without loss of content or function.
+- Use native landmarks, headings, labels, lists, tables, dialogs, and form controls.
+- Give every control an accessible name; label icon-only controls.
+- Associate labels, hints, required indicators, and errors programmatically.
+- Announce loading, success, error, and result-count changes appropriately.
+- Do not communicate state through color alone.
+- Respect prefers-reduced-motion.
+- Dialogs expose title and description, trap focus while open, and restore focus on close.
+- Use plain language and predictable navigation.
