@@ -1,24 +1,14 @@
-# Interaction flows
-
-```mermaid
-flowchart LR
-A[Entry] --> B[Overview]
-B --> C[Select item]
-C --> D[Detail]
-D --> E[Confirm action]
-E --> F[Success]
-D --> G[Validation error]
-G --> D
-B --> H[Empty state]
-H --> I[Create or retry]
-I --> B
-```
-
-Rules:
-- Each action has a visible destination, completion state, and return path.
-- Validation is adjacent to the affected field and persists until corrected.
-- Irreversible actions require explicit confirmation.
-- Empty, loading, error, and success states preserve layout context.
-- Focus order follows reading order; transient layers support keyboard dismissal.
-
-Representation rationale: the flow notation exposes primary, recovery, and completion paths without implementation detail.
+flowchart TD
+A[Overview] --> B[Browse collection]
+B --> C[Open item]
+C --> D{Input complete?}
+D -- No --> E[Show inline guidance]
+E --> D
+D -- Yes --> F[Confirm action]
+F --> G[Show success state]
+G --> B
+B --> H[No matching items]
+H --> I[Show empty state and next action]
+A --> J[Open preferences]
+J --> K[Change display option]
+K --> L[Show saved state]
