@@ -1,31 +1,31 @@
-Page shell
-- Anatomy: header, navigation, main landmark, page header, content, feedback region.
-- Variants: desktop, mobile, constrained, loading.
-- States: default, loading, offline, error.
-- Usage: preserve stable landmarks and section order.
-- Anti-patterns: multiple main landmarks; hover-dependent layout; hidden essential controls.
-- Accessibility: one main landmark, logical headings, skip link, responsive reflow.
+Page shell:
+- Anatomy: skip link, navigation, header, main landmark, optional aside, footer.
+- Variants: persistent navigation, collapsed navigation, narrow content, wide content.
+- States: loading, ready, offline, error.
+- Usage: maintain consistent landmarks and heading hierarchy.
+- Anti-patterns: multiple main landmarks, skipped heading levels, content hidden behind fixed navigation.
+- Accessibility: skip link, logical DOM order, landmark labels, responsive reflow.
 
-Card
-- Anatomy: container, title, content, metadata, actions.
-- Variants: informational, selectable, actionable, bordered, elevated.
-- States: default, hover, focus-visible, selected, disabled, loading.
-- Usage: group related content; make the full card interactive only for one clear action.
-- Anti-patterns: nested links and buttons; excessive elevation; truncating essential text.
-- Accessibility: meaningful heading, logical reading order, exposed selected state, keyboard access.
+Action group:
+- Anatomy: primary action, secondary actions, overflow menu, status feedback.
+- Variants: inline, stacked, toolbar, destructive.
+- States: default, focus-visible, disabled, loading, success, error.
+- Usage: order actions by importance and group related actions.
+- Anti-patterns: destructive action without warning, hiding the only action in overflow.
+- Accessibility: meaningful names, logical keyboard order, announced status.
 
-Table/list
-- Anatomy: caption or heading, filters, header, rows or items, status, pagination.
-- Variants: table, dense table, list, grouped list.
-- States: loading, populated, empty, filtered-empty, error, selected, sortable.
-- Usage: prioritize useful fields and retain context during filtering.
-- Anti-patterns: unexplained abbreviations; unsignaled sorting; inaccessible overflow.
-- Accessibility: correct table or list semantics, announced sort direction, exposed selection, mobile alternative.
+Data card:
+- Anatomy: heading, supporting metadata, value or content, optional badge, action area.
+- Variants: metric, summary, selectable, linked, loading.
+- States: default, hover, focus-visible, selected, disabled, loading, error.
+- Usage: keep content scannable; make the whole card interactive only when appropriate.
+- Anti-patterns: nested links and buttons, excessive decoration, color-only status.
+- Accessibility: heading association, clear reading order, non-color status indicator, visible focus.
 
-Tabs and accordion
-- Anatomy: trigger, indicator, panel or region.
-- Variants: line tabs, contained tabs, disclosure list.
-- States: inactive, active, hover, focus-visible, disabled, expanded, collapsed, loading.
-- Usage: use tabs for peer views and accordion for optional detail.
-- Anti-patterns: tabs that submit actions; automatic panel changes; hiding required content.
-- Accessibility: correct tablist or disclosure pattern, keyboard behavior, exposed selected and expanded states.
+Feedback region:
+- Anatomy: status indicator, title or message, optional details, recovery action, dismiss action.
+- Variants: inline, banner, toast, empty, error.
+- States: entering, visible, dismissed, retrying, resolved.
+- Usage: place feedback near its cause and retain critical messages.
+- Anti-patterns: unexplained error codes, auto-dismissed critical errors, duplicate announcements.
+- Accessibility: suitable live-region priority, sufficient contrast, text alternatives, keyboard-accessible recovery.
