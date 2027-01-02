@@ -1,6 +1,17 @@
-Positioning: Calm operational clarity for organizing priorities, context, and next actions.
-Palette rationale: Warm off-white base, charcoal text, cool slate surfaces, and muted cobalt accent create focus and reliable hierarchy.
-Type rationale: Neutral sans-serif with tabular numerals; medium headings and legible regular body text support scanning.
-Layout rules: Use an 8px spacing grid, 12-column wide layout, single-column narrow layout, summary first, primary action before secondary actions, and cards grouped by decision relevance.
-Motion intent: Use short transitions for expansion, confirmation, and navigation; provide reduced-motion alternatives.
-Avoided traps: Dashboard clutter, excessive nesting, ambiguous status color, narrow-screen tables, and decorative motion.
+POSITIONING
+Calm, structured planning surface optimized for rapid scanning and confident next actions.
+
+PALETTE RATIONALE
+Warm neutral background, white or near-white surfaces, deep charcoal text, and one muted blue accent. The accent signals action and selection without making the interface visually loud.
+
+TYPE RATIONALE
+Neutral sans serif with clear numeral forms, compact line height, and three to four deliberate text levels. Strong weight contrast replaces excessive size variation.
+
+LAYOUT RULES
+Use a summary strip above the primary workspace. Keep one dominant action per view. Use a two-column desktop layout that stacks on narrow screens. Group filters, status, and detail controls. Keep secondary panels collapsible.
+
+MOTION INTENT
+Use short fades and positional transitions for selection, expansion, and saved-state confirmation. Respect reduced-motion preferences and avoid continuous movement.
+
+AVOIDED TRAPS
+No crowded dashboard walls, hidden hover actions, ambiguous iconography, excessive badges, decorative gradients, or equal emphasis for every item.
