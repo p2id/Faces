@@ -1,11 +1,9 @@
-# Supporting Evidence Summary
-Date: 2027-01-01
-Project ID: project-001
-
-- Clear hierarchy, stable navigation, and one dominant action are durable interface conventions.
-- Neutral surfaces and restrained accents support reuse across content types.
-- Progressive disclosure lowers initial density while preserving detail access.
-- Semantic order, visible focus, contrast, target sizing, and reduced-motion behavior improve baseline accessibility.
-- Stacked layouts and transformed navigation preserve utility across viewport sizes.
-- Planning workspace provides the strongest balance of structure, repeatable actions, and visual neutrality.
-- No specialized imagery, identity cues, or decorative elements are required.
+SUPPORTING EVIDENCE SUMMARY
+- Repeated interface conventions favor clear hierarchy, compact modules, persistent status, and visible actions.
+- Dense information benefits from grouping, filtering, summary-first presentation, and progressive disclosure.
+- Accessibility evidence supports keyboard-safe controls, non-color signaling, visible focus, readable contrast, and reduced motion.
+- Responsive evidence supports stacked layouts, preserved primary actions, collapsible secondary content, and controlled data overflow.
+- Motion is most useful when it explains state change or spatial continuity; decorative motion adds cognitive load.
+- The scoring matrix favors planning workspace as the most balanced and reusable domain.
+- Confidence: directional, not validated by live usage data. Reassess after prototype review or usability evidence.
+- Date and cycle basis: 2027-01-02; stable project id: project-001.
